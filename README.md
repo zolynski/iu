@@ -22,6 +22,7 @@ points to the exact place in a fetched source.
 | Pipeline code | `src/` (TypeScript), tests in `tests/` |
 | Agent steps | [CLAUDE.md](CLAUDE.md) and `.claude/skills/` (extract-facts, write-copy, review-support) |
 | Design and decisions | [DESIGN.md](DESIGN.md), [docs/adr/](docs/adr/) |
+| How it was built | Session transcripts in [docs/transcripts/](docs/transcripts/) |
 
 ## Quick start: look at the result
 
@@ -186,6 +187,13 @@ Rules every journey follows (wireframe guardrails, [ADR 0008](docs/adr/0008-pers
 - **Admission sentences are shortened.** Some conditions (confirmation of the
   Fachhochschulreife for Waldorf and Berufskolleg graduates, a trial study
   period for applicants without Abitur) are left out of the copy.
+
+## How it was built
+
+The pipeline was built in one Claude Code session, from the first prompt
+through the design interview, the build and publishing. The transcripts are in
+[docs/transcripts/](docs/transcripts/): a readable version of each part and
+the raw session logs.
 
 ## Development
 
