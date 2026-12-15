@@ -23,6 +23,7 @@ export const paths = {
   verdicts: (p: string, block: string) => path.join(root, "verdicts", p, `${block}.json`),
   report: (p: string) => path.join(root, "out", p, "report.md"),
   out: (...parts: string[]) => path.join(root, "out", ...parts),
+  journey: () => path.join(root, "docs", "journey.png"),
 };
 
 export function rel(file: string): string {

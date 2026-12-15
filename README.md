@@ -17,7 +17,7 @@ points to the exact place in a fetched source.
 |---|---|
 | The five pages | `out/standalone/<programme>/index.html`: the page as a visitor gets it |
 | Personalised versions and the test bar | `out/index.html` (test index) and `out/<programme>/*.html` |
-| The journey (one picture) | Wireframe **1k** in [docs/wireframes/Programme Page Wireframes.html](docs/wireframes/Programme%20Page%20Wireframes.html) |
+| The journey (one picture) | [out/journey.png](out/journey.png), also on the test index; taken from wireframe 1k |
 | Personalisation and its reasoning | [Personalisation](#personalisation) below; detail in [DESIGN.md](DESIGN.md) and [ADR 0008](docs/adr/0008-personalisation-as-static-test-variants.md) |
 | Pipeline code | `src/` (TypeScript), tests in `tests/` |
 | Agent steps | [CLAUDE.md](CLAUDE.md) and `.claude/skills/` (extract-facts, write-copy, review-support) |
@@ -108,7 +108,8 @@ affected facts are re-extracted, the blocks rewritten and reviewed again.
 ## Output
 
 ```
-out/index.html                          test index: every page, standalone and test
+out/index.html                          test index: every page, standalone and test, and the journey
+out/journey.png                         the journey picture, copied from docs/journey.png
 out/standalone/<programme>/index.html   the page as a visitor gets it, no test bar
 out/<programme>/index.html              test page, default journey (1e)
 out/<programme>/teilzeit.html           1f
@@ -121,7 +122,10 @@ out/<programme>/report.md               variants generated or not and why, block
 
 ## The journey
 
-Wireframe 1k shows how visitors reach a programme page and where they go next:
+![Journey: entry points, programme page with personalisation layer, one next step by stage, after](out/journey.png)
+
+How visitors reach a programme page and where they go next (wireframe 1k in
+[docs/wireframes/](docs/wireframes/Programme%20Page%20Wireframes.html)):
 
 - **Entry:** Google search, paid ads and social, comparison portals, the
   Studienfinder on iu.de, newsletters and Infomaterial emails, or another

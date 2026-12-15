@@ -381,6 +381,8 @@ function writeReport(r: Readiness, result: RenderResult): void {
 }
 
 export function writeIndex(): void {
+  const journey = fs.existsSync(paths.journey());
+  if (journey) fs.copyFileSync(paths.journey(), paths.out("journey.png"));
   const rows = programmes.map((p) => {
     const dir = paths.out(p.id);
     const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith(".html")).sort() : [];
@@ -390,5 +392,5 @@ export function writeIndex(): void {
     const standalone = fs.existsSync(paths.out("standalone", p.id, "index.html")) ? `<a href="standalone/${esc(p.id)}/index.html">standalone</a>` : "—";
     return `<tr><td>${esc(p.name)}</td><td>${ok ? "✓" : "✗"}</td><td>${standalone}</td><td>${links || "—"}</td><td>${report}</td></tr>`;
   });
-  writeFile(paths.out("index.html"), `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Programme pages: test index</title><style>${css} td,th{padding:8px}</style></head><body><main class="layout"><article><h1>Programme pages · test index</h1><p>Static test pages for structure 1a and its variants (1e–1i). Each report says which variants were not generated and why. Standalone pages are the default page without test bar or review mode.</p><table><tr><th>Programme</th><th>Rendered</th><th>Standalone</th><th>Test pages</th><th></th></tr>${rows.join("")}</table></article></main></body></html>\n`);
+  writeFile(paths.out("index.html"), `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Programme pages: test index</title><style>${css} td,th{padding:8px}</style></head><body><main class="layout"><article><h1>Programme pages · test index</h1><p>Static test pages for structure 1a and its variants (1e–1i). Each report says which variants were not generated and why. Standalone pages are the default page without test bar or review mode.</p><table><tr><th>Programme</th><th>Rendered</th><th>Standalone</th><th>Test pages</th><th></th></tr>${rows.join("")}</table>${journey ? `<h2>Journey</h2><p>How visitors reach a programme page and where they go next (wireframe 1k).</p><a href="journey.png"><img src="journey.png" alt="Journey: entry points lead to the programme page, whose personalisation layer picks one next step by stage (Infomaterial, Beratung, Bewerbung fortsetzen), with Jetzt bewerben always on; afterwards email sequence, advisory call, application and enrolment." style="width:100%;height:auto"></a>` : ""}</article></main></body></html>\n`);
 }
