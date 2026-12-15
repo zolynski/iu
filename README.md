@@ -25,7 +25,11 @@ points to the exact place in a fetched source.
 
 ## Quick start: look at the result
 
-No setup needed. Open `out/index.html` in a browser. Each programme row links
+Online: **https://zolynski.github.io/iu/** (GitHub Pages serves `out/`; the
+workflow in `.github/workflows/pages.yml` redeploys whenever `out/` changes on
+`main`).
+
+Locally, with no setup: open `out/index.html` in a browser. Each programme row links
 its standalone page and its test pages. On a test page, the dark bar at the
 top switches programme and journey; *Mark changes* outlines what differs from
 the default page; *Show sources* shows where every sentence and value comes
