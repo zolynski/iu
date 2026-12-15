@@ -24,6 +24,7 @@ export const paths = {
   report: (p: string) => path.join(root, "out", p, "report.md"),
   out: (...parts: string[]) => path.join(root, "out", ...parts),
   journey: () => path.join(root, "docs", "journey.png"),
+  wireframes: () => path.join(root, "docs", "wireframes", "Programme Page Wireframes.html"),
 };
 
 export function rel(file: string): string {

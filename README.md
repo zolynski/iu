@@ -110,6 +110,7 @@ affected facts are re-extracted, the blocks rewritten and reviewed again.
 ```
 out/index.html                          test index: every page, standalone and test, and the journey
 out/journey.png                         the journey picture, copied from docs/journey.png
+out/wireframes.html                     the wireframes, copied from docs/wireframes/
 out/standalone/<programme>/index.html   the page as a visitor gets it, no test bar
 out/<programme>/index.html              test page, default journey (1e)
 out/<programme>/teilzeit.html           1f
@@ -125,7 +126,7 @@ out/<programme>/report.md               variants generated or not and why, block
 ![Journey: entry points, programme page with personalisation layer, one next step by stage, after](out/journey.png)
 
 How visitors reach a programme page and where they go next (wireframe 1k in
-[docs/wireframes/](docs/wireframes/Programme%20Page%20Wireframes.html)):
+the [wireframes](https://zolynski.github.io/iu/wireframes.html)):
 
 - **Entry:** Google search, paid ads and social, comparison portals, the
   Studienfinder on iu.de, newsletters and Infomaterial emails, or another
