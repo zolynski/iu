@@ -1,0 +1,11 @@
+{
+  "block": "was-du-lernst",
+  "verdicts": [
+    { "sentenceHash": "0d254f9d5e259773", "factsHash": "1dd4acdbf92fafb2", "verdict": "supported", "reason": "Breite wirtschaftswissenschaftliche Wissensbasis (bwl.txt.wissensbasis) und BWL-Grundlagen mit hohem Praxisbezug (bwl.txt.grundlagen-praxis)." },
+    { "sentenceHash": "ddf5e8f52cf1b2bb", "factsHash": "3bddb1a74c55ad66", "verdict": "supported", "reason": "Gleiche drei Themen wie in bwl.txt.aktuelle-themen." },
+    { "sentenceHash": "1021a2451a1245e2", "factsHash": "a63e5761ae49cfd9", "verdict": "supported", "reason": "Wörtlich bwl.txt.zehn-spezialisierungen: 10 Spezialisierungen mit denselben Beispielen." },
+    { "sentenceHash": "a5c62ba909679336", "factsHash": "dad0d55562164403", "verdict": "supported", "reason": "Wörtlich bwl.txt.wahlpflicht-abc." },
+    { "sentenceHash": "21a5d13133e8762b", "factsHash": "0a37abc519c826ee", "verdict": "supported", "reason": "Wahl im ersten Semester zwischen integriertem Praktikum und praxisnahen Modulen, jeweils 30 ECTS." },
+    { "sentenceHash": "f2901ec10a55ab86", "factsHash": "09061725d7175e01", "verdict": "supported", "reason": "Kooperation mit Salesforce und Vorbereitung auf Zertifizierungen stehen in bwl.txt.salesforce." }
+  ]
+}

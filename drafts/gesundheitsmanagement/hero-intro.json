@@ -1,0 +1,20 @@
+{
+  "block": "hero-intro",
+  "briefHash": "7f86435049f2e518",
+  "sentences": [
+    {
+      "text": "Das Fernstudium Gesundheitsmanagement ist für Dich, wenn Du das Gesundheitswesen mitgestalten willst, ohne Deine gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben.",
+      "facts": [
+        "gm.txt.gesundheitswesen-mitgestalten"
+      ]
+    },
+    {
+      "text": "Du schließt mit dem Bachelor of Arts (B.A.) ab und sammelst in 6 Semestern 180 ECTS-Punkte.",
+      "facts": [
+        "gm.degree",
+        "gm.semesters",
+        "gm.ects"
+      ]
+    }
+  ]
+}

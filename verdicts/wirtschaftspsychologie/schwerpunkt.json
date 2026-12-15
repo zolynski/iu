@@ -1,0 +1,11 @@
+{
+  "block": "schwerpunkt",
+  "verdicts": [
+    {
+      "sentenceHash": "a14da224ee851e55",
+      "factsHash": "8bf74d0f2882457b",
+      "verdict": "supported",
+      "reason": "Fact states you learn to apply psychological findings in business practice."
+    }
+  ]
+}

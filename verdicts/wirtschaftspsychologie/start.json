@@ -1,0 +1,6 @@
+{
+  "block": "start",
+  "verdicts": [
+    { "sentenceHash": "c7d0e91c8942812f", "factsHash": "0f3aedd43a70817c", "verdict": "supported", "reason": "Sofort starten oder Starttermin frei wählen steht so im Fakt." }
+  ]
+}

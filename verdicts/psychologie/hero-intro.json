@@ -1,0 +1,23 @@
+{
+  "block": "hero-intro",
+  "verdicts": [
+    {
+      "sentenceHash": "bece75c0fdba6c38",
+      "factsHash": "e073429296b5bd44",
+      "verdict": "supported",
+      "reason": "Fact states the same insight claim nearly verbatim."
+    },
+    {
+      "sentenceHash": "7c5e9fb53d14cf04",
+      "factsHash": "ace326dcfddfc564",
+      "verdict": "supported",
+      "reason": "Degree B.Sc., 6 semesters and 180 ECTS all in the facts."
+    },
+    {
+      "sentenceHash": "f6c5b490baefcd0d",
+      "factsHash": "4c6f28d326384d77",
+      "verdict": "supported",
+      "reason": "DGPs orientation and BDP recognition stated verbatim."
+    }
+  ]
+}

@@ -1,0 +1,3062 @@
+{
+  "facts": [
+    {
+      "id": "psy.name",
+      "kind": "structured",
+      "label": "Studiengang",
+      "source": {
+        "excerpt": "Psychologie",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Psychologie"
+    },
+    {
+      "id": "psy.degree",
+      "kind": "structured",
+      "label": "Abschluss",
+      "source": {
+        "excerpt": "{\"abbreviation\":\"B.Sc.\",\"name\":\"Bachelor of Science\",\"type\":\"bachelor\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/degree",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "abbreviation": "B.Sc.",
+        "name": "Bachelor of Science",
+        "type": "bachelor"
+      }
+    },
+    {
+      "id": "psy.ects",
+      "kind": "structured",
+      "label": "ECTS-Punkte",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": 180
+    },
+    {
+      "id": "psy.semesters",
+      "kind": "structured",
+      "label": "Regelstudienzeit in Semestern",
+      "source": {
+        "excerpt": "6",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/semesters",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": 6
+    },
+    {
+      "id": "psy.timemodels",
+      "kind": "structured",
+      "label": "Zeitmodelle in Monaten",
+      "source": {
+        "excerpt": "36, 48, 72",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/timeModelsInMonths",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": [
+        36,
+        48,
+        72
+      ]
+    },
+    {
+      "id": "psy.zfu",
+      "kind": "structured",
+      "label": "ZFU-Zulassungsnummer",
+      "source": {
+        "excerpt": "1106420",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/zfu",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "1106420"
+    },
+    {
+      "id": "psy.accreditation",
+      "kind": "structured",
+      "label": "Akkreditierung und Zulassung",
+      "source": {
+        "excerpt": "180 ECTS - DE: AR-Siegel, ZFU: 1106420",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/accreditedProducts",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "180 ECTS - DE: AR-Siegel, ZFU: 1106420"
+    },
+    {
+      "id": "psy.locations",
+      "kind": "structured",
+      "label": "Studienort",
+      "source": {
+        "excerpt": "Online",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/locations",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Online"
+    },
+    {
+      "id": "psy.sem1.c1",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in die Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem1.c2",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit"
+      }
+    },
+    {
+      "id": "psy.sem1.c3",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Allgemeine Psychologie: Lernen, Emotion, Motivation und Aufmerksamkeit\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Allgemeine Psychologie: Lernen, Emotion, Motivation und Aufmerksamkeit"
+      }
+    },
+    {
+      "id": "psy.sem1.c4",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Differentielle und Persönlichkeitspsychologie mit Versuchspersonenstunden\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Differentielle und Persönlichkeitspsychologie mit Versuchspersonenstunden"
+      }
+    },
+    {
+      "id": "psy.sem1.c5",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen der Arbeits- und Organisationspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Grundlagen der Arbeits- und Organisationspsychologie"
+      }
+    },
+    {
+      "id": "psy.sem1.c6",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Lernen von Erwachsenen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Lernen von Erwachsenen"
+      }
+    },
+    {
+      "id": "psy.sem2.c1",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die empirisch-wissenschaftliche Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Einführung in die empirisch-wissenschaftliche Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem2.c2",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die sozialwissenschaftliche Statistik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Einführung in die sozialwissenschaftliche Statistik"
+      }
+    },
+    {
+      "id": "psy.sem2.c3",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen"
+      }
+    },
+    {
+      "id": "psy.sem2.c4",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Psychologie der sozialen Interaktion\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Psychologie der sozialen Interaktion"
+      }
+    },
+    {
+      "id": "psy.sem2.c5",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die psychologische Diagnostik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Einführung in die psychologische Diagnostik"
+      }
+    },
+    {
+      "id": "psy.sem2.c6",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Biologische Psychologie: Neurobiologische Grundlagen der Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Biologische Psychologie: Neurobiologische Grundlagen der Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem3.c1",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Entwicklungspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Entwicklungspsychologie"
+      }
+    },
+    {
+      "id": "psy.sem3.c2",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen psychologischer Konzepte\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Grundlagen psychologischer Konzepte"
+      }
+    },
+    {
+      "id": "psy.sem3.c3",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Statistik: Hypothesentestung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Statistik: Hypothesentestung"
+      }
+    },
+    {
+      "id": "psy.sem3.c4",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Klinische Psychologie: Störungslehre\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Klinische Psychologie: Störungslehre"
+      }
+    },
+    {
+      "id": "psy.sem3.c5",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen der Anwendungsfelder ABO- und Pädagogische Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Grundlagen der Anwendungsfelder ABO- und Pädagogische Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem3.c6",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Angewandte psychologische Diagnostik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Angewandte psychologische Diagnostik"
+      }
+    },
+    {
+      "id": "psy.sem4.c1",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Biologische Psychologie: Biopsychologische Informationsverarbeitung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Biologische Psychologie: Biopsychologische Informationsverarbeitung"
+      }
+    },
+    {
+      "id": "psy.sem4.c2",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Angewandte Datenanalyse\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Angewandte Datenanalyse"
+      }
+    },
+    {
+      "id": "psy.sem4.c3",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen von Beratung \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Grundlagen von Beratung"
+      }
+    },
+    {
+      "id": "psy.sem4.c4",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Rollenspiel Beratungspraxis\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Rollenspiel Beratungspraxis"
+      }
+    },
+    {
+      "id": "psy.sem4.c5",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Empirische Sozialforschung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Empirische Sozialforschung"
+      }
+    },
+    {
+      "id": "psy.sem4.c6",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interkulturelle und ethische Handlungskompetenzen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Interkulturelle und ethische Handlungskompetenzen"
+      }
+    },
+    {
+      "id": "psy.sem5.c1",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar mit Präsenzphase: Experimentelle Forschung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Seminar mit Präsenzphase: Experimentelle Forschung"
+      }
+    },
+    {
+      "id": "psy.sem5.c2",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Interventionen der klinischen Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Projekt: Interventionen der klinischen Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem5.c3",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Praxisprojekt: Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Praxisprojekt: Psychologie"
+      }
+    },
+    {
+      "id": "psy.sem5.c4",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul A \\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\\t\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul A"
+      }
+    },
+    {
+      "id": "psy.sem6.c1",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul B\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Wahlpflichtmodul B"
+      }
+    },
+    {
+      "id": "psy.sem6.c2",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "psy.sem6.c3",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Bachelorarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Bachelorarbeit"
+      }
+    },
+    {
+      "id": "psy.wpf.a",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich A",
+      "source": {
+        "excerpt": "Wahlpflichtmodul A (es sind 10 ECTS Punkte zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul A (es sind 10 ECTS Punkte zu wählen)"
+    },
+    {
+      "id": "psy.wpf.a.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspsychologie: Stress und Coping\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitspsychologie: Stress und Coping"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalpsychologie \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Personalpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalmarketing und -entwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Personalmarketing und -entwicklung"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Marktpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Marktpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Konsumentenverhalten\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Konsumentenverhalten"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/6",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Positive Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Leadership\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/7",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Positive Leadership"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Forensische Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/8",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Forensische Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kriminalpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/9",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Kriminalpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das lebenslange Lernen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/10",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das lebenslange Lernen"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Pädagogische und psychologische Lerntheorien unter Berücksichtigung der Digitalisierung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/11",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Pädagogische und psychologische Lerntheorien unter Berücksichtigung der Digitalisierung"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungsspezifische, neuropsychologische Erkrankungen und ihre Rehabilitation\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/12",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Störungsspezifische, neuropsychologische Erkrankungen und ihre Rehabilitation"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Klinische Psychologie für psychosomatische, chronische Erkrankungen \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/13",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Klinische Psychologie für psychosomatische, chronische Erkrankungen"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungen und Interventionen im Kindes- und Jugendalter\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/14",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Störungen und Interventionen im Kindes- und Jugendalter"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitsförderung und Prävention in der Kindheitspädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/15",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitsförderung und Prävention in der Kindheitspädagogik"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Lernumwelten für Kinder und Jugendliche\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/16",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Lernumwelten für Kinder und Jugendliche"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungen und Interventionen im Kindes- und Jugendalter\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/17",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Störungen und Interventionen im Kindes- und Jugendalter"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digital Mental Health\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/18",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Digital Mental Health"
+      }
+    },
+    {
+      "id": "psy.wpf.a.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"E-Health\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/19",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "E-Health"
+      }
+    },
+    {
+      "id": "psy.wpf.b",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich B",
+      "source": {
+        "excerpt": "Wahlpflichtmodul B (es sind 10 ECTS Punkte zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul B (es sind 10 ECTS Punkte zu wählen)"
+    },
+    {
+      "id": "psy.wpf.b.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sportpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Sportpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Stressmanagement und Entspannung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Stressmanagement und Entspannung"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Angewandte Personalentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Angewandte Personalentwicklung"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: KI im Personalmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: KI im Personalmanagement"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Wirtschaftspsychologie in der Praxis \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Wirtschaftspsychologie in der Praxis"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Aktuelle Themen in der Wirtschaftspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Aktuelle Themen in der Wirtschaftspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Bildung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/6",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Positive Bildung"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Interventionen der Positiven Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/7",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Interventionen der Positiven Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Verkehrspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/8",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Verkehrspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Gutachtenerstellung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/9",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Gutachtenerstellung"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Didaktik und Methodik von E-Learning und digitalen Medien\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/10",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Didaktik und Methodik von E-Learning und digitalen Medien"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: E-Learning\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/11",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: E-Learning"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungen und Interventionen im Kindes- und Jugendalter\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/12",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Störungen und Interventionen im Kindes- und Jugendalter"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gerontopsychiatrie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/13",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Gerontopsychiatrie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Gerontopsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/14",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Gerontopsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitsförderung und Prävention in der Kindheitspädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/15",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Gesundheitsförderung und Prävention in der Kindheitspädagogik"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Kinderschutz\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/16",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Kinderschutz"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"mHealth: Monitoring und Interventionen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/17",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "mHealth: Monitoring und Interventionen"
+      }
+    },
+    {
+      "id": "psy.wpf.b.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Transformation und Ethik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/18",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Digitale Transformation und Ethik im Gesundheitswesen"
+      }
+    },
+    {
+      "id": "psy.wpf.c",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich C",
+      "source": {
+        "excerpt": "Wahlpflichtmodul C (es sind 10 ECTS Punkte zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul C (es sind 10 ECTS Punkte zu wählen)"
+    },
+    {
+      "id": "psy.wpf.c.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspsychologie: Stress und Coping\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitspsychologie: Stress und Coping"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalpsychologie \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Personalpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalmarketing und -entwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Personalmarketing und -entwicklung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Marktpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/4",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Marktpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Konsumentenverhalten\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/5",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Konsumentenverhalten"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/6",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Positive Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Leadership\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/7",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Positive Leadership"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Forensische Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/8",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Forensische Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kriminalpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/9",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Kriminalpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das lebenslange Lernen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/10",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in das lebenslange Lernen"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Pädagogische und psychologische Lerntheorien unter Berücksichtigung der Digitalisierung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/11",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Pädagogische und psychologische Lerntheorien unter Berücksichtigung der Digitalisierung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungsspezifische, neuropsychologische Erkrankungen und ihre Rehabilitation\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/12",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Störungsspezifische, neuropsychologische Erkrankungen und ihre Rehabilitation"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Klinische Psychologie für psychosomatische, chronische Erkrankungen \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/13",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Klinische Psychologie für psychosomatische, chronische Erkrankungen"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Störungen und Interventionen im Kindes- und Jugendalter\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/14",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Störungen und Interventionen im Kindes- und Jugendalter"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitsförderung und Prävention in der Kindheitspädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/15",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitsförderung und Prävention in der Kindheitspädagogik"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Lernumwelten für Kinder und Jugendliche\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/16",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Lernumwelten für Kinder und Jugendliche"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digital Mental Health\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/17",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Digital Mental Health"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"E-Health\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/18",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "E-Health"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sportpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/19",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Sportpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c21",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Stressmanagement und Entspannung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/20",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Stressmanagement und Entspannung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c22",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Angewandte Personalentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/21",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Angewandte Personalentwicklung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c23",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: KI im Personalmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/22",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: KI im Personalmanagement"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c24",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Wirtschaftspsychologie in der Praxis \"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/23",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Wirtschaftspsychologie in der Praxis"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c25",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Aktuelle Themen in der Wirtschaftspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/24",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Aktuelle Themen in der Wirtschaftspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c26",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Bildung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/25",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Positive Bildung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c27",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Interventionen der Positiven Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/26",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Interventionen der Positiven Psychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c28",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Verkehrspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/27",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Verkehrspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c29",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Gutachtenerstellung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/28",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Gutachtenerstellung"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c30",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Didaktik und Methodik von E-Learning und digitalen Medien\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/29",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Didaktik und Methodik von E-Learning und digitalen Medien"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c31",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: E-Learning\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/30",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: E-Learning"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c32",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gerontopsychiatrie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/31",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gerontopsychiatrie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c33",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Gerontopsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/32",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Gerontopsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c34",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Kinderschutz\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/33",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Kinderschutz"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c35",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"mHealth: Monitoring und Interventionen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/34",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "mHealth: Monitoring und Interventionen"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c36",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Transformation und Ethik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/35",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Digitale Transformation und Ethik im Gesundheitswesen"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c37",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Werbepsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/36",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Werbepsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c38",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Betriebspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/37",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Betriebspsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c39",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Medienpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/38",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Medienpsychologie"
+      }
+    },
+    {
+      "id": "psy.wpf.c.c40",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Systemische Beratung und Coaching\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/39",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Systemische Beratung und Coaching"
+      }
+    },
+    {
+      "id": "psy.fee.36",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":378.31,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 399,
+        "months": 36,
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "psy.timemodel.36",
+      "kind": "structured",
+      "label": "Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":378.31,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Schnell zum Abschluss.",
+          "Für alle, die sich voll auf ihr Studium konzentrieren wollen.",
+          "Ca. 40 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.",
+        "months": 36,
+        "subtitle": "Höheres Lerntempo – Vollgas",
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "psy.fee.48",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":328.48,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 344,
+        "months": 48,
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "psy.timemodel.48",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":328.48,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Unsere Empfehlung und beliebt bei IU-Studis.",
+          "Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.",
+          "Ca. 30 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.",
+        "months": 48,
+        "subtitle": "Mittleres Lerntempo – Gleichmäßigkeit",
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "psy.fee.72",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":248.65,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 259,
+        "months": 72,
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "psy.timemodel.72",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":248.65,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Besonders entspannt Lernen mit wenig Wochenpensum.",
+          "Ideal bei vielen anderen Verpflichtungen.",
+          "Ca. 20 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.",
+        "months": 72,
+        "subtitle": "Niedriges Lerntempo – Flexibilität",
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "psy.cost.4",
+      "kind": "structured",
+      "label": "Zusatzkosten: Graduierungsgebühren",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.",
+        "title": "Graduierungsgebühren"
+      }
+    },
+    {
+      "id": "psy.fee.graduation",
+      "kind": "structured",
+      "label": "Graduierungsgebühr",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "amount": 699,
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "psy.cost.38",
+      "kind": "structured",
+      "label": "Zusatzkosten: Kosten für Anreise, Unterkunft und Verpflegung",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Für den Pflichtkurs &#34;Experimentelle Forschung&#34; ist ein Präsenzseminar in Frankfurt verpflichtend zu belegen, bei dem ggf. die Reise- und Unterkunftskosten selbst übernommen werden müssen.</p>\",\"id\":38,\"title\":\"Kosten für Anreise, Unterkunft und Verpflegung\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Für den Pflichtkurs \"Experimentelle Forschung\" ist ein Präsenzseminar in Frankfurt verpflichtend zu belegen, bei dem ggf. die Reise- und Unterkunftskosten selbst übernommen werden müssen.",
+        "title": "Kosten für Anreise, Unterkunft und Verpflegung"
+      }
+    },
+    {
+      "id": "psy.cost.1",
+      "kind": "structured",
+      "label": "Zusatzkosten: Optionale Zusatzkosten für internationalen Skriptversand",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. <br /><br /><em>*Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern</em></p>\",\"id\":1,\"title\":\"Optionale Zusatzkosten für internationalen Skriptversand\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. *Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern",
+        "title": "Optionale Zusatzkosten für internationalen Skriptversand"
+      }
+    },
+    {
+      "id": "psy.cost.8",
+      "kind": "structured",
+      "label": "Zusatzkosten: Zusatzinformationen",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. <br /><br />Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.</p>\",\"id\":8,\"title\":\"Zusatzinformationen\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/3",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.",
+        "title": "Zusatzinformationen"
+      }
+    },
+    {
+      "id": "psy.admission.1",
+      "kind": "structured",
+      "label": "Zulassung: Mit (Fach-)Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. <br /><br />Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwor…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Mit (Fach-)Abitur",
+        "text": "Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwortet Dir hierzu alle Deine Fragen. *Für Bewerber:innen mit internationalen Schulabschlüssen (z.B. IB-Diploma) oder im Ausland erworbenen Schulabschlüssen führt die Hochschule eine Gleichwertigkeitsprüfung (gemäß Anabin) durch."
+      }
+    },
+    {
+      "id": "psy.admission.2",
+      "kind": "structured",
+      "label": "Zulassung: Ohne Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur:</p><ul><li><p>Einen Meisterbrief oder </p></li><li><p>Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder </p></li><li><p>Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachw…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Ohne Abitur",
+        "text": "Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur: • Einen Meisterbrief oder • Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder • Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachweisen. *Wenn Du Deine berufliche Ausbildung und Berufserfahrung innerhalb Europas, aber außerhalb von Deutschland, abgeschlossen hast, führt die Hochschule eine Gleichwertigkeitsprüfung durch. Ausbildungen aus der EU können dann als gleichwertig akzeptiert werden, wenn eine mit einer deutschen Berufsausbildung vergleichbare Berufsausbildung auf dem Niveau DQR 4 vorliegt."
+      }
+    },
+    {
+      "id": "psy.admission.3",
+      "kind": "structured",
+      "label": "Zulassung: Deutschkenntnisse",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen:</p><ul><li><p>TestDaF (TND4, mind. 4 Punkte in allen Teilbereichen)</p></li><li><p>DSH (DSH-2)</p></li><li><p>Telc (Telc Deutsch C1)</p></li><li><p>ÖSD (ÖSD C1)</p><p></p></li></ul><p>*Es liegt im Ermessen der IU Internationale Hochschule gfls. auch andere Sprachzertifikate Deutsch C1 (GER) zu akzeptieren.<br /><strong>Beachte:</strong> Der Nachweis muss vor Studienstart erfolgen und darf in der Rege…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/2",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Deutschkenntnisse",
+        "text": "Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen: • TestDaF (TND4, mind. 4 Punkte in allen Teilbereichen) • DSH (DSH-2) • Telc (Telc Deutsch C1) • ÖSD (ÖSD C1) *Es liegt im Ermessen der IU Internationale Hochschule gfls. auch andere Sprachzertifikate Deutsch C1 (GER) zu akzeptieren. Beachte: Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein."
+      }
+    },
+    {
+      "id": "psy.cta.infomaterial",
+      "kind": "structured",
+      "label": "Infomaterial anfordern (Formular auf der Programmseite)",
+      "source": {
+        "excerpt": "{\"_uid\":\"1f370b0e-d840-494b-a37a-47de811f9978\",\"component\":\"generic-relation\",\"content\":[{\"_uid\":\"b4a4991d-c767-45ae-a9b6-dff496937600\",\"alignment\":\"start\",\"component\":\"headline\",\"description\":{\"content\":[{\"type\":\"paragraph\"}],\"type\":\"doc\"},\"headline\":\"Jetzt Studienbroschüre anfordern - digital & interaktiv\",\"highlighted\":false,\"iconBefore\":\"\",\"semanticElement\":\"h2\",\"size\":\"h2\",\"subline\":\"\"},{\"_uid\":\"816a2cca-e8fa-452b-80ab-e39400772c0a\",\"component\":\"grid\",\"content\":[{\"_uid\":\"08c16125-5b02-460b-bc08-d1e983ce7b42\",\"backgroundColor\":\"\",\"colSpan\":\"8\",\"colStart\":\"\",\"component\":\"column\",\"content\":[…",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/1565dd3c-2893-4fed-96c8-5a4ab33bf86f/content",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Studienbroschüre anfordern",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "psy.cta.beratung",
+      "kind": "structured",
+      "label": "Studienberatung: Rückruf vereinbaren",
+      "source": {
+        "excerpt": "{\"_uid\":\"b033149e-baa4-4662-9573-5cfa0c2678ab\",\"callbackForm\":\"c8df615b-2273-4410-a71c-5ce28dced91b\",\"chatConversationTemplate\":\"\",\"component\":\"contact-option\",\"description\":\"\",\"headline\":\"Rückruf vereinbaren\",\"link\":\"\",\"type\":\"callback\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/contactBubbleGroup/options/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Rückruf vereinbaren",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "psy.cta.bewerben",
+      "kind": "structured",
+      "label": "Online bewerben",
+      "source": {
+        "excerpt": "{\"_uid\":\"eff78035-f031-4bc5-b421-ed9dc1f37ce0\",\"buttonType\":\"default\",\"checkHrefForExistence\":false,\"component\":\"button\",\"disabled\":false,\"href\":{\"cached_url\":\"obw/fs\",\"fieldtype\":\"multilink\",\"id\":\"d04c8cd5-b7bf-4eba-9841-05cc27ee4773\",\"linktype\":\"story\",\"url\":\"\"},\"iconAfter\":\"\",\"iconBefore\":\"\",\"isObw\":true,\"notExistingText\":\"\",\"passQueryParameter\":false,\"submit\":false,\"text\":\"Studienplatz sichern\",\"trackingEventname\":\"\",\"trackingLabel\":\"\",\"trackingPosition\":\"\",\"trackingType\":\"\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/sideContent/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Studienplatz sichern",
+        "url": "https://www.iu.de/obw/fs"
+      }
+    },
+    {
+      "id": "psy.career.1",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Junior Organisationsberater:in",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/0/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/12/content/1/content/0/items/0",
+        "title": "Junior Organisationsberater:in"
+      }
+    },
+    {
+      "id": "psy.career.2",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Psychosoziale:r Berater:in",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/1/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/12/content/1/content/0/items/1",
+        "title": "Psychosoziale:r Berater:in"
+      }
+    },
+    {
+      "id": "psy.career.3",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Personalentwickler:in",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/2/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/12/content/1/content/0/items/2",
+        "title": "Personalentwickler:in"
+      }
+    },
+    {
+      "id": "psy.faq.1",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Kann ich Psychologie online studieren?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/0/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/0",
+        "title": "Kann ich Psychologie online studieren?"
+      }
+    },
+    {
+      "id": "psy.faq.2",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Wie funktioniert das Online-Studium Psychologie?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/1/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/1",
+        "title": "Wie funktioniert das Online-Studium Psychologie?"
+      }
+    },
+    {
+      "id": "psy.faq.3",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Inhalte hat das Fernstudium Psychologie?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/2/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/2",
+        "title": "Welche Inhalte hat das Fernstudium Psychologie?"
+      }
+    },
+    {
+      "id": "psy.faq.4",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Kann ich mit dem Fernstudium Psychologie Psychotherapeut:in werden?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/3/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/3",
+        "title": "Kann ich mit dem Fernstudium Psychologie Psychotherapeut:in werden?"
+      }
+    },
+    {
+      "id": "psy.faq.5",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Berufsbezeichnung darf ich nach meinem Fernstudium Psychologie führen?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/4/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/4",
+        "title": "Welche Berufsbezeichnung darf ich nach meinem Fernstudium Psychologie führen?"
+      }
+    },
+    {
+      "id": "psy.faq.6",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Berufsperspektiven bietet das Fernstudium Psychologie?",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/5/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/5",
+        "title": "Welche Berufsperspektiven bietet das Fernstudium Psychologie?"
+      }
+    },
+    {
+      "id": "psy.faq.7",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Wie lange dauert ein Psychologie-Fernstudium? ",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/6/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/6",
+        "title": "Wie lange dauert ein Psychologie-Fernstudium?"
+      }
+    },
+    {
+      "id": "psy.faq.8",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Ist das Fernstudium in der Psychologie staatlich anerkannt? ",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/7/title",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/20/content/1/items/7",
+        "title": "Ist das Fernstudium in der Psychologie staatlich anerkannt?"
+      }
+    },
+    {
+      "id": "psy.image.hero",
+      "kind": "structured",
+      "label": "Titelbild",
+      "source": {
+        "excerpt": "{\"alt\":\"Bachelor Psychologie: Student unterhält sich mit Kommilitonen\",\"aspect_ratio\":1.7777777777777777,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iugroup/image/upload/v1770911328/2601-Web-Medium-Hero-Bachelor-Psychologie_psci4t.webp\",\"focus\":\"\",\"height\":2250,\"id\":\"\",\"is_external_url\":false,\"meta_data\":[],\"name\":\"\",\"public_id\":\"2601-Web-Medium-Hero-Bachelor-Psychologie_psci4t\",\"source\":\"\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/header/0/characterImage",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Bachelor Psychologie: Student unterhält sich mit Kommilitonen",
+        "file": "sources/psychologie/images/hero.webp"
+      }
+    },
+    {
+      "id": "psy.image.career",
+      "kind": "structured",
+      "label": "Bild Karriere",
+      "source": {
+        "excerpt": "{\"alt\":\"Gruppe von Leuten bei einer Diskussion\",\"aspect_ratio\":1.4998125234345707,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iubh/image/upload/v1602750156/04%20-%20Karriere/Bachelor/Psychologie/2010-psychologie-karriere-3_zb3wvg.jpg\",\"focus\":\"\",\"height\":2667,\"id\":\"\",\"is_external_url\":false,\"meta_data\":{\"real\":true},\"name\":\"\",\"public_id\":\"04 - Karriere/Bachelor/Psychologie/2010-psychologie-karriere-3_zb3wvg\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/image",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Gruppe von Leuten bei einer Diskussion",
+        "file": "sources/psychologie/images/career.jpg"
+      }
+    },
+    {
+      "id": "psy.pdf.studienablaufplan",
+      "kind": "structured",
+      "label": "Studienablaufplan",
+      "source": {
+        "excerpt": "{\"title\":\"Studienablaufplan\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1747288702/sap_ba_psychologie_180_FS-BAPS-01_de_fs_pxpx4u.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/0",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "title": "Studienablaufplan",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1747288702/sap_ba_psychologie_180_FS-BAPS-01_de_fs_pxpx4u.pdf"
+      }
+    },
+    {
+      "id": "psy.pdf.modulhandbuch",
+      "kind": "structured",
+      "label": "Modulhandbuch",
+      "source": {
+        "excerpt": "{\"title\":\"Modulhandbuch\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/1",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "title": "Modulhandbuch",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      }
+    },
+    {
+      "id": "psy.model.fernstudium",
+      "kind": "structured",
+      "label": "Studienmodell Fernstudium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:31.199Z",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "degree": "B.Sc.",
+        "ects": 180,
+        "label": "Fernstudium",
+        "locations": "Online",
+        "semesters": 6,
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsep01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in die Psychologie",
+      "source": {
+        "excerpt": "Der Kurs \"Einführung in die Psychologie\" verfolgt das Ziel, ein Grundverständnis von Psychologie als empirische Wissenschaft weiterzugeben, Basisinformationen zu erklären, die sich in weiteren Studieninhalten wiederfinden, den Studierenden einen Überblick über die Inhalte der Psychologie zu ermöglichen sowie den individuellen Prozess einer psychologischberufsbezogenen Persönlichkeitsentwicklung anzustoßen. Er vermittelt den Studierenden eine realistische Einschätzungsmöglichkeit, was das Studium der Psychologie bzw. der Beruf des Psychologen wirklich umfasst und bietet daher den Studierenden auch die Möglichkeit, die eigenen Erwartungen mit vorhandenen Vorstellungen abzugleichen und ggf. anzupassen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 17,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Einführung in die Psychologie",
+        "courseFact": "psy.sem1.c1",
+        "description": "Der Kurs \"Einführung in die Psychologie\" verfolgt das Ziel, ein Grundverständnis von Psychologie als empirische Wissenschaft weiterzugeben, Basisinformationen zu erklären, die sich in weiteren Studieninhalten wiederfinden, den Studierenden einen Überblick über die Inhalte der Psychologie zu ermöglichen sowie den individuellen Prozess einer psychologischberufsbezogenen Persönlichkeitsentwicklung anzustoßen. Er vermittelt den Studierenden eine realistische Einschätzungsmöglichkeit, was das Studium der Psychologie bzw. der Beruf des Psychologen wirklich umfasst und bietet daher den Studierenden auch die Möglichkeit, die eigenen Erwartungen mit vorhandenen Vorstellungen abzugleichen und ggf. anzupassen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbwirpsg01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+      "source": {
+        "excerpt": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 24,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+        "courseFact": "psy.sem1.c2",
+        "description": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsaplema01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Allgemeine Psychologie: Lernen, Emotion, Motivation und Aufmerksamkeit",
+      "source": {
+        "excerpt": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Lernen, Motivation, Emotion, Aufmerksamkeit und Bewusstsein aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 31,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Allgemeine Psychologie: Lernen, Emotion, Motivation und Aufmerksamkeit",
+        "courseFact": "psy.sem1.c3",
+        "description": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Lernen, Motivation, Emotion, Aufmerksamkeit und Bewusstsein aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlpops02-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Grundlagen der Arbeits- und Organisationspsychologie",
+      "source": {
+        "excerpt": "Die Zusammenarbeit von Menschen in Organisationen wird ganz entscheidend von den formellen und informellen Prozessen der Interaktion und Kommunikation determiniert. Der Kurs befasst sich mit den theoretischen Grundlagen, Konzepten und Methoden der Arbeits- und Organisationsgestaltung und nimmt dabei die Auswirkungen auf das Erleben und Handeln der verschiedenen Organisationsmitglieder in den Blick.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 38,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Grundlagen der Arbeits- und Organisationspsychologie",
+        "courseFact": "psy.sem1.c5",
+        "description": "Die Zusammenarbeit von Menschen in Organisationen wird ganz entscheidend von den formellen und informellen Prozessen der Interaktion und Kommunikation determiniert. Der Kurs befasst sich mit den theoretischen Grundlagen, Konzepten und Methoden der Arbeits- und Organisationsgestaltung und nimmt dabei die Auswirkungen auf das Erleben und Handeln der verschiedenen Organisationsmitglieder in den Blick."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpglve01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Lernen von Erwachsenen",
+      "source": {
+        "excerpt": "Der Kurs dient der Einführung in die zentralen Grundbegriffe der Erwachsenenbildung, der unterschiedlichen wissenschaftlichen Sichtweisen auf das Erwachsenenalter und in das Thema Lernen, einschließlich der Lernforschung. Mit diesem erlernten Wissen erstellen die Studierenden zu einem Fachthema eine Hausarbeit. Die Studierenden stellen so unter Beweis, dass sie in der Lage sind, sich selbstständig in das Thema einzuarbeiten und die gewonnenen Erkenntnisse strukturiert zu dokumentieren und zu präsentieren.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 46,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Lernen von Erwachsenen",
+        "courseFact": "psy.sem1.c6",
+        "description": "Der Kurs dient der Einführung in die zentralen Grundbegriffe der Erwachsenenbildung, der unterschiedlichen wissenschaftlichen Sichtweisen auf das Erwachsenenalter und in das Thema Lernen, einschließlich der Lernforschung. Mit diesem erlernten Wissen erstellen die Studierenden zu einem Fachthema eine Hausarbeit. Die Studierenden stellen so unter Beweis, dass sie in der Lage sind, sich selbstständig in das Thema einzuarbeiten und die gewonnenen Erkenntnisse strukturiert zu dokumentieren und zu präsentieren."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpseewp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in die empirisch-wissenschaftliche Psychologie",
+      "source": {
+        "excerpt": "Der Kurs \"Einführung in die empirisch-wissenschaftliche Psychologie\" vermittelt grundlegende Informationen und Übersichten über die Psychologie als Wissenschaft. Dieser Kurs konzentriert sich auf die Empirie als Methode der Erkenntnisgewinnung und des Wissenszuwachses. Er erläutert grundlegende Begrifflichkeiten wie z.B. Variable, Hypothesen, Hypothesentestung, Operationalisierung oder Messen etc., deren fachgerechte, sprachliche Benutzung für psychologische Kommunikation unabdingbar ist. Zusätzlich bietet der Kurs eine grobe Gliederung der Psychologie als empirische Wissenschaft, die dem Studierenden als Grundlage zur Einordnung später folgender methodischer Inhalte, wie z.B. Statistik, Forschungsmethoden oder Diagnostik dient. Es entstehen so Schubladen, die sich im weiteren Studienverlauf mit dem entsprechenden Content füllen lassen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 64,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Einführung in die empirisch-wissenschaftliche Psychologie",
+        "courseFact": "psy.sem2.c1",
+        "description": "Der Kurs \"Einführung in die empirisch-wissenschaftliche Psychologie\" vermittelt grundlegende Informationen und Übersichten über die Psychologie als Wissenschaft. Dieser Kurs konzentriert sich auf die Empirie als Methode der Erkenntnisgewinnung und des Wissenszuwachses. Er erläutert grundlegende Begrifflichkeiten wie z.B. Variable, Hypothesen, Hypothesentestung, Operationalisierung oder Messen etc., deren fachgerechte, sprachliche Benutzung für psychologische Kommunikation unabdingbar ist. Zusätzlich bietet der Kurs eine grobe Gliederung der Psychologie als empirische Wissenschaft, die dem Studierenden als Grundlage zur Einordnung später folgender methodischer Inhalte, wie z.B. Statistik, Forschungsmethoden oder Diagnostik dient. Es entstehen so Schubladen, die sich im weiteren Studienverlauf mit dem entsprechenden Content füllen lassen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsesws01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in die sozialwissenschaftliche Statistik",
+      "source": {
+        "excerpt": "Im Kurs werden grundlegende Verfahren der beschreibenden und schließenden Statistik behandelt. In den Kurslektionen zur beschreibenden Statistik werden Maße der zentralen Tendenz und Dispersionsmaße im univariaten Bereich sowie Maße der Korrelation und Kontingenzmaße im bivariaten Bereich vorgestellt. In der Wahrscheinlichkeitsrechnung werden anschließend Regeln der Wahrscheinlichkeit und theoretische Verteilungen behandelt und die Inferenzstatistik fokussiert Methoden des Schließens von Ergebnissen einer Stichprobe auf die Grundgesamtheit, wobei sowohl frequentistische als auch bayesianische Methoden berücksichtigt werden. Im Mittelpunkt des Kurses stehen die beiden Fragen: Wie kann eine Stichprobe einheitlich und damit vergleichend beschrieben werden und inwieweit sind die gefundenen Ergebnisse der Stichprobe auf die Grundgesamtheit übertragbar?",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 71,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Einführung in die sozialwissenschaftliche Statistik",
+        "courseFact": "psy.sem2.c2",
+        "description": "Im Kurs werden grundlegende Verfahren der beschreibenden und schließenden Statistik behandelt. In den Kurslektionen zur beschreibenden Statistik werden Maße der zentralen Tendenz und Dispersionsmaße im univariaten Bereich sowie Maße der Korrelation und Kontingenzmaße im bivariaten Bereich vorgestellt. In der Wahrscheinlichkeitsrechnung werden anschließend Regeln der Wahrscheinlichkeit und theoretische Verteilungen behandelt und die Inferenzstatistik fokussiert Methoden des Schließens von Ergebnissen einer Stichprobe auf die Grundgesamtheit, wobei sowohl frequentistische als auch bayesianische Methoden berücksichtigt werden. Im Mittelpunkt des Kurses stehen die beiden Fragen: Wie kann eine Stichprobe einheitlich und damit vergleichend beschrieben werden und inwieweit sind die gefundenen Ergebnisse der Stichprobe auf die Grundgesamtheit übertragbar?"
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsapwgsdp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen",
+      "source": {
+        "excerpt": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Wahrnehmung, Gedächtnis, Sprache sowie Denken und Problemlösen aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen, wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 78,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen",
+        "courseFact": "psy.sem2.c3",
+        "description": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Wahrnehmung, Gedächtnis, Sprache sowie Denken und Problemlösen aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen, wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpspsi01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Psychologie der sozialen Interaktion",
+      "source": {
+        "excerpt": "Die Sozialpsychologie beschäftigt sich mit den Auswirkungen tatsächlicher oder vorgestellter Gegenwart anderer Menschen auf das Verhalten und Erleben des Einzelnen. In diesem Zusammenhang werden Einstellungen, das Selbst, Attributionstheorien, sozialer Einfluss, Aggressionen und Hilfeverhalten näher betrachtet. Die Sozialpsychologie sieht sich mit methodischen Besonderheiten konfrontiert, die sich auf ihre speziellen Verfahrensweisen auswirken. Innerhalb der unterschiedlichen Themenbereiche wird das Verhalten zwischen Gruppen und innerhalb von Gruppen sowie der Einfluss von Vorurteilen, Gruppenkonflikten, Gewalt und Hilfeverhalten auf Gruppen betrachtet. Am Ende des Kurses werden kulturelle Unterschiede der Sozialpsychologie untersucht.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 86,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Psychologie der sozialen Interaktion",
+        "courseFact": "psy.sem2.c4",
+        "description": "Die Sozialpsychologie beschäftigt sich mit den Auswirkungen tatsächlicher oder vorgestellter Gegenwart anderer Menschen auf das Verhalten und Erleben des Einzelnen. In diesem Zusammenhang werden Einstellungen, das Selbst, Attributionstheorien, sozialer Einfluss, Aggressionen und Hilfeverhalten näher betrachtet. Die Sozialpsychologie sieht sich mit methodischen Besonderheiten konfrontiert, die sich auf ihre speziellen Verfahrensweisen auswirken. Innerhalb der unterschiedlichen Themenbereiche wird das Verhalten zwischen Gruppen und innerhalb von Gruppen sowie der Einfluss von Vorurteilen, Gruppenkonflikten, Gewalt und Hilfeverhalten auf Gruppen betrachtet. Am Ende des Kurses werden kulturelle Unterschiede der Sozialpsychologie untersucht."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsepd01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in die psychologische Diagnostik",
+      "source": {
+        "excerpt": "Die psychologische Diagnostik ist im Bereich der methodischen Teilgebiete der Psychologie anzusiedeln. Zusammen mit der Statistik bildet sie die Grundlagen für wissenschaftlich fundierte, psychologische und damit qualitativ hochwertige Arbeitsergebnisse der psychologischen Profession. Im Mittelpunkt des Kurses stehen daher die Testtheorie und Testkonstruktion sowie die Konzepte psychologischer Diagnostik und die Zielsetzung des diagnostischen Prozesses. Der Kurs wird abgerundet durch arbeitsbezogene Qualitätsstandards der Diagnostik, Standards für das Testen sowie allgemeine rechtliche und berufsethische Richtlinien für Psychologen, die diagnostische Relevanz haben.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 93,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Einführung in die psychologische Diagnostik",
+        "courseFact": "psy.sem2.c5",
+        "description": "Die psychologische Diagnostik ist im Bereich der methodischen Teilgebiete der Psychologie anzusiedeln. Zusammen mit der Statistik bildet sie die Grundlagen für wissenschaftlich fundierte, psychologische und damit qualitativ hochwertige Arbeitsergebnisse der psychologischen Profession. Im Mittelpunkt des Kurses stehen daher die Testtheorie und Testkonstruktion sowie die Konzepte psychologischer Diagnostik und die Zielsetzung des diagnostischen Prozesses. Der Kurs wird abgerundet durch arbeitsbezogene Qualitätsstandards der Diagnostik, Standards für das Testen sowie allgemeine rechtliche und berufsethische Richtlinien für Psychologen, die diagnostische Relevanz haben."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsbpngp01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Biologische Psychologie: Neurobiologische Grundlagen der Psychologie",
+      "source": {
+        "excerpt": "In der Biopsychologie erlernen die Studierenden die anatomischen, physiologischen, pharmakologischen und biologischen Grundlagen menschlichen Erlebens und Verhaltens. Der Kurs fokussiert innerhalb dieses Themenbereiches die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der dazugehörigen Sinnesorgane. Das Konzept ist dabei so aufgebaut, dass es sich von der kleinsten molekularen Ebene chemischer Prozesse und der entsprechenden Physiologie, über zusammenhängende, neuroanatomische Strukturen bis hin zu einem gesamtevolutionären Konzept entwickelt. Die Biopsychologie gehört damit zu den Grundlagenfächern der Psychologie, die die biopsychologischen Grundlagen für die Inhalte der Allgemeinen Psychologie vermittelt. Darüber behandelt die Biopsychologie die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der Sinnesorgane, die ein grundlegendes Verständnis psychologisch-psychiatrischer Erkrankungen der Klinischen Psychologie ermöglicht.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 100,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Biologische Psychologie: Neurobiologische Grundlagen der Psychologie",
+        "courseFact": "psy.sem2.c6",
+        "description": "In der Biopsychologie erlernen die Studierenden die anatomischen, physiologischen, pharmakologischen und biologischen Grundlagen menschlichen Erlebens und Verhaltens. Der Kurs fokussiert innerhalb dieses Themenbereiches die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der dazugehörigen Sinnesorgane. Das Konzept ist dabei so aufgebaut, dass es sich von der kleinsten molekularen Ebene chemischer Prozesse und der entsprechenden Physiologie, über zusammenhängende, neuroanatomische Strukturen bis hin zu einem gesamtevolutionären Konzept entwickelt. Die Biopsychologie gehört damit zu den Grundlagenfächern der Psychologie, die die biopsychologischen Grundlagen für die Inhalte der Allgemeinen Psychologie vermittelt. Darüber behandelt die Biopsychologie die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der Sinnesorgane, die ein grundlegendes Verständnis psychologisch-psychiatrischer Erkrankungen der Klinischen Psychologie ermöglicht."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsepsy01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Entwicklungspsychologie",
+      "source": {
+        "excerpt": "Die \"Entwicklungspsychologie\" gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit der Entwicklung menschlichen Erlebens und Verhaltens über die Lebensspanne - von der vorgeburtlichen Entwicklung bis zum Tod. Die Entwicklungspsychologie fokussiert dabei die Themen der Allgemeinen Psychologie. Sie stellt dadurch die Basis für z. B. die Gerontopsychologie, Kinder- und Jugendlichenpsychologie, Klinische Psychologie oder auch für die Gesundheitspsychologie im Bereich der Gesundheitsförderung/Prävention im Setting- oder Lebensphasenansatz dar. Die Entwicklungspsychologie erfasst im Schwerpunkt die normativ verlaufende Entwicklung und eröffnet damit aber auch gleichzeitig Erklärungs- und Interventionsansätze zur Förderung gelungener Entwicklung bzw. Interventionen für missglückte oder gestörte Entwicklung.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 107,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Entwicklungspsychologie",
+        "courseFact": "psy.sem3.c1",
+        "description": "Die \"Entwicklungspsychologie\" gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit der Entwicklung menschlichen Erlebens und Verhaltens über die Lebensspanne - von der vorgeburtlichen Entwicklung bis zum Tod. Die Entwicklungspsychologie fokussiert dabei die Themen der Allgemeinen Psychologie. Sie stellt dadurch die Basis für z. B. die Gerontopsychologie, Kinder- und Jugendlichenpsychologie, Klinische Psychologie oder auch für die Gesundheitspsychologie im Bereich der Gesundheitsförderung/Prävention im Setting- oder Lebensphasenansatz dar. Die Entwicklungspsychologie erfasst im Schwerpunkt die normativ verlaufende Entwicklung und eröffnet damit aber auch gleichzeitig Erklärungs- und Interventionsansätze zur Förderung gelungener Entwicklung bzw. Interventionen für missglückte oder gestörte Entwicklung."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsgpk01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Grundlagen psychologischer Konzepte",
+      "source": {
+        "excerpt": "Der Kurs hat starke Vernetzungen zu den psychologischen Grundlagenfächern Allgemeine Psychologie, Entwicklungspsychologie, Differentielle und Persönlichkeitspsychologie sowie Psychologie der sozialen Interaktion. Hier findet sich jeweils ein komplettes Themengebiet aus den entsprechenden Grundlagenfächern. Die \"Handlungssteuerung\" erklärt den Ablauf und die Steuerung kontrollierter Handlungen. Das Kapitel ,,InterindividuelleUnterschiede\" diskutiert umfassend das Themen Intelligenz und fokussiert auf die Vorstellung von quantitativen Verfahren der Erfassung dieser und weiterer Aspekte der Persönlichkeit.Die ,,Entwicklungspsychopathologie\" ist ein interdisziplinärer Ansatz, der unauffälliges und abweichendes Verhalten aus der Wechselbeziehung von Entwicklung und Umwelt begreift. Im Mittelpunkt stehen hier Entwicklungen, welche im Kindesalter einsetzen und bis ins Erwachsenenalter fortbestehen. Das Kapitel ,,Persuasion\" vertieft das Thema soziale Einflussnahme und schlägt eine Brücke zum Anwendungsfach Markt- und Werbepsychologie.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 114,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Grundlagen psychologischer Konzepte",
+        "courseFact": "psy.sem3.c2",
+        "description": "Der Kurs hat starke Vernetzungen zu den psychologischen Grundlagenfächern Allgemeine Psychologie, Entwicklungspsychologie, Differentielle und Persönlichkeitspsychologie sowie Psychologie der sozialen Interaktion. Hier findet sich jeweils ein komplettes Themengebiet aus den entsprechenden Grundlagenfächern. Die \"Handlungssteuerung\" erklärt den Ablauf und die Steuerung kontrollierter Handlungen. Das Kapitel ,,InterindividuelleUnterschiede\" diskutiert umfassend das Themen Intelligenz und fokussiert auf die Vorstellung von quantitativen Verfahren der Erfassung dieser und weiterer Aspekte der Persönlichkeit.Die ,,Entwicklungspsychopathologie\" ist ein interdisziplinärer Ansatz, der unauffälliges und abweichendes Verhalten aus der Wechselbeziehung von Entwicklung und Umwelt begreift. Im Mittelpunkt stehen hier Entwicklungen, welche im Kindesalter einsetzen und bis ins Erwachsenenalter fortbestehen. Das Kapitel ,,Persuasion\" vertieft das Thema soziale Einflussnahme und schlägt eine Brücke zum Anwendungsfach Markt- und Werbepsychologie."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpssht01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Statistik: Hypothesentestung",
+      "source": {
+        "excerpt": "Im Kurs werden grundlegende Arbeitsschritte von der Hypothesenformulierung, über die adäquate Testauswahl, bis zur Hypothesenbeurteilung vermittelt. Der Kern des Kurses bietet verschiedene, gängige statistische Testverfahren an, erläutert ihre Funktionsweise sowie die passenden Datenvoraussetzungen. Am Ende wird das statistische Ergebnis auf die Hypothese zurückgeführt und entsprechend der Prüfkriterien angenommen oder abgelehnt. Der eigene Forschungsprozess sollte bei der Verschriftlichung bezüglich seiner Qualität bewertet werden können.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 120,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Statistik: Hypothesentestung",
+        "courseFact": "psy.sem3.c3",
+        "description": "Im Kurs werden grundlegende Arbeitsschritte von der Hypothesenformulierung, über die adäquate Testauswahl, bis zur Hypothesenbeurteilung vermittelt. Der Kern des Kurses bietet verschiedene, gängige statistische Testverfahren an, erläutert ihre Funktionsweise sowie die passenden Datenvoraussetzungen. Am Ende wird das statistische Ergebnis auf die Hypothese zurückgeführt und entsprechend der Prüfkriterien angenommen oder abgelehnt. Der eigene Forschungsprozess sollte bei der Verschriftlichung bezüglich seiner Qualität bewertet werden können."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpskpsl01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Klinische Psychologie: Störungslehre",
+      "source": {
+        "excerpt": "Der Kurs \"Klinische Psychologie: Störungslehre\" vermittelt wissenschaftliche und praktische Kompetenzen zur Erkennung und Behandlung psychischer Störungen. Zur Diagnostik solcher Erkrankungen erhalten die Studierenden in diesem Kurs zuerst ein umfassendes Wissen zu den Ursachen und dem Verlauf psychischer Störungen. Anschließend erarbeiten sie sich ein Grundlagenwissen zu den wichtigsten psychischen Störungsbildern in der Klinischen Psychologie des Erwachsenenalters in Bezug auf ihre Diagnosekriterien, sodass sie in der Lage sind, psychische Störungen zu erkennen, zu benennen und ihre Diagnose zu begründen. Es werden Vernetzungen zu den relevanten Inhalten der psychologischen Grundlagenfächer aufgebaut. Klinische Psychologie wird vielfach mit Psychotherapie gleichgesetzt. Dies entspricht nicht der Kenntnis und der Perspektive der Klinischen Psychologie. Die Klinische Psychologie beschäftigt sich zwar mit der Entstehung und Diagnose psychischer Störungen, fokussiert allerdings im Anschluss die psychosozialen Folgen der Erkrankungen mit dem Schwerpunkt präventiver Maßnahmen und Beratung.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 126,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Klinische Psychologie: Störungslehre",
+        "courseFact": "psy.sem3.c4",
+        "description": "Der Kurs \"Klinische Psychologie: Störungslehre\" vermittelt wissenschaftliche und praktische Kompetenzen zur Erkennung und Behandlung psychischer Störungen. Zur Diagnostik solcher Erkrankungen erhalten die Studierenden in diesem Kurs zuerst ein umfassendes Wissen zu den Ursachen und dem Verlauf psychischer Störungen. Anschließend erarbeiten sie sich ein Grundlagenwissen zu den wichtigsten psychischen Störungsbildern in der Klinischen Psychologie des Erwachsenenalters in Bezug auf ihre Diagnosekriterien, sodass sie in der Lage sind, psychische Störungen zu erkennen, zu benennen und ihre Diagnose zu begründen. Es werden Vernetzungen zu den relevanten Inhalten der psychologischen Grundlagenfächer aufgebaut. Klinische Psychologie wird vielfach mit Psychotherapie gleichgesetzt. Dies entspricht nicht der Kenntnis und der Perspektive der Klinischen Psychologie. Die Klinische Psychologie beschäftigt sich zwar mit der Entstehung und Diagnose psychischer Störungen, fokussiert allerdings im Anschluss die psychosozialen Folgen der Erkrankungen mit dem Schwerpunkt präventiver Maßnahmen und Beratung."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsgaf01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Grundlagen der Anwendungsfelder ABO- und Pädagogische Psychologie",
+      "source": {
+        "excerpt": "Im ersten Teil des Kurses werden zunächst berufliche Menschenbilder über die Geschichte hinweg dargestellt, die in ihren Konsequenzen Arbeit und Organisationen zu ihrer jeweiligen Zeit intensiv geprägt und bestimmt haben. Anschließend werden die beiden bedeutenden Themen \"Führung\" sowie \"Arbeit und Gesundheit\" detailliert besprochen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 132,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Grundlagen der Anwendungsfelder ABO- und Pädagogische Psychologie",
+        "courseFact": "psy.sem3.c5",
+        "description": "Im ersten Teil des Kurses werden zunächst berufliche Menschenbilder über die Geschichte hinweg dargestellt, die in ihren Konsequenzen Arbeit und Organisationen zu ihrer jeweiligen Zeit intensiv geprägt und bestimmt haben. Anschließend werden die beiden bedeutenden Themen \"Führung\" sowie \"Arbeit und Gesundheit\" detailliert besprochen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsapd01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Angewandte psychologische Diagnostik",
+      "source": {
+        "excerpt": "Aufbauend auf Testtheorie und Testkonstruktion wird in diesem Kurs die praktische Bedeutsamkeit der psychologischen Diagnostik fokussiert. Im Mittelpunkt stehen verschiedene Kategorien der Testdiagnostik, innerhalb derer jeweils mindestens drei wichtige konkrete Tests ausführlich dargestellt werden. Der Kurs wird eingerahmt vom aktuellen wissenschaftlichen Stand über Testkennwerte und Qualitätsbeurteilungen in der psychologischen Diagnostik.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 138,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Angewandte psychologische Diagnostik",
+        "courseFact": "psy.sem3.c6",
+        "description": "Aufbauend auf Testtheorie und Testkonstruktion wird in diesem Kurs die praktische Bedeutsamkeit der psychologischen Diagnostik fokussiert. Im Mittelpunkt stehen verschiedene Kategorien der Testdiagnostik, innerhalb derer jeweils mindestens drei wichtige konkrete Tests ausführlich dargestellt werden. Der Kurs wird eingerahmt vom aktuellen wissenschaftlichen Stand über Testkennwerte und Qualitätsbeurteilungen in der psychologischen Diagnostik."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsbpbi01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Biologische Psychologie: Biopsychologische Informationsverarbeitung",
+      "source": {
+        "excerpt": "In der Biologischen Psychologie lernen die Studierenden die anatomischen, physiologischen, pharmakologischen und biologischen Grundlagen menschlichen Erlebens und Verhaltens. Der Kurs \"biopsychologische Informationsverarbeitung\" fokussiert innerhalb dieses Themenbereiches überwiegend die biopsychologischen Grundlagen der psychologischen Phänomene aus der Allgemeinen Psychologie. Im Mittelpunkt stehen hier: Lernen, Aufmerksamkeit und Bewusstsein, Motivation und Emotion sowie Sprache. Die Biologische Psychologie gehört damit zu den Grundlagenfächern der Psychologie, die die biopsychologischen Grundlagen für die Inhalte der Allgemeinen Psychologie vermittelt. Darüber hinaus stellt die Biologische Psychologie die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der Sinnesorgane zur Verfügung, die ein grundlegendes Verständnis psychologisch-psychiatrischer Erkrankungen der Klinischen Psychologie ermöglicht. Teilaspekte werden hier im Bereich von Schlafstörungen, Stress oder Schmerz behandelt.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 145,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Biologische Psychologie: Biopsychologische Informationsverarbeitung",
+        "courseFact": "psy.sem4.c1",
+        "description": "In der Biologischen Psychologie lernen die Studierenden die anatomischen, physiologischen, pharmakologischen und biologischen Grundlagen menschlichen Erlebens und Verhaltens. Der Kurs \"biopsychologische Informationsverarbeitung\" fokussiert innerhalb dieses Themenbereiches überwiegend die biopsychologischen Grundlagen der psychologischen Phänomene aus der Allgemeinen Psychologie. Im Mittelpunkt stehen hier: Lernen, Aufmerksamkeit und Bewusstsein, Motivation und Emotion sowie Sprache. Die Biologische Psychologie gehört damit zu den Grundlagenfächern der Psychologie, die die biopsychologischen Grundlagen für die Inhalte der Allgemeinen Psychologie vermittelt. Darüber hinaus stellt die Biologische Psychologie die neuroanatomischen und neurophysiologischen Grundlagen des Nervensystems und der Sinnesorgane zur Verfügung, die ein grundlegendes Verständnis psychologisch-psychiatrischer Erkrankungen der Klinischen Psychologie ermöglicht. Teilaspekte werden hier im Bereich von Schlafstörungen, Stress oder Schmerz behandelt."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsada01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Angewandte Datenanalyse",
+      "source": {
+        "excerpt": "Der Kurs \"Angewandte Datenanalyse\" vermittelt mathematisch-statistische Grundlagen gängiger multivariater Verfahren in ihren theoretischen Grundzügen sowie die statistische Auswertung solcher Datensätze und Berechnungen. Vor diesem Hintergrund wird der Kurs durch wichtige Aspekte zum Umgang mit Daten in Bezug auf statistische Auswertungsprogramme, wie z.B. Datenaufbereitung, Datenbearbeitung und Datencodierung, sowie Fallzahlenberechnung und andere Aspekte zur Förderung von Power und Effektstärke eingerahmt. Im Zentrum des Kurses steht die grundsätzliche Beschreibung von gängigen multivariaten Methoden wie z.B. Varianzanalysen, lineare Regressionen, das allgemeine lineare Modell, Diskriminanz- und Clusteranalysen etc. Diese Tests werden jeweils am Ende des entsprechenden Kapitels beispielhaft in mindestens zwei statistischen Auswertungsprogrammen ausgerechnet. Damit ist das methodische und praktische Rüstzeug gegeben, eine empirisch-experimentelle Erhebung durchzuführen und damit den Königsweg der Psychologie beschreiten zu können.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 152,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Angewandte Datenanalyse",
+        "courseFact": "psy.sem4.c2",
+        "description": "Der Kurs \"Angewandte Datenanalyse\" vermittelt mathematisch-statistische Grundlagen gängiger multivariater Verfahren in ihren theoretischen Grundzügen sowie die statistische Auswertung solcher Datensätze und Berechnungen. Vor diesem Hintergrund wird der Kurs durch wichtige Aspekte zum Umgang mit Daten in Bezug auf statistische Auswertungsprogramme, wie z.B. Datenaufbereitung, Datenbearbeitung und Datencodierung, sowie Fallzahlenberechnung und andere Aspekte zur Förderung von Power und Effektstärke eingerahmt. Im Zentrum des Kurses steht die grundsätzliche Beschreibung von gängigen multivariaten Methoden wie z.B. Varianzanalysen, lineare Regressionen, das allgemeine lineare Modell, Diskriminanz- und Clusteranalysen etc. Diese Tests werden jeweils am Ende des entsprechenden Kapitels beispielhaft in mindestens zwei statistischen Auswertungsprogrammen ausgerechnet. Damit ist das methodische und praktische Rüstzeug gegeben, eine empirisch-experimentelle Erhebung durchzuführen und damit den Königsweg der Psychologie beschreiten zu können."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpgggba01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Grundlagen von Beratung",
+      "source": {
+        "excerpt": "Beratung ist eine Kernhandlungsform pädagogisch Tätiger. Sie nimmt in jedem pädagogischen Berufsfeld eine relevante Zeit in Anspruch. Der Kurs bietet hierzu einen ersten Überblick und schafft Grundlagen für eine vertiefende Beschäftigung mit Beratung. Es wird sowohl eine theoretische Fundierung vermittelt, als auch ein Einblick in Anwendungsfelder oder relevante Kommunikationstheorien gegeben. Die Inhalte ermöglichen den Studierenden, sich in einem ersten Schritt theoretisch dem Beratungsbegriff anzunähern und das typisch Pädagogische zu entdecken, bevor es um die Abgrenzung und Grenzen von Beratung geht. Der Beratungsrahmen wird gesteckt, indem die Studierenden sowohl Beratungsformen, als auch Beratungsphasen kennenlernen und sich mit ethischen und moralischen Aspekten befassen, bevor sie sich mit ausgewählten Handlungsfeldern und Themen beschäftigen. Danach eignen sich die Studierenden grundlegende Kommunikationstheorien und -techniken an, bevor sie sich abschließend mit der Beraterrolle auseinandersetzen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 158,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Grundlagen von Beratung",
+        "courseFact": "psy.sem4.c3",
+        "description": "Beratung ist eine Kernhandlungsform pädagogisch Tätiger. Sie nimmt in jedem pädagogischen Berufsfeld eine relevante Zeit in Anspruch. Der Kurs bietet hierzu einen ersten Überblick und schafft Grundlagen für eine vertiefende Beschäftigung mit Beratung. Es wird sowohl eine theoretische Fundierung vermittelt, als auch ein Einblick in Anwendungsfelder oder relevante Kommunikationstheorien gegeben. Die Inhalte ermöglichen den Studierenden, sich in einem ersten Schritt theoretisch dem Beratungsbegriff anzunähern und das typisch Pädagogische zu entdecken, bevor es um die Abgrenzung und Grenzen von Beratung geht. Der Beratungsrahmen wird gesteckt, indem die Studierenden sowohl Beratungsformen, als auch Beratungsphasen kennenlernen und sich mit ethischen und moralischen Aspekten befassen, bevor sie sich mit ausgewählten Handlungsfeldern und Themen beschäftigen. Danach eignen sich die Studierenden grundlegende Kommunikationstheorien und -techniken an, bevor sie sich abschließend mit der Beraterrolle auseinandersetzen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbkpsrsbp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Rollenspiel Beratungspraxis",
+      "source": {
+        "excerpt": "Beratung ist in vielen Bereichen eine zentrale Säule professioneller Kommunikation und Konfliktlösung. In diesem Kurs liegt der Schwerpunkt auf der Weiterentwicklung und Praxisanwendung zentraler Beratungskonzepte und -fähigkeiten in verschiedenen Kontexten, etwa im pädagogischen, sozialen oder klinischen Bereich. Indem die Studierenden mit realitätsnahen Gesprächsszenarien konfrontiert werden, erfahren sie, wie Fragetechniken, Empathie und ein passender Methodenmix die Beratung in ihrem jeweiligen Setting bereichern und lenken können. Ein besonderes Augenmerk liegt auf der ethisch fundierten Beratungsarbeit, um eine verantwortungsbewusste und respektvolle Interaktion zu gewährleisten. So wird eine tragfähige Brücke von der theoretischen Konzeptualisierung hin zur unmittelbaren praktischen Umsetzung im Beratungsalltag geschlagen.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 166,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Rollenspiel Beratungspraxis",
+        "courseFact": "psy.sem4.c4",
+        "description": "Beratung ist in vielen Bereichen eine zentrale Säule professioneller Kommunikation und Konfliktlösung. In diesem Kurs liegt der Schwerpunkt auf der Weiterentwicklung und Praxisanwendung zentraler Beratungskonzepte und -fähigkeiten in verschiedenen Kontexten, etwa im pädagogischen, sozialen oder klinischen Bereich. Indem die Studierenden mit realitätsnahen Gesprächsszenarien konfrontiert werden, erfahren sie, wie Fragetechniken, Empathie und ein passender Methodenmix die Beratung in ihrem jeweiligen Setting bereichern und lenken können. Ein besonderes Augenmerk liegt auf der ethisch fundierten Beratungsarbeit, um eine verantwortungsbewusste und respektvolle Interaktion zu gewährleisten. So wird eine tragfähige Brücke von der theoretischen Konzeptualisierung hin zur unmittelbaren praktischen Umsetzung im Beratungsalltag geschlagen."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpsesf01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Empirische Sozialforschung",
+      "source": {
+        "excerpt": "Ziel des Kurses ist, das Wissen der Studierenden im Bereich der empirischen, befragungsgestützten Sozialforschung zu erweitern. Der Kurs vertieft daher Kenntnisse in den Bereichen der Forschungsplanung und der Operationalisierung, stellt Auswahlverfahren für Teilerhebungen und Stichproben dar und behandelt Verfahren für Pretests. Der Kern des Kurses bezieht sich auf die konkrete Gestaltung von Erhebungsinstrumenten, deren Verwendung und deren Bedeutung bezüglich der Schlussfolgerungen aus den resultierenden Daten.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 172,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Empirische Sozialforschung",
+        "courseFact": "psy.sem4.c5",
+        "description": "Ziel des Kurses ist, das Wissen der Studierenden im Bereich der empirischen, befragungsgestützten Sozialforschung zu erweitern. Der Kurs vertieft daher Kenntnisse in den Bereichen der Forschungsplanung und der Operationalisierung, stellt Auswahlverfahren für Teilerhebungen und Stichproben dar und behandelt Verfahren für Pretests. Der Kern des Kurses bezieht sich auf die konkrete Gestaltung von Erhebungsinstrumenten, deren Verwendung und deren Bedeutung bezüglich der Schlussfolgerungen aus den resultierenden Daten."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbihk01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Interkulturelle und ethische Handlungskompetenzen",
+      "source": {
+        "excerpt": "In diesem Kurs erwerben die Studierenden das nötige Wissen, um interkulturelle Handlungskompetenzen sowie aktuelle Entwicklungen zu den Themen Diversity und Ethik zu verstehen. Die Studierenden verstehen, wie sie Lernprozesse zur Entwicklung der in diesen Bereichen wichtigen Kompetenzen systematisch planen und durchführen. Dazu werden zunächst wichtige Begriffe geklärt und voneinander abgegrenzt. Der Kulturaspekt wird aus verschiedenen Perspektiven erklärt. Zudem lernen Studierende, dass Kulturfragen auf unterschiedlichen Ebenen relevant sind, etwa innerhalb eines Staates, in einem Unternehmen und auch in jeder anderen Gruppe. In diesem Kontext erkennen die Studierenden auch den Zusammenhang zwischen Ethik und Kultur mit verschiedenen Interdependenzen. Auf der Grundlage dieses Wissens werden die Studierenden dann mit den unterschiedlichen Möglichkeiten und Potenzialen interkulturellen und ethischen Lernens und Arbeitens vertraut gemacht. Anhand von Praxisfällen werden die erlernten Zusammenhänge in ihrer Bedeutung für den heutigen Arbeitskontext in vielen Unternehmen deutlich gemacht. Die Studierenden bearbeiten sodann eine Fallstudie, in der das erworbene Wissen systematisch angewendet wird.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 178,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Interkulturelle und ethische Handlungskompetenzen",
+        "courseFact": "psy.sem4.c6",
+        "description": "In diesem Kurs erwerben die Studierenden das nötige Wissen, um interkulturelle Handlungskompetenzen sowie aktuelle Entwicklungen zu den Themen Diversity und Ethik zu verstehen. Die Studierenden verstehen, wie sie Lernprozesse zur Entwicklung der in diesen Bereichen wichtigen Kompetenzen systematisch planen und durchführen. Dazu werden zunächst wichtige Begriffe geklärt und voneinander abgegrenzt. Der Kulturaspekt wird aus verschiedenen Perspektiven erklärt. Zudem lernen Studierende, dass Kulturfragen auf unterschiedlichen Ebenen relevant sind, etwa innerhalb eines Staates, in einem Unternehmen und auch in jeder anderen Gruppe. In diesem Kontext erkennen die Studierenden auch den Zusammenhang zwischen Ethik und Kultur mit verschiedenen Interdependenzen. Auf der Grundlage dieses Wissens werden die Studierenden dann mit den unterschiedlichen Möglichkeiten und Potenzialen interkulturellen und ethischen Lernens und Arbeitens vertraut gemacht. Anhand von Praxisfällen werden die erlernten Zusammenhänge in ihrer Bedeutung für den heutigen Arbeitskontext in vielen Unternehmen deutlich gemacht. Die Studierenden bearbeiten sodann eine Fallstudie, in der das erworbene Wissen systematisch angewendet wird."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpspdef01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Seminar mit Präsenzphase: Experimentelle Forschung",
+      "source": {
+        "excerpt": "Im Seminar werden theoretisch erworbene Kenntnisse der Methodenlehre und Statistik praktisch vertieft. Im Fokus des Kurses steht die Planung (Vorbereitungsphase), Durchführung (Präsenzphase) und Auswertung und Interpretation (Nachbereitungsphase) einer experimentellen, psychologischen Untersuchung. Die Seminarveranstaltung gibt den Studierenden die Gelegenheit, im Rahmen der Präsenzphase (3-tägige Veranstaltung im Umfang von 30h) in geeigneten Räumlichkeiten eigenständig empirische Untersuchungen durchzuführen. Zentrales Thema des Seminars ist die (konzeptionelle) Replikation von bereits publizierten Experimenten aus den Grundlagenfächern der Psychologie. In der Vorbereitungsphase arbeiten sich die Studierenden in die relevante Theorie ein, entwickeln und präregistrieren geeignete Hypothesen und erstellen computerbasierte Experimente mit geeigneter Software. In der Präsenzphase leiten die Studierenden als Versuchsleiter:innen ihre Probanden an. Die Nachbereitungsphase ist durch Datenaufbereitung und -auswertung gekennzeichnet. Den Abschluss des Kurses stellt eine entsprechende, schriftliche Ausarbeitung dar, die angelehnt an den Aufbau empirisch-wissenschaftlicher Veröffentlichungen aus den Teilen Theorie, Methode, Ergebnisse und Diskussion besteht. Bei Nachweis einer chronischen Erkrankung oder körperlichen Beeinträchtigung, die eine Teilnahme am Präsenztermin unmöglich macht, nachweislichem Wohnsitz im außereuropäischen Ausland (geografisch außerhalb von Europa) oder von inhaftierten Studierenden, kann stattdessen der Kurs DLBPSSEFE01 \"Seminar: Experimentelle Forschung (Ersatzleistung)\" beantragt werden.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 186,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Seminar mit Präsenzphase: Experimentelle Forschung",
+        "courseFact": "psy.sem5.c1",
+        "description": "Im Seminar werden theoretisch erworbene Kenntnisse der Methodenlehre und Statistik praktisch vertieft. Im Fokus des Kurses steht die Planung (Vorbereitungsphase), Durchführung (Präsenzphase) und Auswertung und Interpretation (Nachbereitungsphase) einer experimentellen, psychologischen Untersuchung. Die Seminarveranstaltung gibt den Studierenden die Gelegenheit, im Rahmen der Präsenzphase (3-tägige Veranstaltung im Umfang von 30h) in geeigneten Räumlichkeiten eigenständig empirische Untersuchungen durchzuführen. Zentrales Thema des Seminars ist die (konzeptionelle) Replikation von bereits publizierten Experimenten aus den Grundlagenfächern der Psychologie. In der Vorbereitungsphase arbeiten sich die Studierenden in die relevante Theorie ein, entwickeln und präregistrieren geeignete Hypothesen und erstellen computerbasierte Experimente mit geeigneter Software. In der Präsenzphase leiten die Studierenden als Versuchsleiter:innen ihre Probanden an. Die Nachbereitungsphase ist durch Datenaufbereitung und -auswertung gekennzeichnet. Den Abschluss des Kurses stellt eine entsprechende, schriftliche Ausarbeitung dar, die angelehnt an den Aufbau empirisch-wissenschaftlicher Veröffentlichungen aus den Teilen Theorie, Methode, Ergebnisse und Diskussion besteht. Bei Nachweis einer chronischen Erkrankung oder körperlichen Beeinträchtigung, die eine Teilnahme am Präsenztermin unmöglich macht, nachweislichem Wohnsitz im außereuropäischen Ausland (geografisch außerhalb von Europa) oder von inhaftierten Studierenden, kann stattdessen der Kurs DLBPSSEFE01 \"Seminar: Experimentelle Forschung (Ersatzleistung)\" beantragt werden."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpskpi01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Interventionen der klinischen Psychologie",
+      "source": {
+        "excerpt": "Im Projekt: Interventionen der klinischen Psychologie werden Grundlagen psychologischer Behandlungsmethoden vermittelt. Das Methodenspektrum wird weit aufgespannt, um nicht nur Interventionen in klinischen Einrichtungen, sondern ebenfalls im beruflichen oder pädagogischen Berufsfeld aufzuzeigen. Aufgrund des Anwendungsbezugs können die Studierenden hier Interventionen in einem geschützten Raum kennenlernen und reflektieren.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 192,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Projekt: Interventionen der klinischen Psychologie",
+        "courseFact": "psy.sem5.c2",
+        "description": "Im Projekt: Interventionen der klinischen Psychologie werden Grundlagen psychologischer Behandlungsmethoden vermittelt. Das Methodenspektrum wird weit aufgespannt, um nicht nur Interventionen in klinischen Einrichtungen, sondern ebenfalls im beruflichen oder pädagogischen Berufsfeld aufzuzeigen. Aufgrund des Anwendungsbezugs können die Studierenden hier Interventionen in einem geschützten Raum kennenlernen und reflektieren."
+      }
+    },
+    {
+      "id": "psy.mhb.dlbpspppsy01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Praxisprojekt: Psychologie",
+      "source": {
+        "excerpt": "Die Planung und Reflexion erfolgt unter Einbeziehung der Fachanleitung oder einer anderen Person in direkter Vorgesetztenfunktion mit entsprechender akademischer Berufsausbildung. Jedes Praxisprojekt hat unter Anleitung eines/r Diplom-Psychologen/in, Bacheloroder Masterpsychologen/in (alternativ auch Gesundheits-, Kommunikations-, Wirtschaftspsychologen/in o.ä. mit Diplom oder Masterabschluss) in der entsprechenden Einrichtung zu erfolgen. Sollte in der Einrichtung kein/e Diplom-Psychologe/in, Bachelor- oder Masterpsychologen/in beschäftigt sein, besteht grundsätzlich die Möglichkeit, sich in Abstimmung mit dem Praxisamt einen externen Betreuer mit einer vergleichbaren akademischen Ausbildung im Bereich der Psychologie (Diplom, Master) zu suchen. Über derartige Ausnahmefälle entscheidet der Prüfungsausschuss. Ein formloser Antrag wäre rechtzeitig zu stellen. Die Reflexion beruflichen Handelns vor dem Hintergrund gesellschaftlicher und rechtlicher Rahmenbedingungen wird durch regelmäßig stattfindende Online-Sprechstunden zwischen Studierenden und DozentInnen thematisiert. Die Dokumentation erfolgt schriftlich und individuell einrichtungsbezogen (abgestimmt auf das betreffende hauseigene Personalmanagementsystem). Kernelemente des Praxisprojektes sind: ▪ Planung des beruflichen Handelns in der Psychologie ▪ Reflexion des beruflichen Handelns vor dem Hintergrund gesellschaftlicher und rechtlicher Rahmenbedingungen sowie berufsethischer Richtlinien ▪ Erprobung von wissenschaftlich, d.h. empirisch belegten Theorien, Konzepten und Methoden in der Praxis ▪ Dokumentation, Auswertung und Präsentation von Ansätzen und Methoden",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 198,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Praxisprojekt: Psychologie",
+        "courseFact": "psy.sem5.c3",
+        "description": "Die Planung und Reflexion erfolgt unter Einbeziehung der Fachanleitung oder einer anderen Person in direkter Vorgesetztenfunktion mit entsprechender akademischer Berufsausbildung. Jedes Praxisprojekt hat unter Anleitung eines/r Diplom-Psychologen/in, Bacheloroder Masterpsychologen/in (alternativ auch Gesundheits-, Kommunikations-, Wirtschaftspsychologen/in o.ä. mit Diplom oder Masterabschluss) in der entsprechenden Einrichtung zu erfolgen. Sollte in der Einrichtung kein/e Diplom-Psychologe/in, Bachelor- oder Masterpsychologen/in beschäftigt sein, besteht grundsätzlich die Möglichkeit, sich in Abstimmung mit dem Praxisamt einen externen Betreuer mit einer vergleichbaren akademischen Ausbildung im Bereich der Psychologie (Diplom, Master) zu suchen. Über derartige Ausnahmefälle entscheidet der Prüfungsausschuss. Ein formloser Antrag wäre rechtzeitig zu stellen. Die Reflexion beruflichen Handelns vor dem Hintergrund gesellschaftlicher und rechtlicher Rahmenbedingungen wird durch regelmäßig stattfindende Online-Sprechstunden zwischen Studierenden und DozentInnen thematisiert. Die Dokumentation erfolgt schriftlich und individuell einrichtungsbezogen (abgestimmt auf das betreffende hauseigene Personalmanagementsystem). Kernelemente des Praxisprojektes sind: ▪ Planung des beruflichen Handelns in der Psychologie ▪ Reflexion des beruflichen Handelns vor dem Hintergrund gesellschaftlicher und rechtlicher Rahmenbedingungen sowie berufsethischer Richtlinien ▪ Erprobung von wissenschaftlich, d.h. empirisch belegten Theorien, Konzepten und Methoden in der Praxis ▪ Dokumentation, Auswertung und Präsentation von Ansätzen und Methoden"
+      }
+    },
+    {
+      "id": "psy.mhb.bbak01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Bachelorarbeit",
+      "source": {
+        "excerpt": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten.",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 730,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "course": "Bachelorarbeit",
+        "courseFact": "psy.sem6.c3",
+        "description": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten."
+      }
+    },
+    {
+      "id": "psy.mhb.workload",
+      "kind": "structured",
+      "label": "Arbeitsaufwand je Modul laut Modulhandbuch",
+      "source": {
+        "excerpt": "ECTS- Credits 5 Zeitaufwand Studierende 150 h",
+        "fetchedAt": "2026-12-14T18:02:31.812Z",
+        "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+        "page": 15,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+      },
+      "value": {
+        "ects": 5,
+        "hours": 150
+      }
+    }
+  ],
+  "programme": "psychologie"
+}

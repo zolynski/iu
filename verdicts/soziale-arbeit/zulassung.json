@@ -1,0 +1,35 @@
+{
+  "block": "zulassung",
+  "verdicts": [
+    {
+      "sentenceHash": "95bc4fd36021b4f4",
+      "factsHash": "7a722f89162b659f",
+      "verdict": "supported",
+      "reason": "Fakt: mit allgemeiner/fachgebundener Hochschulreife bzw. Fachhochschulreife direkt einsteigen; Sonderfälle weggelassen, nicht widersprochen."
+    },
+    {
+      "sentenceHash": "cad5e2cd19d4c516",
+      "factsHash": "7c07aa68a88a9bfb",
+      "verdict": "supported",
+      "reason": "Die drei Wege ohne Abitur samt 2 Jahren Ausbildung und 3 Jahren Vollzeit-Berufserfahrung sind belegt; Fakt sagt 'brauchst Du einfach nur'."
+    },
+    {
+      "sentenceHash": "4416717a60c282bc",
+      "factsHash": "50743eaee7cde031",
+      "verdict": "supported",
+      "reason": "Fakt: ganz ohne NC."
+    },
+    {
+      "sentenceHash": "11638e2135cf65e6",
+      "factsHash": "764ee71bc61c7f6f",
+      "verdict": "supported",
+      "reason": "Unverbindliche Prüfung vor der Bewerbung und Verkürzung der Studienzeit durch Anerkennung sind belegt."
+    },
+    {
+      "sentenceHash": "e4ec3c46a8e0f800",
+      "factsHash": "937bd3841c82019d",
+      "verdict": "supported",
+      "reason": "30 Euro je anerkanntem ECTS-Punkt, Kostenreduktion nur bei Antrag vor Ende des Probemonats: belegt."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "block": "hero-intro",
+  "verdicts": [
+    {
+      "sentenceHash": "267cfddf7fec4a08",
+      "factsHash": "0b3c0574f165af3e",
+      "verdict": "supported",
+      "reason": "Fakt nennt Theorien, Konzepte, Methoden und die Bezugswissenschaften Pädagogik, Psychologie, Soziologie, Recht; Paraphrase."
+    },
+    {
+      "sentenceHash": "e6eabb05e1e9e0a3",
+      "factsHash": "3451b4ec74704284",
+      "verdict": "supported",
+      "reason": "Bachelor of Arts (B.A.), 6 Semester Regelstudienzeit und 180 ECTS stehen in den Fakten."
+    }
+  ]
+}

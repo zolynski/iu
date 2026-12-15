@@ -1,0 +1,11 @@
+{
+  "block": "schwerpunkt",
+  "verdicts": [
+    {
+      "sentenceHash": "52173f76468a47e4",
+      "factsHash": "4b60ddeaa2c99220",
+      "verdict": "supported",
+      "reason": "Paraphrase von sa.txt.fachwissen (Theorien, Konzepte, Methoden) und sa.txt.faq-inhalte (Sozialpädagogik, Beratung, Recht, Fallarbeit)."
+    }
+  ]
+}

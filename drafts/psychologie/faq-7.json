@@ -1,0 +1,18 @@
+{
+  "block": "faq-7",
+  "briefHash": "035c9e7111d515c5",
+  "sentences": [
+    {
+      "text": "Je nach Zeitmodell dauert Dein Bachelor 36, 48 oder 72 Monate.",
+      "facts": [
+        "psy.txt.faq-dauer"
+      ]
+    },
+    {
+      "text": "Brauchst Du mehr Zeit, kannst Du kostenlos um bis zu 12 Monate verlängern oder ein Urlaubssemester einlegen.",
+      "facts": [
+        "psy.txt.faq-verlaengerung"
+      ]
+    }
+  ]
+}

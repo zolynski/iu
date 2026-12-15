@@ -1,0 +1,11 @@
+{
+  "block": "start",
+  "verdicts": [
+    {
+      "sentenceHash": "ff869ff1cb764b71",
+      "factsHash": "c2da351fd5c06576",
+      "verdict": "supported",
+      "reason": "Paraphrase of: start today or pick your start date freely."
+    }
+  ]
+}

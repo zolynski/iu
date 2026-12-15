@@ -1,0 +1,37 @@
+{
+  "block": "zulassung",
+  "briefHash": "ec03061b24dd5019",
+  "sentences": [
+    {
+      "text": "Mit allgemeiner oder fachgebundener Hochschulreife oder mit Fachhochschulreife steigst Du direkt ein.",
+      "facts": [
+        "gm.admission.1"
+      ]
+    },
+    {
+      "text": "Ohne Abitur geht es mit einem Meisterbrief, einer Aufstiegsfortbildung oder einer mindestens zweijährigen anerkannten Berufsausbildung in Deutschland mit anschließend mindestens 3 Jahren Berufserfahrung in Vollzeit.",
+      "facts": [
+        "gm.admission.2"
+      ]
+    },
+    {
+      "text": "Einen NC gibt es nicht.",
+      "facts": [
+        "gm.txt.ohne-nc"
+      ]
+    },
+    {
+      "text": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) sparst Du 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur; auch andere Ausbildungen können angerechnet werden.",
+      "facts": [
+        "gm.txt.anerkennung-kaufleute",
+        "gm.txt.anerkennung-50-90"
+      ]
+    },
+    {
+      "text": "Den Anerkennungsantrag stellst Du unverbindlich online, am besten vor Ende des Probemonats.",
+      "facts": [
+        "gm.txt.anerkennung-frist"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "block": "faq-8",
+  "briefHash": "2edd1189182080e2",
+  "sentences": [
+    {
+      "text": "Ja, der Bachelor Psychologie der IU ist staatlich anerkannt und akkreditiert.",
+      "facts": [
+        "psy.txt.faq-staatlich-anerkannt"
+      ]
+    },
+    {
+      "text": "Er orientiert sich an den Richtlinien der DGPs und ist vom BDP anerkannt.",
+      "facts": [
+        "psy.txt.faq-dgps-bdp"
+      ]
+    },
+    {
+      "text": "Zur Approbation als Psychotherapeut:in berechtigt er nicht, auch nicht mit einem entsprechenden Master danach.",
+      "facts": [
+        "psy.txt.faq-keine-approbation-master"
+      ]
+    }
+  ]
+}

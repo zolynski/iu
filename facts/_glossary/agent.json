@@ -1,0 +1,366 @@
+{
+  "programme": "_glossary",
+  "briefs": {
+    "fernstudium-faq-s02-studienablauf": {
+      "briefHash": "fe7eb6e222a135f3"
+    },
+    "akkreditierung-s05-hinweise-ausnahme-studiengang-architektu": {
+      "briefHash": "d5523c1989149e2d"
+    },
+    "akkreditierung-s01-die-iu-internationale-hochschule-ist-ein": {
+      "briefHash": "bd7970296e340bb2"
+    },
+    "fernstudium-faq-s10-wir-sind-die-iu-ausgezeichnet-akkreditie": {
+      "briefHash": "89fbc7f77f85f173"
+    },
+    "akkreditierung-s10-programmakkreditierung": {
+      "briefHash": "bf175677fdd13b29"
+    },
+    "akkreditierung-s08-akkreditierungen": {
+      "briefHash": "8db248145eed3650"
+    },
+    "akkreditierung-s12-wissenschaftsrat": {
+      "briefHash": "d1ecf2fb5514f00b"
+    },
+    "akkreditierung-s14-zertifizierter-bildungsanbieter": {
+      "briefHash": "b642e3e36fbe08ee"
+    },
+    "fernstudium-faq-s01-pruefungen": {
+      "briefHash": "53281d8dfaef8519"
+    },
+    "fernstudium-faq-s07-glossar": {
+      "briefHash": "93ca3c0f64f73962"
+    },
+    "akkreditierung-s07-qualitaet-die-du-spuerst": {
+      "briefHash": "baceba9ee1f1ca08"
+    },
+    "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung": {
+      "briefHash": "bddb1fb74d9d126d"
+    },
+    "fernstudium-faq-s00-allgemeines": {
+      "briefHash": "c7b92ca7f6d4012f"
+    },
+    "fernstudium-faq-s03-anerkennung": {
+      "briefHash": "8b23d40dd933f1ae"
+    },
+    "akkreditierung-s13-staatliche-zentralstelle-fuer-fernunterr": {
+      "briefHash": "603f1a68c7edbe30"
+    },
+    "akkreditierung-s00-bildung-auf-top-niveau": {
+      "briefHash": "f528c4a6480cf93f"
+    },
+    "akkreditierung-s11-systemakkreditierung": {
+      "briefHash": "50a2d571f5f23cc1"
+    }
+  },
+  "facts": [
+    {
+      "id": "gl.txt.staatlich-anerkannt",
+      "kind": "agent",
+      "brief": "akkreditierung-s01-die-iu-internationale-hochschule-ist-ein",
+      "topic": "glossary",
+      "label": "Staatlich anerkannt",
+      "value": "Die IU ist eine private, staatlich anerkannte Hochschule; ihre Abschlüsse sind damit gleichwertig zu denen staatlicher Hochschulen und Universitäten.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/1/content/0/content/0/content/0/content",
+        "excerpt": "Die IU Internationale Hochschule ist eine private, staatlich anerkannte Hochschule. Das bedeutet, dass unsere Abschlüsse gleichwertig zu staatlichen Hochschulen und Universitäten sind."
+      }
+    },
+    {
+      "id": "gl.txt.systemakkreditierung-siegel",
+      "kind": "agent",
+      "brief": "akkreditierung-s01-die-iu-internationale-hochschule-ist-ein",
+      "topic": "glossary",
+      "label": "Systemakkreditierung",
+      "value": "Durch die Systemakkreditierung, eine externe Begutachtung ihres Qualitätsmanagementsystems, darf die IU das Siegel des Akkreditierungsrates für geprüfte Studiengänge selbst verleihen.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/1/content/0/content/2/content/0/content",
+        "excerpt": "Dank der erfolgreich durchlaufenen Systemakkreditierung als Ergebnis einer externen Begutachtung des Qualitätsmanagementsystems, darf die IU das Siegel des Akkreditierungsrates für geprüfte Studiengänge selbst verleihen."
+      }
+    },
+    {
+      "id": "gl.txt.programmakkreditierung",
+      "kind": "agent",
+      "brief": "akkreditierung-s10-programmakkreditierung",
+      "topic": "glossary",
+      "label": "Akkreditierte Studiengänge",
+      "value": "Alle Studiengänge der IU werden bis zum jeweiligen Studienstart akkreditiert und tragen das Siegel des deutschen Akkreditierungsrates; die Akkreditierung bescheinigt unter anderem, dass sie inhaltlich akademischen Standards entsprechen.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/10/content/2/content",
+        "excerpt": "Alle von der IU angebotenen Studiengänge werden bis zum jeweiligen Studienstart akkreditiert und tragen das Siegel des deutschen Akkreditierungsrates. Die Akkreditierung bescheinigt unter anderem, dass Studiengänge inhaltlich akademischen Standards entsprechen"
+      }
+    },
+    {
+      "id": "gl.txt.bologna-raum",
+      "kind": "agent",
+      "brief": "akkreditierung-s10-programmakkreditierung",
+      "topic": "glossary",
+      "label": "Internationale Anerkennung",
+      "value": "Die Akkreditierung erleichtert die internationale Anerkennung von Studienleistungen in allen 48 Staaten des Bologna-Raums.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/10/content/2/content",
+        "excerpt": "Sie erleichtert die internationale Anerkennung von Studienleistungen in allen 48 Staaten des Bologna-Raums."
+      }
+    },
+    {
+      "id": "gl.txt.systemreakkreditierung",
+      "kind": "agent",
+      "brief": "akkreditierung-s11-systemakkreditierung",
+      "topic": "glossary",
+      "label": "Systemakkreditiert bis",
+      "value": "Mit Beschluss des Akkreditierungsrates vom 23.09.2025 ist die IU für weitere acht Jahre systemakkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/11/content/2/content",
+        "excerpt": "Auch das Verfahren zur Systemreakkreditierung hat die IU mit Beschluss des Akkreditierungsrates vom 23.09.2025 erfolgreich durchlaufen und ist somit für weitere acht Jahre systemakkreditiert."
+      }
+    },
+    {
+      "id": "gl.txt.zfu-name",
+      "kind": "agent",
+      "brief": "akkreditierung-s13-staatliche-zentralstelle-fuer-fernunterr",
+      "topic": "glossary",
+      "label": "ZFU",
+      "value": "ZFU steht für Staatliche Zentralstelle für Fernunterricht.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/13/content/1/headline",
+        "excerpt": "Staatliche Zentralstelle für Fernunterricht (ZFU)"
+      }
+    },
+    {
+      "id": "gl.txt.zfu-pruefung",
+      "kind": "agent",
+      "brief": "akkreditierung-s13-staatliche-zentralstelle-fuer-fernunterr",
+      "topic": "glossary",
+      "label": "Was die ZFU prüft",
+      "value": "Die ZFU prüft als staatliche Einrichtung, ob Fernstudienprogramme den formalen Ansprüchen des Fernunterrichtsschutzgesetzes (FernUSG) entsprechen.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/13/content/2/content",
+        "excerpt": "Die ZFU prüft als staatliche Einrichtung, ob Fernstudienprogramme den formalen Ansprüchen des Fernunterrichtsschutzgesetzes (FernUSG) entsprechen."
+      }
+    },
+    {
+      "id": "gl.txt.zfu-zugelassen",
+      "kind": "agent",
+      "brief": "akkreditierung-s13-staatliche-zentralstelle-fuer-fernunterr",
+      "topic": "glossary",
+      "label": "ZFU-Zulassung",
+      "value": "Alle Studienprogramme der Hochschule sind durch die ZFU zugelassen.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/13/content/2/content",
+        "excerpt": "Alle unsere Studienprogramme sowie Einzeltrainings sind durch die ZFU zugelassen."
+      }
+    },
+    {
+      "id": "gl.txt.staatliche-anerkennung-erklaert",
+      "kind": "agent",
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "topic": "glossary",
+      "label": "Was staatliche Anerkennung bedeutet",
+      "value": "Eine private Hochschule muss vom Bundesland, in dem sie ihren Sitz hat, staatlich anerkannt werden; erst dann darf sie Bachelor- und Masterabschlüsse vergeben, die staatlichen Abschlüssen gleichgestellt sind.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/1/content/0/content",
+        "excerpt": "Staatliche Anerkennung: Eine private Hochschule muss von dem Bundesland, in dem sie ihren Sitz hat, staatlich anerkannt werden. Erst dann darf sie z.B. Bachelor- und Masterabschlüsse vergeben, die staatlichen Abschlüssen gleichgestellt sind."
+      }
+    },
+    {
+      "id": "gl.txt.akkreditierung-erklaert",
+      "kind": "agent",
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "topic": "glossary",
+      "label": "Was Akkreditierung bedeutet",
+      "value": "Bei der Akkreditierung prüfen zugelassene Akkreditierungsagenturen zusätzlich zur staatlichen Anerkennung einzelne Studiengänge (Programmakkreditierung) oder das Qualitätsmanagement einer Hochschule insgesamt (Systemakkreditierung).",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/1/content/0/content",
+        "excerpt": "Akkreditierung: Zusätzlich zur staatlichen Anerkennung müssen Studiengänge (Programmakkreditierung) oder das Qualitätsmanagement der Hochschule insgesamt (Systemakkreditierung) von dafür zugelassenen Akkreditierungsagenturen geprüft und akkreditiert werden."
+      }
+    },
+    {
+      "id": "gl.txt.foerderung",
+      "kind": "agent",
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "topic": "costs",
+      "label": "Förderung",
+      "value": "Ein Abschluss an der IU ist formal gleichwertig mit Abschlüssen staatlicher Hochschulen und erfüllt die Voraussetzungen für viele Förderungen, zum Beispiel Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/2/content/0/content",
+        "excerpt": "Dein Abschluss an der IU ist somit formal gleichwertig mit Abschlüssen staatlicher Hochschulen und erfüllt die Voraussetzungen für viele Förderungen - zum Beispiel das Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind."
+      }
+    },
+    {
+      "id": "gl.txt.iu-stipendium",
+      "kind": "agent",
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "topic": "costs",
+      "label": "Eigene Stipendien",
+      "value": "Die IU vergibt eigene Stipendien, zum Beispiel das IU Stipendium.",
+      "source": {
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/2/content/0/content",
+        "excerpt": "Die IU hält eigene Stipendien für Dich bereit, wie das IU Stipendium."
+      }
+    },
+    {
+      "id": "gl.txt.zeitmodelle-wechseln",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s00-allgemeines",
+      "topic": "flexibility",
+      "label": "Zeitmodell wechseln",
+      "value": "Zwischen den drei Zeitmodellen kann man wechseln.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/0/content/1/items/2/content/0/content",
+        "excerpt": "Daher kannst Du zwischen drei Zeitmodellen wechseln"
+      }
+    },
+    {
+      "id": "gl.txt.regelstudienzeit-bachelor",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s00-allgemeines",
+      "topic": "flexibility",
+      "label": "Regelstudienzeit Bachelor",
+      "value": "Die Regelstudienzeit im Bachelor beträgt 36 Monate; wer schon zu Beginn weiß, dass mehr Zeit nötig ist, kann vorab 48 oder 72 Monate wählen.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/0/content/1/items/2/content/0/content",
+        "excerpt": "Die Regelstudienzeit für den Bachelor beträgt 36 Monate. Wenn Du zu Beginn schon weißt, dass Du mehr Zeit brauchst, hast Du im Vorfeld die Möglichkeit, zwischen den verlängerten Studienzeiten von 48 oder 72 Monaten zu wählen."
+      }
+    },
+    {
+      "id": "gl.txt.ects",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s00-allgemeines",
+      "topic": "glossary",
+      "label": "ECTS",
+      "value": "ECTS steht für European Credit Transfer and Accumulation System und macht Studienleistungen in Europa vergleichbar, sodass sie angerechnet und übertragen werden können; für ein Studienjahr gibt es 60 ECTS-Punkte.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/0/content/1/items/14/content/0/content",
+        "excerpt": "ECTS ist die Abkürzung für \"European Credit Transfer and Accumulation System\". Es wird in Europa zur Vergleichbarkeit von Studienleistungen verwendet. Somit können diese akkumuliert, angerechnet und übertragen werden. Ein Beispiel: Für ein Studienjahr erhältst Du 60 ECTS-Punkte."
+      }
+    },
+    {
+      "id": "gl.txt.klausurdauer",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s01-pruefungen",
+      "topic": "glossary",
+      "label": "Klausurdauer",
+      "value": "Die Dauer einer Klausur richtet sich nach den ECTS-Punkten des Moduls, online wie im Prüfungszentrum: Bei 5 ECTS dauert sie zum Beispiel 90 Minuten.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/1/content/1/items/3/content/0/content",
+        "excerpt": "Unabhängig davon, ob Du Dich für eine Online-Klausur anmeldest oder die Prüfung an einem unserer Prüfungszentren ablegst, ergibt sich die Klausurdauer aus den erworbenen ECTS-Punkten: Bei 5 ECTS im Modul dauert die Klausur beispielsweise 90 Minuten."
+      }
+    },
+    {
+      "id": "gl.txt.urlaubssemester",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s02-studienablauf",
+      "topic": "flexibility",
+      "label": "Urlaubssemester",
+      "value": "Während eines Urlaubssemesters ruht das Studium, es fallen keine Gebühren an und es gibt keinen Zugriff auf die Lernmaterialien; möglich ist es ab dem zweiten Semester.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/2/content/1/items/1/content/0/content",
+        "excerpt": "In dieser Zeit ruht Dein Studium und Du hast eingeschränkten Zugriff auf den Online-Campus, jedoch keinen Zugriff auf Deine Lernmaterialien. Dafür erheben wir während Deines Urlaubssemesters keine Gebühren. Eine Beurlaubung ist ab dem zweiten Semester möglich."
+      }
+    },
+    {
+      "id": "gl.txt.verlaengerung",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s02-studienablauf",
+      "topic": "flexibility",
+      "label": "Verlängerung",
+      "value": "Die Regelstudienzeit lässt sich kostenlos um bis zu 12 Monate verlängern; danach kann man kostenpflichtig zu den regulären monatlichen Studiengebühren weiterstudieren.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/2/content/1/items/2/content/0/content",
+        "excerpt": "Wenn die Regelstudienzeit für Dich nicht ausreicht, kannst Du diese kostenlos um bis zu 12 Monate in unseren Studiengängen und Weiterbildungen verlängern. Danach hast Du die Möglichkeit, Dein Studium kostenpflichtig fortzusetzen. Die monatlichen Kosten für die Verlängerung entsprechen dann Deinen regulären monatlichen Studiengebühren."
+      }
+    },
+    {
+      "id": "gl.txt.anerkennung-nachweis",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s03-anerkennung",
+      "topic": "recognition",
+      "label": "Nachweis für die Anerkennung",
+      "value": "Anerkannt werden nur Leistungen, die mit einem Leistungsnachweis belegt sind; ein Lebenslauf zählt nicht als Leistungsnachweis.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/3/content/1/items/2/content/0/content",
+        "excerpt": "Es können nur Leistungen anerkannt werden, die Du mit einem Leistungsnachweis belegen kannst (ein Lebenslauf zählt nicht als Leistungsnachweis)."
+      }
+    },
+    {
+      "id": "gl.txt.anerkennung-maximum",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s03-anerkennung",
+      "topic": "recognition",
+      "label": "Höchstens anrechenbar",
+      "value": "Außerhochschulische Kompetenzen können höchstens 50 Prozent der ECTS-Punkte eines Studiengangs abdecken; hochschulische Vorleistungen können bis auf Abschlussarbeiten voll anerkannt werden.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/3/content/1/items/4/content/0/content",
+        "excerpt": "Die Anrechnung von außerhochschulischen Kompetenzen darf nicht mehr als maximal 50 Prozent der im Studiengang zu erreichenden ECTS-Punkte umfassen. Hochschulische Vorleistungen können in vollem Umfang anerkannt werden - mit Ausnahme der Abschlussarbeiten."
+      }
+    },
+    {
+      "id": "gl.txt.einschreibung",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s07-glossar",
+      "topic": "glossary",
+      "label": "Einschreibung",
+      "value": "Die Einschreibung, oft auch Immatrikulation genannt, ist die Anmeldung an einer Hochschule; danach kann das Studium beginnen.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/7/content/1/items/4/content/0/content",
+        "excerpt": "Einschreibung Die Einschreibung ist der Anmeldeprozess an einer Hochschule oder Universität. Sobald Du Dich eingeschrieben hast, kannst Du mit dem Studium beginnen. Als Synonym wird oftmals der Begriff Immatrikulation verwendet."
+      }
+    },
+    {
+      "id": "gl.txt.regelstudienzeit",
+      "kind": "agent",
+      "brief": "fernstudium-faq-s07-glossar",
+      "topic": "glossary",
+      "label": "Regelstudienzeit",
+      "value": "Die Regelstudienzeit ist die in der Prüfungsordnung festgelegte reguläre Dauer eines Studiums in Vollzeit.",
+      "source": {
+        "url": "https://www.iu.de/fernstudium/faq/",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/7/content/1/items/13/content/0/content",
+        "excerpt": "Regelstudienzeit Diese beschreibt die reguläre Dauer eines Studiums in Vollzeit. Die Regelstudienzeit ist in der Prüfungsordnung festgelegt."
+      }
+    }
+  ]
+}

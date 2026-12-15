@@ -1,0 +1,423 @@
+{
+  "programme": "gesundheitsmanagement",
+  "briefs": {
+    "s00-du-willst-das-gesundheitswesen-aktiv-mit": {
+      "briefHash": "7408e28297315361"
+    },
+    "s01-zeit-und-ortsunabhaengig-mit-24-7-online": {
+      "briefHash": "d8e5ca343bfbfcda"
+    },
+    "s02-zusammenfassung": {
+      "briefHash": "556bf3c0543c7251"
+    },
+    "s03-bewirb-dich-jetzt-und-starte-heute-oder-": {
+      "briefHash": "b08aee94574c1bb7"
+    },
+    "s04-bei-der-entwicklung-unserer-studieninhal": {
+      "briefHash": "cfc0fe143db2722e",
+      "skipped": "module availability note; general and not a decision factor"
+    },
+    "s05-inhalte": {
+      "briefHash": "e1468693db88615f"
+    },
+    "s06-spezialisierungstracks": {
+      "briefHash": "444aa4e030ab5a85"
+    },
+    "s07-karriere-boost-dein-praktikum-im-fernstu": {
+      "briefHash": "e09b3bfcee50e846"
+    },
+    "s08-syntea-ist-die-lern-ki-der-iu-von-uns-en": {
+      "briefHash": "be7a64b99a3c0150"
+    },
+    "s09-lerne-deine-studiengangsleitung-kennen": {
+      "briefHash": "0661898f6e543629",
+      "skipped": "only a headline introducing the programme lead"
+    },
+    "s11-als-profi-im-bereich-gesundheitsmanageme": {
+      "briefHash": "d86650243e4ab299"
+    },
+    "s12-alle-unsere-studiengaenge-umfassen-folge": {
+      "briefHash": "eba1e8e7ad281628",
+      "skipped": "only a headline"
+    },
+    "s15-du-hast-fragen-zum-fernstudium-unsere-st": {
+      "briefHash": "b994a800aa814b68"
+    },
+    "s16-anerkennung": {
+      "briefHash": "13ef6c50a846ee07"
+    },
+    "s17-zulassung": {
+      "briefHash": "0191d351841e6c67"
+    },
+    "s21-diese-studiengaenge-koennten-dich-auch-i": {
+      "briefHash": "0820d26f5a1c799a",
+      "skipped": "navigation to other programmes"
+    }
+  },
+  "facts": [
+    {
+      "id": "gm.txt.gesundheitswesen-mitgestalten",
+      "kind": "agent",
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "topic": "intro",
+      "label": "Worum es geht",
+      "value": "Das Fernstudium Gesundheitsmanagement (B.A.) richtet sich an alle, die das Gesundheitswesen mitgestalten wollen, ohne ihre gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du willst das Gesundheitswesen aktiv mitgestalten, ohne dabei Deine gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben? Mit dem Fernstudium Gesundheitsmanagement (B.A.)"
+      }
+    },
+    {
+      "id": "gm.txt.ki-versorgungsforschung",
+      "kind": "agent",
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "topic": "content",
+      "label": "Fachbereiche",
+      "value": "Das Studium umfasst Fachbereiche wie künstliche Intelligenz und Versorgungsforschung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Tauche ein in Fachbereiche wie künstliche Intelligenz und Versorgungsforschung"
+      }
+    },
+    {
+      "id": "gm.txt.praxisnah",
+      "kind": "agent",
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "topic": "content",
+      "label": "Praxisnaher Ansatz",
+      "value": "Ein praxisnaher Ansatz bereitet auf reale Herausforderungen im Gesundheitsmanagement vor.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Profitiere von unserem praxisnahen Ansatz, welcher Dich auf reale Herausforderungen im Gesundheitsmanagement vorbereitet."
+      }
+    },
+    {
+      "id": "gm.txt.berufsfelder",
+      "kind": "agent",
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "topic": "career",
+      "label": "Berufsfelder",
+      "value": "Das Studium führt in vielfältige Berufsfelder, von der Verwaltung über die Beratung bis zum Qualitätsmanagement.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Bahne Dir Wege in vielfältige Berufsfelder - von der Verwaltung über die Beratung bis hin zum Qualitätsmanagement."
+      }
+    },
+    {
+      "id": "gm.txt.ausbildung-50-ects",
+      "kind": "agent",
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "topic": "recognition",
+      "label": "Ausbildung im Gesundheitswesen",
+      "value": "Mit einer abgeschlossenen Ausbildung als Kaufmann:frau im Gesundheitswesen spart man mindestens 50 ECTS-Punkte.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Kaufmann:frau im Gesundheitswesen profitierst Du zeitlich und finanziell im Studium: Du sparst Dir mindestens 50 ECTS-Punkte."
+      }
+    },
+    {
+      "id": "gm.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "flexibility",
+      "label": "Zeit- und ortsunabhängig",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/0/description",
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit."
+      }
+    },
+    {
+      "id": "gm.txt.digitaler-campus",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "content",
+      "label": "Digitaler Campus",
+      "value": "Gelernt wird auf einem digitalen Campus mit einer eigenen Lern-KI und multimedialen Tools.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/1/description",
+        "excerpt": "auf Deinem digitalen Campus mit Deiner eigenen Lern-KI und multimedialen Tools."
+      }
+    },
+    {
+      "id": "gm.txt.akkreditierter-abschluss",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "state-recognition",
+      "label": "Akkreditierter Abschluss",
+      "value": "Der Abschluss ist akkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/2/description",
+        "excerpt": "Profitiere von einem akkreditierten Abschluss"
+      }
+    },
+    {
+      "id": "gm.txt.studienformat",
+      "kind": "agent",
+      "brief": "s02-zusammenfassung",
+      "topic": "flexibility",
+      "label": "Studium kurz und knapp",
+      "value": "Das Studium umfasst interaktive Online-Lehrveranstaltungen, den Online-Campus und die Lern-KI Syntea; Prüfungen gibt es online oder am nächsten Prüfungszentrum.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/411ea471-8e73-4db6-adbd-3a06684712d5/content/content/1/content/3/content/0/content",
+        "excerpt": "Zeit- & ortsunabhängiges Studium, Interaktive Online-Lehrveranstaltungen, Online-Campus, Lern-KI Syntea, Prüfungen online oder am nächsten Prüfungszentrum"
+      }
+    },
+    {
+      "id": "gm.txt.start-heute",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "start",
+      "label": "Start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin."
+      }
+    },
+    {
+      "id": "gm.txt.probemonat",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "costs",
+      "label": "Probemonat",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst."
+      }
+    },
+    {
+      "id": "gm.txt.wahlmodule",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Pflicht- und Wahlmodule",
+      "value": "Pflichtmodule führen in die Tiefen des Gesundheitsmanagements; Wahlmodule wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung schärfen das Profil.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Während die Pflichtmodule Dich in die Tiefen des Gesundheitsmanagements eintauchen lassen, garantieren Wahlmodule wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung eine individuelle Schärfung Deines Profils."
+      }
+    },
+    {
+      "id": "gm.txt.pflegemanagement",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks wie Pflegemanagement führen zu Spezialwissen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Spezialisierungstracks wie Pflegemanagement führen Dich zu Spezialwissen, das Dich von anderen Gesundheitsmanager:innen abhebt."
+      }
+    },
+    {
+      "id": "gm.txt.wahlpflicht-abc",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Wahlpflichtbereiche A bis C",
+      "value": "In den Wahlpflichtbereichen A, B und C wählt man jeweils zwei Wahlpflichtmodule.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "In Wahlpflichtbereich A, B und C wählst Du jeweils zwei Wahlpflichtmodule."
+      }
+    },
+    {
+      "id": "gm.txt.wahlpflicht-d",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Praktikum oder Wahlpflichtbereich D",
+      "value": "Zu Beginn entscheidet man sich zwischen einem Praktikum bei einem Unternehmen, das mit einer Praxisreflexion abschließt, und allen Modulen des Wahlpflichtbereichs D; Mischformen sind nicht möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Wahlpflichtbereich D: Entscheide Dich zu Beginn zwischen einem Praktikum bei einem Unternehmen oder Modulen des Wahlpflichtbereichs D. Das Praktikum schließt Du mit einer Praxisreflexion ab. Entscheidest Du Dich für die Module aus Wahlpflichtbereich D, müssen alle Module aus diesem Bereich absolviert werden. Mischformen zwischen Praktikum und Wahlpflichtbereich D sind nicht möglich."
+      }
+    },
+    {
+      "id": "gm.txt.spezialisierungstracks",
+      "kind": "agent",
+      "brief": "s06-spezialisierungstracks",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/1/content/0/content/1/content",
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich."
+      }
+    },
+    {
+      "id": "gm.txt.praktikum-30-ects",
+      "kind": "agent",
+      "brief": "s07-karriere-boost-dein-praktikum-im-fernstu",
+      "topic": "practice",
+      "label": "Praktikum oder Praxismodule",
+      "value": "Im ersten Semester entscheidet man sich zwischen einem integrierten Praktikum im Handlungsfeld des Studiengangs und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "Bei uns hast Du die Möglichkeit, Dein Wissen in einem integrierten Praktikum im Handlungsfeld Deines Studiengangs (30 ECTS-Punkte) zu vertiefen. Alternativ kannst Du Deine Expertise in praxisnahen Modulen (30 ECTS-Punkte) ausbauen. Entscheide Dich einfach im ersten Semester für die Art von Praxisbezug, die zu Dir und Deinen Zielen passt."
+      }
+    },
+    {
+      "id": "gm.txt.syntea",
+      "kind": "agent",
+      "brief": "s08-syntea-ist-die-lern-ki-der-iu-von-uns-en",
+      "topic": "content",
+      "label": "Lern-KI Syntea",
+      "value": "Syntea ist die von der IU entwickelte Lern-KI, die den Kurs, die Materialien und den Lernstand kennt und 24/7 verfügbar ist.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c0c8b0d4-65cf-4cb0-9eb1-966ba5f57cc8/content/content/0/content/0/content/0/description",
+        "excerpt": "Syntea ist die Lern-KI der IU - von uns entwickelt, auf Dein Studium abgestimmt. Sie kennt Deinen Kurs, Deine Materialien und Deinen Lernstand. Andere KI-Tools antworten. Syntea denkt mit. 58 % LERNEN MIT SYNTEA • 24/7 FÜR DICH DA"
+      }
+    },
+    {
+      "id": "gm.txt.zentrale-dienste",
+      "kind": "agent",
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "topic": "career",
+      "label": "Mitarbeitende:r in zentralen Diensten im Krankenhaus",
+      "value": "In zentralen Diensten im Krankenhaus sammelt man Kennzahlen, entwickelt daraus Handlungsempfehlungen und steuert das Krankenhausmanagement mit.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Als Mitarbeitende:r für zentrale Dienste im Krankenhaus sammelst Du wertvolle Kennzahlen, entwickelst daraus Handlungsempfehlungen und steuerst maßgeblich den Kurs im Krankenhausmanagement."
+      }
+    },
+    {
+      "id": "gm.txt.referent",
+      "kind": "agent",
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "topic": "career",
+      "label": "Referent:in bei Kammern oder Ämtern",
+      "value": "Als Referent:in bei Ärzte- und Pflegekammern oder Gesundheitsbehörden bringt man neue Ideen ein und setzt Gesetzesänderungen um, mit Expertise in Projektmanagement und Datenhandling.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/1/content/0/content",
+        "excerpt": "als Referent:in bist Du der Dreh- und Angelpunkt für frische Ideen und die Umsetzung neuester Gesetzesänderungen. Deine Expertise im Projektmanagement und Datenhandling"
+      }
+    },
+    {
+      "id": "gm.txt.pflege",
+      "kind": "agent",
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "topic": "career",
+      "label": "Angestellte:r in der ambulanten und stationären Pflege",
+      "value": "In der ambulanten und stationären Pflege sorgt man mit gesetzlicher Expertise und organisatorischem Geschick für reibungslose Abläufe und trägt rechtliche Verantwortung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/2/content/0/content",
+        "excerpt": "Mit gesetzlicher Expertise und organisatorischem Geschick kümmerst Du Dich um reibungslose Abläufe und trägst rechtliche Verantwortung."
+      }
+    },
+    {
+      "id": "gm.txt.studienberatung",
+      "kind": "agent",
+      "brief": "s15-du-hast-fragen-zum-fernstudium-unsere-st",
+      "topic": "advice",
+      "label": "Studienberatung",
+      "value": "Die Studienberatung hilft bei Fragen zum Fernstudium kostenlos, individuell und persönlich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c839e3d3-9f8b-4ea5-a6ff-249f32542659/content/content/0/description",
+        "excerpt": "Unsere Studienberatung hilft Dir sehr gerne kostenlos weiter - individuell und persönlich."
+      }
+    },
+    {
+      "id": "gm.txt.anerkennung-50-90",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Anerkennung der Ausbildung",
+      "value": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) spart man durch Anerkennung zwischen 50 und 90 ECTS-Punkte; auch andere Ausbildungen können angerechnet werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/0/description",
+        "excerpt": "Im Bachelor Gesundheitsmanagement profitierst Du besonders von der Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) - und sparst Dir durch die Anerkennung zwischen 50 und 90 ECTS-Punkten. Du kannst auch von anderen Ausbildungen profitieren."
+      }
+    },
+    {
+      "id": "gm.txt.anerkennung-kaufleute",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Kaufleute im Gesundheitswesen IHK",
+      "value": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) spart man 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/1/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) sparst Du im Bachelor Gesundheitsmanagement 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur."
+      }
+    },
+    {
+      "id": "gm.txt.anerkennung-frist",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Antrag vor Ende des Probemonats",
+      "value": "Der Anerkennungsantrag ist unverbindlich und online; um alle Vorteile zu sichern, sollte er vor Ende des Probemonats eingereicht werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/1/content/1/content/0/items/1/content/0/content",
+        "excerpt": "füllst Du einfach unseren Anerkennungsantrag aus - unverbindlich und 100% online. Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du den Antrag unbedingt vor Ende des Probemonats einreichen."
+      }
+    },
+    {
+      "id": "gm.txt.ohne-nc",
+      "kind": "agent",
+      "brief": "s17-zulassung",
+      "topic": "admission",
+      "label": "Ohne NC",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!"
+      }
+    }
+  ]
+}

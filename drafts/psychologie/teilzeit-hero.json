@@ -1,0 +1,20 @@
+{
+  "block": "teilzeit-hero",
+  "briefHash": "692215ac62319f80",
+  "sentences": [
+    {
+      "text": "Du kannst Psychologie auch in Teilzeit studieren, in 48 oder 72 Monaten, mit Online-Prüfungen, die 24/7 möglich sind.",
+      "facts": [
+        "psy.timemodel.48",
+        "psy.timemodel.72",
+        "psy.txt.zeit-ortsunabhaengig"
+      ]
+    },
+    {
+      "text": "Deine Lernzeiten planst Du flexibel und passend zu Deinem Alltag.",
+      "facts": [
+        "psy.txt.faq-lernzeiten"
+      ]
+    }
+  ]
+}

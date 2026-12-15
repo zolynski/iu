@@ -1,0 +1,35 @@
+{
+  "block": "zulassung",
+  "verdicts": [
+    {
+      "sentenceHash": "ea5ce6990828172b",
+      "factsHash": "3aa47829477e9f35",
+      "verdict": "supported",
+      "reason": "Allgemeine/fachgebundene Hochschulreife or Fachhochschulreife allow direct entry."
+    },
+    {
+      "sentenceHash": "c85777a5f2b9f270",
+      "factsHash": "aa6807689baecd8e",
+      "verdict": "supported",
+      "reason": "The three routes without Abitur, including 2-year training plus 3 years full-time, match."
+    },
+    {
+      "sentenceHash": "ee65eb7901c42d54",
+      "factsHash": "1c1e89a77edebb44",
+      "verdict": "supported",
+      "reason": "Fact: ohne NC."
+    },
+    {
+      "sentenceHash": "92e889f50e50f14d",
+      "factsHash": "c75f6a5e833ea840",
+      "verdict": "supported",
+      "reason": "Free pre-application check and shortening via skipped modules/semesters both stated."
+    },
+    {
+      "sentenceHash": "16b0e23727220585",
+      "factsHash": "348ec4b581dc30ac",
+      "verdict": "supported",
+      "reason": "30 EUR per recognised ECTS, cost reduction only if applied before end of trial month."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "block": "faq-4",
+  "briefHash": "b1accfefb94e908f",
+  "sentences": [
+    {
+      "text": "Praxisbezogene Lernformate und berufsfeldnahe Aufgaben gehören zum Studium.",
+      "facts": [
+        "sa.txt.faq-praxisformate"
+      ]
+    },
+    {
+      "text": "Für die staatliche Anerkennung brauchst Du ein Praktikum im Umfang von 100 Tagen.",
+      "facts": [
+        "sa.txt.faq-praktikum-100-tage"
+      ]
+    }
+  ]
+}

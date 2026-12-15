@@ -1,0 +1,14 @@
+{
+  "block": "teilzeit-hero",
+  "briefHash": "e5b7dc9bc668f837",
+  "sentences": [
+    {
+      "text": "Du kannst Gesundheitsmanagement auch in Teilzeit studieren, in 48 oder 72 Monaten, mit Online-Prüfungen, die 24/7 möglich sind.",
+      "facts": [
+        "gm.timemodel.48",
+        "gm.timemodel.72",
+        "gm.txt.zeit-ortsunabhaengig"
+      ]
+    }
+  ]
+}

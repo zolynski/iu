@@ -1,0 +1,50 @@
+{
+  "sources/psychologie/images/career.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:34.398Z",
+    "file": "sources/psychologie/images/career.jpg",
+    "sha256Received": "7f3b12ee90120a6c48cd3d09cbdb730c1422c6eb7f428fc26ebc7cf53ca060cd",
+    "sha256Stored": "7f3b12ee90120a6c48cd3d09cbdb730c1422c6eb7f428fc26ebc7cf53ca060cd",
+    "url": "https://res.cloudinary.com/iubh/image/upload/v1602750156/04%20-%20Karriere/Bachelor/Psychologie/2010-psychologie-karriere-3_zb3wvg.jpg"
+  },
+  "sources/psychologie/images/hero.webp": {
+    "contentType": "image/webp",
+    "fetchedAt": "2026-12-14T18:02:33.149Z",
+    "file": "sources/psychologie/images/hero.webp",
+    "sha256Received": "b3c41ad77295eb99f356b0b2ff261d853536051cd21857417988f8bfee453257",
+    "sha256Stored": "b3c41ad77295eb99f356b0b2ff261d853536051cd21857417988f8bfee453257",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1770911328/2601-Web-Medium-Hero-Bachelor-Psychologie_psci4t.webp"
+  },
+  "sources/psychologie/pages/fernstudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:31.199Z",
+    "file": "sources/psychologie/pages/fernstudium.html",
+    "sha256Received": "ad9dbbccf0f8cbdfe120853b2a82ea9ea2a6403c3f044ea4959564193677646b",
+    "sha256Stored": "28755a9e5c79690f4300163a43b888cd9bf5e7c0bbaab8fb53b1db034a2e0277",
+    "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+  },
+  "sources/psychologie/pages/fernstudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:31.199Z",
+    "file": "sources/psychologie/pages/fernstudium.json",
+    "sha256Received": "ad9dbbccf0f8cbdfe120853b2a82ea9ea2a6403c3f044ea4959564193677646b",
+    "sha256Stored": "54e7af9c80dd47941cdbfb7981edf6804988704d05b8b618167e37ae031fdb20",
+    "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/"
+  },
+  "sources/psychologie/pdfs/modulhandbuch.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:31.812Z",
+    "file": "sources/psychologie/pdfs/modulhandbuch.pdf",
+    "sha256Received": "7c674299771601bded4657960f30398a86f2cedf737a9f635c87012b754e9af9",
+    "sha256Stored": "7c674299771601bded4657960f30398a86f2cedf737a9f635c87012b754e9af9",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112690/ba_psychologie_fs-baps-01_de_lbdf53.pdf"
+  },
+  "sources/psychologie/pdfs/studienablaufplan.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:31.332Z",
+    "file": "sources/psychologie/pdfs/studienablaufplan.pdf",
+    "sha256Received": "04a81f59f5b5652b1deaee0be9c6b690e0463d7abcd6e15b37e988fbcebfd0d0",
+    "sha256Stored": "04a81f59f5b5652b1deaee0be9c6b690e0463d7abcd6e15b37e988fbcebfd0d0",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1747288702/sap_ba_psychologie_180_FS-BAPS-01_de_fs_pxpx4u.pdf"
+  }
+}

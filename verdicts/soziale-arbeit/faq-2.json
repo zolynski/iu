@@ -1,0 +1,17 @@
+{
+  "block": "faq-2",
+  "verdicts": [
+    {
+      "sentenceHash": "8a0e377241251ef8",
+      "factsHash": "6d49d4715bff4223",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-arbeitsweise."
+    },
+    {
+      "sentenceHash": "09a9ccfab72c2c44",
+      "factsHash": "04f89902dec1d3f8",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-lernzeiten."
+    }
+  ]
+}

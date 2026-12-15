@@ -1,0 +1,9 @@
+{
+  "block": "berufsaussichten",
+  "verdicts": [
+    { "sentenceHash": "235fa7638962f53e", "factsHash": "c41fd87031c01da5", "verdict": "supported", "reason": "Alle Branchen, Unternehmen jeder Größe, unterschiedlichste Positionen je nach Spezialisierung; Weglassen von 'Präferenz' fügt nichts hinzu." },
+    { "sentenceHash": "8d44a28c668aac9f", "factsHash": "b870419ddeee0728", "verdict": "supported", "reason": "Strategische Fragen, Analysen und Entscheidungsvorlagen stehen in bwl.txt.assistenz-gl." },
+    { "sentenceHash": "95495318721cd19f", "factsHash": "152007a765f787c7", "verdict": "supported", "reason": "Eigene Geschäftsidee umsetzen und Verantwortung für alle Prozesse und Entscheidungen stehen in bwl.txt.gruender." },
+    { "sentenceHash": "fc317015c6eed979", "factsHash": "f386983a965c6c5e", "verdict": "supported", "reason": "Paraphrase von Kostenüberwachung, Termineinhaltung, Sachzielerreichung und Steuerung der Projektaktivitäten; 'im Blick behalten' ist schwächer, nicht stärker." }
+  ]
+}

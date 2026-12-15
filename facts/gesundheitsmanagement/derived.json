@@ -1,0 +1,71 @@
+{
+  "conflicts": [
+    {
+      "detail": "\"Medizin für Nichtmediziner:innen II\" (5 ECTS) is on the page but not found verbatim in the Studienablaufplan.",
+      "facts": [
+        "gm.sem2.c3"
+      ],
+      "topic": "curriculum"
+    }
+  ],
+  "facts": [
+    {
+      "derivedFrom": [
+        "gm.fee.36",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    {
+      "derivedFrom": [
+        "gm.fee.48",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    {
+      "derivedFrom": [
+        "gm.fee.72",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    {
+      "derivedFrom": [
+        "gm.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "gm.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    }
+  ],
+  "programme": "gesundheitsmanagement"
+}

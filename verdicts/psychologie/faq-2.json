@@ -1,0 +1,4 @@
+{ "block": "faq-2", "verdicts": [
+  { "sentenceHash": "58a6422df128eb2f", "factsHash": "e3ad6c96c7b23ef3", "verdict": "supported", "reason": "Wörtlich gedeckt durch psy.txt.faq-arbeitsweise." },
+  { "sentenceHash": "efc232b3e9c3528c", "factsHash": "70668af70f1dd59b", "verdict": "supported", "reason": "Paraphrase von flexibel planbaren Lernzeiten passend zum Alltag." }
+] }

@@ -1,0 +1,38 @@
+{
+  "block": "zulassung",
+  "briefHash": "e109bd3f1e48a97a",
+  "sentences": [
+    {
+      "text": "Mit allgemeiner oder fachgebundener Hochschulreife oder mit Fachhochschulreife steigst Du direkt ein.",
+      "facts": [
+        "psy.admission.1"
+      ]
+    },
+    {
+      "text": "Ohne Abitur geht es mit einem Meisterbrief, einer Aufstiegsfortbildung oder einer mindestens zweijährigen anerkannten Berufsausbildung in Deutschland mit anschließend mindestens 3 Jahren Berufserfahrung in Vollzeit.",
+      "facts": [
+        "psy.admission.2"
+      ]
+    },
+    {
+      "text": "Einen NC gibt es nicht.",
+      "facts": [
+        "psy.txt.ohne-nc"
+      ]
+    },
+    {
+      "text": "Vorleistungen aus Ausbildung, Beruf oder Studium kannst Du Dir schon vor der Bewerbung unverbindlich prüfen lassen; anerkannte Leistungen verkürzen Dein Studium.",
+      "facts": [
+        "psy.txt.anerkennung-pruefung",
+        "psy.txt.anerkennung-verkuerzung"
+      ]
+    },
+    {
+      "text": "Reichst Du Deinen Antrag vor Ende des Probemonats ein, sparst Du außerdem 30 Euro je anerkanntem ECTS-Punkt.",
+      "facts": [
+        "psy.txt.anerkennung-ersparnis",
+        "psy.txt.anerkennung-frist"
+      ]
+    }
+  ]
+}

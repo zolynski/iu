@@ -1,0 +1,10 @@
+{
+  "block": "zulassung",
+  "verdicts": [
+    { "sentenceHash": "5733ffb5ab4d39a6", "factsHash": "655ec8b55b602866", "verdict": "supported", "reason": "bwl.admission.1: mit allgemeiner/fachgebundener Hochschulreife oder Fachhochschulreife direkter Einstieg." },
+    { "sentenceHash": "bacb20830a143342", "factsHash": "7df130bbfaf9a063", "verdict": "supported", "reason": "bwl.admission.2 nennt genau diese drei Wege mit mind. 2 Jahren Ausbildung und mind. 3 Jahren Vollzeit-Berufserfahrung." },
+    { "sentenceHash": "a4a5a6390e5e43a2", "factsHash": "4046012df0c167b6", "verdict": "supported", "reason": "bwl.txt.ohne-nc: Studium ohne NC." },
+    { "sentenceHash": "7227a86bdf306687", "factsHash": "841d6a365d81d3b1", "verdict": "supported", "reason": "Wörtlich bwl.txt.anerkennung-50-90: drei Ausbildungen, 50 bis 90 ECTS, auch andere Ausbildungen." },
+    { "sentenceHash": "13e28b9daf0d1902", "factsHash": "c975b2b94ca262ee", "verdict": "supported", "reason": "Antrag unverbindlich und online, Einreichung vor Ende des Probemonats empfohlen (bwl.txt.anerkennung-frist)." }
+  ]
+}

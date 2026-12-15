@@ -1,0 +1,78 @@
+{
+  "conflicts": [
+    {
+      "detail": "\"Interkulturelle und ethische Handlungskompetenzen\" (5 ECTS) is on the page but not found verbatim in the Studienablaufplan.",
+      "facts": [
+        "psy.sem4.c6"
+      ],
+      "topic": "curriculum"
+    },
+    {
+      "detail": "\"Praxisprojekt: Psychologie\" (10 ECTS) is on the page but not found verbatim in the Studienablaufplan.",
+      "facts": [
+        "psy.sem5.c3"
+      ],
+      "topic": "curriculum"
+    }
+  ],
+  "facts": [
+    {
+      "derivedFrom": [
+        "psy.fee.36",
+        "psy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "psy.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    {
+      "derivedFrom": [
+        "psy.fee.48",
+        "psy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "psy.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    {
+      "derivedFrom": [
+        "psy.fee.72",
+        "psy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "psy.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    {
+      "derivedFrom": [
+        "psy.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "psy.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    }
+  ],
+  "programme": "psychologie"
+}

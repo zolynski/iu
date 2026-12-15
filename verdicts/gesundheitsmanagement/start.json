@@ -1,0 +1,6 @@
+{
+  "block": "start",
+  "verdicts": [
+    { "sentenceHash": "65931908e3bccf93", "factsHash": "84ddfb37adcf1497", "verdict": "supported", "reason": "Fact: start today or choose the start date flexibly; sentence is a faithful paraphrase." }
+  ]
+}

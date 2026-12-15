@@ -1,0 +1,831 @@
+{
+  "programme": "psychologie",
+  "briefs": {
+    "s01-zeit-und-ortsunabhaengig-mit-24-7-online": {
+      "briefHash": "d8e5ca343bfbfcda"
+    },
+    "s10-lerne-deine-studiengangsleitung-kennen": {
+      "briefHash": "32a785e10ea0d341",
+      "skipped": "only a headline introducing the programme lead; no claim"
+    },
+    "s12-das-bachelorstudium-psychologie-eroeffne": {
+      "briefHash": "2f32211f397fa28e"
+    },
+    "s08-dein-weg-zur-berufsbezeichnung-psycholog": {
+      "briefHash": "eb036d9c0e6098a7"
+    },
+    "s13-alle-unsere-studiengaenge-umfassen-folge": {
+      "briefHash": "eba1e8e7ad281628",
+      "skipped": "only a headline; the service list it introduces is not prose"
+    },
+    "s07-verpflichtendes-praxisprojekt-und-praese": {
+      "briefHash": "a9133013bd54a96c"
+    },
+    "s03-bewirb-dich-jetzt-und-starte-heute-oder-": {
+      "briefHash": "b08aee94574c1bb7"
+    },
+    "s20-faq": {
+      "briefHash": "2485994cddc8e3bd"
+    },
+    "s16-du-hast-fragen-zum-fernstudium-unsere-st": {
+      "briefHash": "b994a800aa814b68"
+    },
+    "s06-bachelor-psychologie-kinder-und-jugendli": {
+      "briefHash": "7ef5e77a12c53794"
+    },
+    "s05-inhalte": {
+      "briefHash": "8108d97cfe56732d"
+    },
+    "s17-anerkennung": {
+      "briefHash": "53c1b3ae13d9a3d4"
+    },
+    "s00-das-psychologie-fernstudium-eroeffnet-di": {
+      "briefHash": "aab256cecbcc839a"
+    },
+    "s04-bei-der-entwicklung-unserer-studieninhal": {
+      "briefHash": "cfc0fe143db2722e"
+    },
+    "s09-spezialisierungstracks": {
+      "briefHash": "62455930c9f82494"
+    },
+    "s18-zulassung": {
+      "briefHash": "0191d351841e6c67"
+    },
+    "s23-diese-studiengaenge-koennten-dich-auch-i": {
+      "briefHash": "7977e7bfe532f2d6",
+      "skipped": "navigation to other programmes"
+    }
+  },
+  "facts": [
+    {
+      "id": "psy.txt.einblick-psyche",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "intro",
+      "label": "Worum es geht",
+      "value": "Das Fernstudium Psychologie vermittelt wissenschaftlich fundierte Einblicke in die menschliche Psyche und ihre Bedeutung für nahezu alle Lebensbereiche.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Das Psychologie Fernstudium eröffnet Dir wissenschaftlich fundierte Einblicke in die menschliche Psyche und ihre Bedeutung für nahezu alle Lebensbereiche."
+      }
+    },
+    {
+      "id": "psy.txt.ohne-nc",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "admission",
+      "label": "Ohne NC",
+      "value": "Das Studium ist ohne NC und ohne Wartesemester möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "ohne NC oder Wartesemester"
+      }
+    },
+    {
+      "id": "psy.txt.empirische-wissenschaft",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "content",
+      "label": "Wissenschaftliches Arbeiten",
+      "value": "Im Studium stehen wissenschaftliches Arbeiten und Forschen im Vordergrund, weil Psychologie eine empirische Wissenschaft ist.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Im Fernstudium Psychologie stehen wissenschaftliches Arbeiten und Forschen im Vordergrund - denn Psychologie ist eine empirische Wissenschaft."
+      }
+    },
+    {
+      "id": "psy.txt.spezialisierungen",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "content",
+      "label": "Spezialisierungen",
+      "value": "Das eigene Profil lässt sich durch Spezialisierungen schärfen, zum Beispiel in Personalentwicklung und KI, Kriminalpsychologie, Kinder- und Jugendpsychologie oder Sportpsychologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du hast die Möglichkeit, Dein Profil durch vielseitige Spezialisierungen individuell zu schärfen, zum Beispiel in Personalentwicklung und KI, Kriminalpsychologie, Kinder- und Jugendpsychologie oder Sportpsychologie."
+      }
+    },
+    {
+      "id": "psy.txt.keine-approbation",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "approbation",
+      "label": "Keine Approbation",
+      "value": "Mit diesem Studium ist es nicht möglich, eine Approbation als Psychotherapeut:in zu erlangen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Mit diesem Online Studium ist es nicht möglich, eine Approbation als Psychotherapeut:in zu erlangen."
+      }
+    },
+    {
+      "id": "psy.txt.dgps-bdp",
+      "kind": "agent",
+      "brief": "s00-das-psychologie-fernstudium-eroeffnet-di",
+      "topic": "intro",
+      "label": "DGPs und BDP",
+      "value": "Der Studiengang orientiert sich an den Richtlinien der DGPs (Deutsche Gesellschaft für Psychologie e.V.) und ist vom BDP (Berufsverband Deutscher Psychologinnen und Psychologen e.V.) anerkannt.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Der Bachelor-Studiengang Psychologie orientiert sich an den Richtlinien der DGPs (Deutsche Gesellschaft für Psychologie e.V.) und ist vom BDP (Berufsverband Deutscher Psychologinnen und Psychologen e.V.) anerkannt."
+      }
+    },
+    {
+      "id": "psy.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "flexibility",
+      "label": "Zeit- und ortsunabhängig",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/0/description",
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit."
+      }
+    },
+    {
+      "id": "psy.txt.digitaler-campus",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "content",
+      "label": "Digitaler Campus",
+      "value": "Gelernt wird auf einem digitalen Campus mit einer eigenen Lern-KI und multimedialen Tools.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/1/description",
+        "excerpt": "auf Deinem digitalen Campus mit Deiner eigenen Lern-KI und multimedialen Tools."
+      }
+    },
+    {
+      "id": "psy.txt.akkreditierter-abschluss",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "state-recognition",
+      "label": "Akkreditierter Abschluss",
+      "value": "Der Abschluss ist akkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/2/description",
+        "excerpt": "Profitiere von einem akkreditierten Abschluss"
+      }
+    },
+    {
+      "id": "psy.txt.start-heute",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "start",
+      "label": "Start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin."
+      }
+    },
+    {
+      "id": "psy.txt.probemonat",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "costs",
+      "label": "Probemonat",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst."
+      }
+    },
+    {
+      "id": "psy.txt.module-in-entwicklung",
+      "kind": "agent",
+      "brief": "s04-bei-der-entwicklung-unserer-studieninhal",
+      "topic": "other",
+      "label": "Verfügbarkeit der Module",
+      "value": "Zu Beginn eines reakkreditierten Studiengangs sind einige Module noch in Entwicklung; sie stehen entsprechend der Semesterplanung des Studienablaufplans zur Verfügung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/fc20c019-eb36-4eee-8da0-bca65b5dfb96/content/content/0/description",
+        "excerpt": "Daher befinden sich zu Beginn eines reakkredierten Studiengangs einige Module noch in der Entwicklung: Diese sind entsprechend der Semesterplanung des Studienablaufplans verfügbar."
+      }
+    },
+    {
+      "id": "psy.txt.pflichtpraktikum",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Pflichtpraktikum",
+      "value": "Das Studium beinhaltet ein Pflichtpraktikum im 5. Semester.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Es beinhaltet ein Pflichtpraktikum (5. Semester)"
+      }
+    },
+    {
+      "id": "psy.txt.vertiefungen",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Praxisnahe Vertiefungen",
+      "value": "Es gibt praxisnahe Vertiefungen, zum Beispiel Sportpsychologie, Digital Mental Health oder Kriminal-, Forensische und Verkehrspsychologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "zahlreiche praxisnahe Vertiefungen, z. B. Sportpsychologie, Digital Mental Health oder Kriminal-, Forensische- & Verkehrspsychologie."
+      }
+    },
+    {
+      "id": "psy.txt.methodik",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Methodische Kompetenzen",
+      "value": "Im Studium entwickelt man methodische Kompetenzen in empirisch-wissenschaftlicher Forschung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Im Laufe Deines Studiums entwickelst Du starke methodische Kompetenzen im Bereich empirisch-wissenschaftlicher Forschung."
+      }
+    },
+    {
+      "id": "psy.txt.experimente",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Experimente",
+      "value": "Man kann an psychologischen Experimenten teilnehmen und selbst welche durchführen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Du kannst an verschiedenen psychologischen Experimenten teilnehmen und selbst welche durchführen."
+      }
+    },
+    {
+      "id": "psy.txt.modular",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Modularer Aufbau",
+      "value": "Das Bachelorstudium ist modular aufgebaut: Man studiert Themengebiete, die in Module eingeteilt sind.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Unser Bachelorstudium ist modular aufgebaut, d.h., Du studierst anhand von Themengebieten, die in sogenannte Module eingeteilt sind."
+      }
+    },
+    {
+      "id": "psy.txt.ects-punkte",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "ECTS-Punkte",
+      "value": "Für erfolgreich abgeschlossene Module gibt es ECTS-Punkte (European Credit Transfer System), die die Leistungen dokumentieren und international vergleichbar sind.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Nach dem erfolgreichen Abschluss der Module bekommst Du ECTS-Punkte (European Credit Transfer System) gutgeschrieben, die Deine Leistungen dokumentieren. Diese ECTS-Punkte sind international vergleichbar"
+      }
+    },
+    {
+      "id": "psy.txt.spezialisierungen-liste",
+      "kind": "agent",
+      "brief": "s06-bachelor-psychologie-kinder-und-jugendli",
+      "topic": "content",
+      "label": "Beliebte Spezialisierungen",
+      "value": "Beliebte Spezialisierungen sind Kinder- und Jugendlichenpsychologie, Kriminal-, Forensische und Verkehrspsychologie, Personalentwicklung und KI, Positive Psychologie, Sportpsychologie und Psychische Gesundheit, Störungslehre und Psychopathologie sowie Wirtschaftspsychologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "• Bachelor Psychologie - Kinder- und Jugendlichenpsychologie (B.Sc.) • Bachelor Psychologie - Kriminal-, Forensische und Verkehrspsychologie (B.Sc.) • Bachelor Psychologie - Personalentwicklung und KI (B.Sc.) • Bachelor Psychologie - Positive Psychologie (B.Sc.) • Bachelor Psychologie - Sportpsychologie und Psychische Gesundheit (B.Sc.) • Bachelor Psychologie - Störungslehre und Psychopathologie (B.Sc.) • Bachelor Psychologie - Wirtschaftspsychologie (B.Sc.)"
+      }
+    },
+    {
+      "id": "psy.txt.praxisprojekt",
+      "kind": "agent",
+      "brief": "s07-verpflichtendes-praxisprojekt-und-praese",
+      "topic": "practice",
+      "label": "Praxisprojekt",
+      "value": "Für den Abschluss ist ein Praxisprojekt im Umfang von 300 Stunden Pflicht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "musst Du im Rahmen Deines Studiums ein Praxisprojekt im Umfang von 300 h absolvieren."
+      }
+    },
+    {
+      "id": "psy.txt.praxisprojekt-voraussetzung",
+      "kind": "agent",
+      "brief": "s07-verpflichtendes-praxisprojekt-und-praese",
+      "topic": "practice",
+      "label": "Start des Praxisprojekts",
+      "value": "Das Praxisprojekt kann starten, wer das Modul »Einführung in die sozialwissenschaftliche Statistik« erfolgreich abgeschlossen hat.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "Dein Praxisprojekt kannst Du starten, wenn Du das Modul \"Einführung in die sozialwissenschaftliche Statistik\" erfolgreich abgeschlossen hast."
+      }
+    },
+    {
+      "id": "psy.txt.praesenzseminar",
+      "kind": "agent",
+      "brief": "s07-verpflichtendes-praxisprojekt-und-praese",
+      "topic": "practice",
+      "label": "Präsenzseminar",
+      "value": "Das Seminar »Experimentelle Forschung« findet im fünften Semester teilweise als Präsenzveranstaltung in einer PC-Labor-Umgebung statt und umfasst 5 ECTS.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "Außerdem findet das Seminar \"Experimentelle Forschung\" im fünten Semester in Teilen als Präsenzveranstaltung in einer PC-Labor-Umgebung statt. Das Präsenzseminar hat einen Umfang von 5 ECTS."
+      }
+    },
+    {
+      "id": "psy.txt.experiment-seminar",
+      "kind": "agent",
+      "brief": "s07-verpflichtendes-praxisprojekt-und-praese",
+      "topic": "practice",
+      "label": "Eigenes Experiment",
+      "value": "Im Seminar plant man ein Experiment, führt es durch und wertet es aus.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "Im Seminar planst Du nach theoretischer Einarbeitung ein Experiment, führst dieses durch und wertest es aus."
+      }
+    },
+    {
+      "id": "psy.txt.psychotherapeut-anders",
+      "kind": "agent",
+      "brief": "s08-dein-weg-zur-berufsbezeichnung-psycholog",
+      "topic": "approbation",
+      "label": "Psycholog:in ist nicht Psychotherapeut:in",
+      "value": "Psycholog:in ist nicht gleichzusetzen mit Psychotherapeut:in; letzteres erfordert einen anderen Bildungsweg und konzentriert sich auf die Behandlung psychisch erkrankter Menschen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/8/content/1/content/0/content/1/content",
+        "excerpt": "Die Berufsbezeichnung Psycholog:in ist nicht gleichzusetzen mit der des:der Psychotherapeut:in. Letztere erfordert einen anderen Bildungsweg und konzentriert sich auf die Behandlung von Menschen mit einer psychischen Erkrankung."
+      }
+    },
+    {
+      "id": "psy.txt.psychologe-geschuetzt",
+      "kind": "agent",
+      "brief": "s08-dein-weg-zur-berufsbezeichnung-psycholog",
+      "topic": "career",
+      "label": "Geschützte Berufsbezeichnung",
+      "value": "Psychologin oder Psychologe ist eine geschützte Berufsbezeichnung, die ein abgeschlossenes, mindestens vierjähriges Hauptfachstudium der Psychologie mit mindestens 240 ECTS-Punkten voraussetzt.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/8/content/1/content/0/content/1/content",
+        "excerpt": "Die Bezeichnung Psychologin oder Psychologe ist eine geschützte Berufsbezeichnung und kann von Personen verwendet werden, die über ein abgeschlossenes, mindestens vierjähriges Hauptfachstudium der Psychologie mit mindestens 240 ECTS-Punkten verfügen."
+      }
+    },
+    {
+      "id": "psy.txt.psychologe-weg",
+      "kind": "agent",
+      "brief": "s08-dein-weg-zur-berufsbezeichnung-psycholog",
+      "topic": "career",
+      "label": "Weg zur Berufsbezeichnung",
+      "value": "Nach dem B. Sc. Psychologie an der IU kann man die Berufsbezeichnung Psycholog:in erwerben, indem man einen nach den Vorgaben der Berufsverbände konzipierten psychologischen Masterstudiengang absolviert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/8/content/1/content/0/content/1/content",
+        "excerpt": "Nach Abschluss des B. Sc. Psychologie an der IU kannst Du die Berechtigung zum Tragen der Berufsbezeichnung Psycholog:in erwerben, indem Du einen entsprechend den Vorgaben der Berufsverbände konzipierten psychologischen Masterstudiengang absolvierst."
+      }
+    },
+    {
+      "id": "psy.txt.kein-iu-master",
+      "kind": "agent",
+      "brief": "s08-dein-weg-zur-berufsbezeichnung-psycholog",
+      "topic": "career",
+      "label": "Kein passender Master an der IU",
+      "value": "Einen solchen Master bietet die IU bisher noch nicht an.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/8/content/1/content/0/content/1/content",
+        "excerpt": "Bisher bieten wir noch keinen solchen Master an der IU an."
+      }
+    },
+    {
+      "id": "psy.txt.spezialisierungstracks",
+      "kind": "agent",
+      "brief": "s09-spezialisierungstracks",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/9/content/1/content/1/content/1/content",
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich."
+      }
+    },
+    {
+      "id": "psy.txt.karriere-bereiche",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "career",
+      "label": "Berufsfelder",
+      "value": "Das Bachelorstudium eröffnet Möglichkeiten zum Beispiel in der Arbeits- und Organisationspsychologie, der testpsychologischen Diagnostik oder der Forschung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/0/description",
+        "excerpt": "Das Bachelorstudium Psychologie eröffnet Dir viele Möglichkeiten, z. B. im Bereich der Arbeits- und Organisationspsychologie, testpsychologischen Diagnostik oder Forschung."
+      }
+    },
+    {
+      "id": "psy.txt.keine-patientenbehandlung",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "approbation",
+      "label": "Keine Behandlung von Patienten",
+      "value": "Die Behandlung von Patienten als Psychotherapeut:in ist mit diesem Studium nicht möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/0/description",
+        "excerpt": "Die Behandlung von Patienten als Psychotherapeut:in ist mit diesem Studium nicht möglich."
+      }
+    },
+    {
+      "id": "psy.txt.klinische-beratung",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "career",
+      "label": "Klinische Psychologie",
+      "value": "Ein Einstieg in die klinische Psychologie ist möglich, um dort Klient:innen beratend zur Seite zu stehen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/0/description",
+        "excerpt": "Du kannst allerdings in den Bereich der klinischen Psychologie einsteigen und dort Deinen Klient:innen beratend zur Seite stehen."
+      }
+    },
+    {
+      "id": "psy.txt.organisationsberatung",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "career",
+      "label": "Junior Organisationsberater:in",
+      "value": "Als Junior Organisationsberater:in unterstützt man Unternehmen bei Veränderungs- und Organisationsprojekten, analysiert Abläufe, bereitet Workshops vor und verbessert mit psychologischem Wissen Zusammenarbeit und Kommunikation.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Du unterstützt Unternehmen bei Veränderungs- und Organisationsprojekten, analysierst Abläufe, bereitest Workshops vor und nutzt psychologisches Wissen, um Zusammenarbeit und Kommunikation zu verbessern."
+      }
+    },
+    {
+      "id": "psy.txt.psychosoziale-beratung",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "career",
+      "label": "Psychosoziale:r Berater:in",
+      "value": "Als psychosoziale:r Berater:in unterstützt man Menschen in sozialen Einrichtungen bei persönlichen und sozialen Belastungen, führt Beratungsgespräche und vermittelt passende Hilfsangebote.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/1/content/0/content",
+        "excerpt": "Du unterstützt Menschen in sozialen Einrichtungen bei persönlichen und sozialen Belastungen. Du führst Beratungsgespräche, erkennst Unterstützungsbedarfe und vermittelst passende Hilfsangebote."
+      }
+    },
+    {
+      "id": "psy.txt.personalentwicklung",
+      "kind": "agent",
+      "brief": "s12-das-bachelorstudium-psychologie-eroeffne",
+      "topic": "career",
+      "label": "Personalentwickler:in",
+      "value": "Als Personalentwickler:in unterstützt man die Entwicklung von Mitarbeitenden, analysiert Lernbedarfe und wirkt an Trainings, Workshops und digitalen Lernangeboten mit.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/12/content/1/content/0/items/2/content/0/content",
+        "excerpt": "Du unterstützt die Entwicklung von Mitarbeitenden, analysierst Lernbedarfe und wirkst an Trainings, Workshops und digitalen Lernangeboten mit."
+      }
+    },
+    {
+      "id": "psy.txt.studienberatung",
+      "kind": "agent",
+      "brief": "s16-du-hast-fragen-zum-fernstudium-unsere-st",
+      "topic": "advice",
+      "label": "Studienberatung",
+      "value": "Die Studienberatung hilft bei Fragen zum Fernstudium kostenlos, individuell und persönlich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c839e3d3-9f8b-4ea5-a6ff-249f32542659/content/content/0/description",
+        "excerpt": "Unsere Studienberatung hilft Dir sehr gerne kostenlos weiter - individuell und persönlich."
+      }
+    },
+    {
+      "id": "psy.txt.anerkennung-pruefung",
+      "kind": "agent",
+      "brief": "s17-anerkennung",
+      "topic": "recognition",
+      "label": "Anerkennung von Vorleistungen",
+      "value": "Ob eine Aus- oder Weiterbildung, Berufserfahrung oder ein bisheriges Studium angerechnet werden kann, wird auf Wunsch schon vor der Bewerbung unverbindlich und online geprüft.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Du hast eine Aus- oder Weiterbildung, Berufserfahrung oder bereits studiert? Gerne prüfen wir schon vor Deiner Bewerbung fürs Fernstudium, ob und in welchem Umfang wir Deine Vorleistungen berücksichtigen können: unverbindlich und 100% online."
+      }
+    },
+    {
+      "id": "psy.txt.anerkennung-verkuerzung",
+      "kind": "agent",
+      "brief": "s17-anerkennung",
+      "topic": "recognition",
+      "label": "Kürzere Studienzeit",
+      "value": "Durch Anerkennung lassen sich einzelne Module oder ganze Semester überspringen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Verkürzung Deiner Studienzeit: Überspringe einzelne Module oder ganze Semester!"
+      }
+    },
+    {
+      "id": "psy.txt.anerkennung-ersparnis",
+      "kind": "agent",
+      "brief": "s17-anerkennung",
+      "topic": "recognition",
+      "label": "Ersparnis pro ECTS-Punkt",
+      "value": "Für jeden anerkannten ECTS-Punkt spart man 30 Euro Studiengebühren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Studiengebühren sparen: Für jeden anerkannten ECTS-Punkt sparst Du 30 Euro."
+      }
+    },
+    {
+      "id": "psy.txt.anerkennung-frist",
+      "kind": "agent",
+      "brief": "s17-anerkennung",
+      "topic": "recognition",
+      "label": "Frist für die Kostenreduktion",
+      "value": "Eine Kostenreduktion durch Anerkennung gibt es nur, wenn der Antrag vor Ende des Probemonats eingereicht wird; zur Verkürzung der Studienzeit ist der Antrag jederzeit möglich, auch während des Studiums.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/2/content",
+        "excerpt": "Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du nur darauf achten, dass Du Deinen Antrag noch vor Ende des Probemonats einreichst. Um Deine Studienzeit zu verkürzen, kannst Du Deinen Antrag zur Anerkennung von Vorleistungen jederzeit stellen - auch während Deines Studiums. Eine Kostenreduktion können wir Dir nach Ende des Probemonats allerdings nicht mehr gewähren."
+      }
+    },
+    {
+      "id": "psy.txt.ohne-abitur",
+      "kind": "agent",
+      "brief": "s18-zulassung",
+      "topic": "admission",
+      "label": "Mit oder ohne Abitur",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!"
+      }
+    },
+    {
+      "id": "psy.txt.faq-online",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "faq",
+      "label": "Online studieren",
+      "value": "Psychologie lässt sich an der IU online studieren; Lernmaterialien, Lehrveranstaltungen und digitale Services laufen über den Online-Campus.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/0/content/0/content",
+        "excerpt": "Du kannst Psychologie an der IU online studieren. Über den Online-Campus greifst Du auf Lernmaterialien, Lehrveranstaltungen und digitale Services zu;"
+      }
+    },
+    {
+      "id": "psy.txt.faq-pruefungsorte",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "flexibility",
+      "label": "Prüfungen",
+      "value": "Prüfungen sind je nach Modul online oder an einem Prüfungszentrum möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/0/content/0/content",
+        "excerpt": "Prüfungen sind je nach Modul online oder an einem Prüfungszentrum möglich."
+      }
+    },
+    {
+      "id": "psy.txt.faq-praesenzanteile",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "practice",
+      "label": "Pflicht mit Präsenzanteilen",
+      "value": "Ein Praxisprojekt und ein Seminar mit Präsenzanteilen sind verpflichtend.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/0/content/0/content",
+        "excerpt": "Ein Praxisprojekt und ein Seminar mit Präsenzanteilen sind verpflichtend."
+      }
+    },
+    {
+      "id": "psy.txt.faq-arbeitsweise",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "faq",
+      "label": "Wie das Online-Studium funktioniert",
+      "value": "Im Fernstudium arbeitet man mit digitalen Lernmaterialien, psychologischen Experimenten, empirischen Aufgaben und einem verpflichtenden Praxisprojekt.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/1/content/0/content",
+        "excerpt": "Im Fernstudium Psychologie arbeitest Du mit digitalen Lernmaterialien, psychologischen Experimenten, empirischen Aufgaben und einem verpflichtenden Praxisprojekt."
+      }
+    },
+    {
+      "id": "psy.txt.faq-lernzeiten",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "flexibility",
+      "label": "Flexible Lernzeiten",
+      "value": "Die Lernzeiten lassen sich flexibel planen und das Studium passend zum Alltag organisieren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/1/content/0/content",
+        "excerpt": "Du planst Deine Lernzeiten flexibel und kannst das Studium passend zu Deinem Alltag organisieren."
+      }
+    },
+    {
+      "id": "psy.txt.faq-inhalte",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "content",
+      "label": "Inhalte",
+      "value": "Man lernt psychologische Grundlagen, Statistik, Diagnostik und empirische Forschung kennen und kann das Profil mit Wahlpflichtmodulen schärfen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/2/content/0/content",
+        "excerpt": "Du lernst psychologische Grundlagen, Statistik, Diagnostik und empirische Forschung kennen und kannst Dein Profil mit Wahlpflichtmodulen individuell schärfen."
+      }
+    },
+    {
+      "id": "psy.txt.faq-keine-approbation",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "approbation",
+      "label": "Nicht Psychotherapeut:in",
+      "value": "Der Bachelor Psychologie an der IU führt nicht zur Approbation als Psychotherapeut:in.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/3/content/0/content",
+        "excerpt": "Der Bachelor Psychologie an der IU führt nicht zur Approbation als Psychotherapeut:in."
+      }
+    },
+    {
+      "id": "psy.txt.faq-berufsbezeichnung",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "career",
+      "label": "Berufsbezeichnung nach dem Bachelor",
+      "value": "Nach dem Bachelor darf man sich B.Sc. Psychologie nennen; für die geschützte Berufsbezeichnung Psychologe/Psychologin ist anschließend ein entsprechend ausgerichteter, konsekutiver Master notwendig.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/4/content/0/content",
+        "excerpt": "Nach Deinem Bachelor an der IU darfst Du Dich B.Sc. Psychologie nennen. Um die geschützte Berufsbezeichnung \"Psychologe/Psychologin\" führen zu dürfen, ist anschließend ein entsprechend ausgerichteter, konsekutiver Master notwendig."
+      }
+    },
+    {
+      "id": "psy.txt.faq-taetigkeitsfelder",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "career",
+      "label": "Tätigkeitsfelder",
+      "value": "Mögliche Tätigkeitsfelder sind unter anderem Organisationsberatung, Personalentwicklung, psychosoziale Beratung, Diagnostik oder Forschung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/5/content/0/content",
+        "excerpt": "Mögliche Tätigkeitsfelder liegen unter anderem in Organisationsberatung, Personalentwicklung, psychosozialer Beratung, Diagnostik oder Forschung."
+      }
+    },
+    {
+      "id": "psy.txt.faq-dauer",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "flexibility",
+      "label": "Dauer je Zeitmodell",
+      "value": "Je nach Zeitmodell dauert der Bachelor 36, 48 oder 72 Monate.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/6/content/0/content",
+        "excerpt": "Je nach Zeitmodell dauert Dein Psychologie-Bachelor 36, 48 oder 72 Monate."
+      }
+    },
+    {
+      "id": "psy.txt.faq-wochenstunden",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "flexibility",
+      "label": "Wochenstunden in Teilzeit",
+      "value": "Neben Vollzeit gibt es Teilzeit I mit bis zu 25 und Teilzeit II mit bis zu 15 Stunden pro Woche.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/6/content/0/content",
+        "excerpt": "Du studierst dabei entweder Vollzeit oder investierst bis zu 25 (Teilzeit I) bzw. bis zu 15 (Teilzeit II) Stunden pro Woche in Dein Studium."
+      }
+    },
+    {
+      "id": "psy.txt.faq-verlaengerung",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "flexibility",
+      "label": "Verlängern oder pausieren",
+      "value": "Wer mehr Zeit braucht, kann das Studium kostenlos um bis zu 12 Monate verlängern oder ein Urlaubssemester einlegen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/6/content/0/content",
+        "excerpt": "Solltest Du mehr Zeit brauchen, kannst Du Dein Studium kostenlos um bis zu 12 Monate verlängern oder ein Urlaubssemester einlegen."
+      }
+    },
+    {
+      "id": "psy.txt.faq-staatlich-anerkannt",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "state-recognition",
+      "label": "Staatlich anerkannt und akkreditiert",
+      "value": "Der Bachelor Psychologie der IU ist staatlich anerkannt und akkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/7/content/0/content",
+        "excerpt": "Das Fernstudium Bachelor Psychologie der IU ist staatlich anerkannt und akkreditiert."
+      }
+    },
+    {
+      "id": "psy.txt.faq-dgps-bdp",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "faq",
+      "label": "DGPs und BDP",
+      "value": "Das Studium orientiert sich an den Richtlinien der DGPs (Deutsche Gesellschaft für Psychologie e.V.) und wird vom BDP (Berufsverband Deutscher Psychologinnen und Psychologen e.V.) anerkannt.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/7/content/0/content",
+        "excerpt": "Es orientiert sich an den Richtlinien der DGPs (Deutsche Gesellschaft für Psychologie e.V.) und wird vom BDP (Berufsverband Deutscher Psychologinnen und Psychologen e.V.) anerkannt."
+      }
+    },
+    {
+      "id": "psy.txt.faq-keine-approbation-master",
+      "kind": "agent",
+      "brief": "s20-faq",
+      "topic": "approbation",
+      "label": "Auch nicht mit Master",
+      "value": "Das Studium berechtigt auch dann nicht zur Approbation als Psychotherapeut:in, wenn danach ein entsprechender Masterstudiengang erfolgreich absolviert wird.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/psychologie/fernstudium/180-ects-de/",
+        "file": "sources/psychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/20/content/1/items/7/content/0/content",
+        "excerpt": "berechtigt Dich nicht zur Approbation als Psychotherapeut:in, auch nicht, wenn danach ein entsprechender Masterstudiengang erfolgreich absolviert wird."
+      }
+    }
+  ]
+}

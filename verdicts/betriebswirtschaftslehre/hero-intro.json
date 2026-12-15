@@ -1,0 +1,7 @@
+{
+  "block": "hero-intro",
+  "verdicts": [
+    { "sentenceHash": "9c26096c7525b1aa", "factsHash": "88f1aa14f5acb1a1", "verdict": "supported", "reason": "Nahezu wörtlich aus bwl.txt.ueberblick (bekommst statt erhältst)." },
+    { "sentenceHash": "69e2aeecb534329f", "factsHash": "cf958eaa30059624", "verdict": "supported", "reason": "Abschluss B.A./Bachelor of Arts, 6 Semester und 180 ECTS stehen in bwl.degree, bwl.semesters, bwl.ects." }
+  ]
+}

@@ -1,0 +1,4 @@
+{ "block": "faq-4", "verdicts": [
+  { "sentenceHash": "70bea46876474dcc", "factsHash": "7674c0f5dcd1c2c8", "verdict": "supported", "reason": "'gehören zum Studium' paraphrasiert 'sind Bestandteil des Studiums'." },
+  { "sentenceHash": "27ac5daee210dfd7", "factsHash": "be0bb9d9c8591907", "verdict": "supported", "reason": "100 Tage Praktikum für die staatliche Anerkennung; 'brauchst Du' entspricht 'ist notwendig'." }
+] }

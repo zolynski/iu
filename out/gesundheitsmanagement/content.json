@@ -1,0 +1,3820 @@
+{
+  "blocks": {
+    "berufsaussichten": [
+      {
+        "facts": [
+          "gm.txt.berufsfelder"
+        ],
+        "text": "Das Studium öffnet Dir vielfältige Berufsfelder, von der Verwaltung über die Beratung bis zum Qualitätsmanagement."
+      },
+      {
+        "facts": [
+          "gm.career.1",
+          "gm.txt.zentrale-dienste"
+        ],
+        "text": "In zentralen Diensten im Krankenhaus sammelst Du Kennzahlen, entwickelst daraus Handlungsempfehlungen und steuerst das Krankenhausmanagement mit."
+      },
+      {
+        "facts": [
+          "gm.career.2",
+          "gm.txt.referent"
+        ],
+        "text": "Als Referent:in bei Ärzte- und Pflegekammern oder Sozial- und Gesundheitsämtern bringst Du neue Ideen ein und setzt Gesetzesänderungen um."
+      },
+      {
+        "facts": [
+          "gm.career.3",
+          "gm.txt.pflege"
+        ],
+        "text": "In der ambulanten und stationären Pflege sorgst Du mit gesetzlicher Expertise und organisatorischem Geschick für reibungslose Abläufe."
+      }
+    ],
+    "flexibilitaet": [
+      {
+        "facts": [
+          "gm.timemodel.36",
+          "gm.timemodel.48",
+          "gm.timemodel.72"
+        ],
+        "text": "Du wählst zwischen Vollzeit mit 36 Monaten und ca. 40 Stunden Lernaufwand pro Woche, Teilzeit I mit 48 Monaten und ca. 30 Stunden sowie Teilzeit II mit 72 Monaten und ca. 20 Stunden."
+      },
+      {
+        "facts": [
+          "gl.txt.zeitmodelle-wechseln"
+        ],
+        "text": "Zwischen den drei Zeitmodellen kannst Du wechseln."
+      },
+      {
+        "facts": [
+          "gm.txt.studienformat"
+        ],
+        "text": "Du studierst mit interaktiven Online-Lehrveranstaltungen und legst Prüfungen online oder am nächsten Prüfungszentrum ab."
+      },
+      {
+        "facts": [
+          "gl.txt.verlaengerung",
+          "gl.txt.urlaubssemester"
+        ],
+        "text": "Die Regelstudienzeit lässt sich kostenlos um bis zu 12 Monate verlängern, und während eines Urlaubssemesters fallen keine Gebühren an."
+      }
+    ],
+    "hero-intro": [
+      {
+        "facts": [
+          "gm.txt.gesundheitswesen-mitgestalten"
+        ],
+        "text": "Das Fernstudium Gesundheitsmanagement ist für Dich, wenn Du das Gesundheitswesen mitgestalten willst, ohne Deine gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben."
+      },
+      {
+        "facts": [
+          "gm.degree",
+          "gm.semesters",
+          "gm.ects"
+        ],
+        "text": "Du schließt mit dem Bachelor of Arts (B.A.) ab und sammelst in 6 Semestern 180 ECTS-Punkte."
+      }
+    ],
+    "kosten": [
+      {
+        "facts": [
+          "gm.cost.4",
+          "gm.fee.graduation"
+        ],
+        "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr von 699 Euro enthalten, die am Ende des Studiums anfällt."
+      },
+      {
+        "facts": [
+          "gm.txt.probemonat"
+        ],
+        "text": "Das Studium kannst Du 1 Monat kostenlos testen; Gebühren zahlst Du nur, wenn Du weitermachst."
+      },
+      {
+        "facts": [
+          "gm.cost.8"
+        ],
+        "text": "Für die cloudbasierten Open-Source-Tools im Studium brauchst Du einen Desktop-PC oder Laptop; er ist nicht im Leistungsumfang enthalten."
+      },
+      {
+        "facts": [
+          "gl.txt.foerderung",
+          "gl.txt.iu-stipendium"
+        ],
+        "text": "Ein Abschluss an der IU erfüllt die Voraussetzungen für viele Förderungen, etwa Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind; dazu kommen eigene Stipendien wie das IU Stipendium."
+      }
+    ],
+    "schwerpunkt": [
+      {
+        "facts": [
+          "gm.txt.ki-versorgungsforschung",
+          "gm.txt.praxisnah"
+        ],
+        "text": "Du lernst Gesundheitsmanagement mit Fachbereichen wie künstlicher Intelligenz und Versorgungsforschung und einem praxisnahen Ansatz."
+      }
+    ],
+    "start": [
+      {
+        "facts": [
+          "gm.txt.start-heute"
+        ],
+        "text": "Sofort oder zu Deinem Wunschtermin."
+      }
+    ],
+    "teilzeit-hero": [
+      {
+        "facts": [
+          "gm.timemodel.48",
+          "gm.timemodel.72",
+          "gm.txt.zeit-ortsunabhaengig"
+        ],
+        "text": "Du kannst Gesundheitsmanagement auch in Teilzeit studieren, in 48 oder 72 Monaten, mit Online-Prüfungen, die 24/7 möglich sind."
+      }
+    ],
+    "was-du-lernst": [
+      {
+        "facts": [
+          "gm.txt.wahlmodule"
+        ],
+        "text": "Pflichtmodule führen Dich in die Tiefen des Gesundheitsmanagements, und mit Wahlmodulen wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung schärfst Du Dein Profil."
+      },
+      {
+        "facts": [
+          "gm.txt.ki-versorgungsforschung"
+        ],
+        "text": "Dazu gehören Fachbereiche wie künstliche Intelligenz und Versorgungsforschung."
+      },
+      {
+        "facts": [
+          "gm.txt.praxisnah"
+        ],
+        "text": "Ein praxisnaher Ansatz bereitet Dich auf reale Herausforderungen im Gesundheitsmanagement vor."
+      },
+      {
+        "facts": [
+          "gm.txt.wahlpflicht-abc",
+          "gm.txt.pflegemanagement",
+          "gm.txt.spezialisierungstracks"
+        ],
+        "text": "In den Wahlpflichtbereichen A, B und C wählst Du jeweils zwei Wahlpflichtmodule; Spezialisierungstracks wie Pflegemanagement geben Dir dabei eine Richtung."
+      },
+      {
+        "facts": [
+          "gm.txt.praktikum-30-ects"
+        ],
+        "text": "Im ersten Semester entscheidest Du Dich zwischen einem integrierten Praktikum und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten."
+      }
+    ],
+    "zulassung": [
+      {
+        "facts": [
+          "gm.admission.1"
+        ],
+        "text": "Mit allgemeiner oder fachgebundener Hochschulreife oder mit Fachhochschulreife steigst Du direkt ein."
+      },
+      {
+        "facts": [
+          "gm.admission.2"
+        ],
+        "text": "Ohne Abitur geht es mit einem Meisterbrief, einer Aufstiegsfortbildung oder einer mindestens zweijährigen anerkannten Berufsausbildung in Deutschland mit anschließend mindestens 3 Jahren Berufserfahrung in Vollzeit."
+      },
+      {
+        "facts": [
+          "gm.txt.ohne-nc"
+        ],
+        "text": "Einen NC gibt es nicht."
+      },
+      {
+        "facts": [
+          "gm.txt.anerkennung-kaufleute",
+          "gm.txt.anerkennung-50-90"
+        ],
+        "text": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) sparst Du 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur; auch andere Ausbildungen können angerechnet werden."
+      },
+      {
+        "facts": [
+          "gm.txt.anerkennung-frist"
+        ],
+        "text": "Den Anerkennungsantrag stellst Du unverbindlich online, am besten vor Ende des Probemonats."
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "detail": "\"Medizin für Nichtmediziner:innen II\" (5 ECTS) is on the page but not found verbatim in the Studienablaufplan.",
+      "facts": [
+        "gm.sem2.c3"
+      ],
+      "topic": "curriculum"
+    }
+  ],
+  "facts": {
+    "gl.txt.foerderung": {
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "id": "gl.txt.foerderung",
+      "kind": "agent",
+      "label": "Förderung",
+      "source": {
+        "excerpt": "Dein Abschluss an der IU ist somit formal gleichwertig mit Abschlüssen staatlicher Hochschulen und erfüllt die Voraussetzungen für viele Förderungen - zum Beispiel das Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind.",
+        "fetchedAt": "2026-12-14T18:02:58.309Z",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/2/content/0/content",
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/"
+      },
+      "topic": "costs",
+      "value": "Ein Abschluss an der IU ist formal gleichwertig mit Abschlüssen staatlicher Hochschulen und erfüllt die Voraussetzungen für viele Förderungen, zum Beispiel Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind."
+    },
+    "gl.txt.iu-stipendium": {
+      "brief": "akkreditierung-s15-fragen-rund-um-das-thema-akkreditierung",
+      "id": "gl.txt.iu-stipendium",
+      "kind": "agent",
+      "label": "Eigene Stipendien",
+      "source": {
+        "excerpt": "Die IU hält eigene Stipendien für Dich bereit, wie das IU Stipendium.",
+        "fetchedAt": "2026-12-14T18:02:58.309Z",
+        "file": "sources/_glossary/pages/akkreditierung.json",
+        "pointer": "/props/page/content/body/15/content/1/items/2/content/0/content",
+        "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/"
+      },
+      "topic": "costs",
+      "value": "Die IU vergibt eigene Stipendien, zum Beispiel das IU Stipendium."
+    },
+    "gl.txt.urlaubssemester": {
+      "brief": "fernstudium-faq-s02-studienablauf",
+      "id": "gl.txt.urlaubssemester",
+      "kind": "agent",
+      "label": "Urlaubssemester",
+      "source": {
+        "excerpt": "In dieser Zeit ruht Dein Studium und Du hast eingeschränkten Zugriff auf den Online-Campus, jedoch keinen Zugriff auf Deine Lernmaterialien. Dafür erheben wir während Deines Urlaubssemesters keine Gebühren. Eine Beurlaubung ist ab dem zweiten Semester möglich.",
+        "fetchedAt": "2026-12-14T18:02:57.204Z",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/2/content/1/items/1/content/0/content",
+        "url": "https://www.iu.de/fernstudium/faq/"
+      },
+      "topic": "flexibility",
+      "value": "Während eines Urlaubssemesters ruht das Studium, es fallen keine Gebühren an und es gibt keinen Zugriff auf die Lernmaterialien; möglich ist es ab dem zweiten Semester."
+    },
+    "gl.txt.verlaengerung": {
+      "brief": "fernstudium-faq-s02-studienablauf",
+      "id": "gl.txt.verlaengerung",
+      "kind": "agent",
+      "label": "Verlängerung",
+      "source": {
+        "excerpt": "Wenn die Regelstudienzeit für Dich nicht ausreicht, kannst Du diese kostenlos um bis zu 12 Monate in unseren Studiengängen und Weiterbildungen verlängern. Danach hast Du die Möglichkeit, Dein Studium kostenpflichtig fortzusetzen. Die monatlichen Kosten für die Verlängerung entsprechen dann Deinen regulären monatlichen Studiengebühren.",
+        "fetchedAt": "2026-12-14T18:02:57.204Z",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/2/content/1/items/2/content/0/content",
+        "url": "https://www.iu.de/fernstudium/faq/"
+      },
+      "topic": "flexibility",
+      "value": "Die Regelstudienzeit lässt sich kostenlos um bis zu 12 Monate verlängern; danach kann man kostenpflichtig zu den regulären monatlichen Studiengebühren weiterstudieren."
+    },
+    "gl.txt.zeitmodelle-wechseln": {
+      "brief": "fernstudium-faq-s00-allgemeines",
+      "id": "gl.txt.zeitmodelle-wechseln",
+      "kind": "agent",
+      "label": "Zeitmodell wechseln",
+      "source": {
+        "excerpt": "Daher kannst Du zwischen drei Zeitmodellen wechseln",
+        "fetchedAt": "2026-12-14T18:02:57.204Z",
+        "file": "sources/_glossary/pages/fernstudium-faq.json",
+        "pointer": "/props/page/content/body/0/content/1/items/2/content/0/content",
+        "url": "https://www.iu.de/fernstudium/faq/"
+      },
+      "topic": "flexibility",
+      "value": "Zwischen den drei Zeitmodellen kann man wechseln."
+    },
+    "gm.accreditation": {
+      "id": "gm.accreditation",
+      "kind": "structured",
+      "label": "Akkreditierung und Zulassung",
+      "source": {
+        "excerpt": "180 ECTS - DE: AR-Siegel, ZFU: 158514c",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/accreditedProducts",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "180 ECTS - DE: AR-Siegel, ZFU: 158514c"
+    },
+    "gm.admission.1": {
+      "id": "gm.admission.1",
+      "kind": "structured",
+      "label": "Zulassung: Mit (Fach-)Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. <br /><br />Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwor…",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "headline": "Mit (Fach-)Abitur",
+        "text": "Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwortet Dir hierzu alle Deine Fragen. *Für Bewerber:innen mit internationalen Schulabschlüssen (z.B. IB-Diploma) oder im Ausland erworbenen Schulabschlüssen führt die Hochschule eine Gleichwertigkeitsprüfung (gemäß Anabin) durch."
+      }
+    },
+    "gm.admission.2": {
+      "id": "gm.admission.2",
+      "kind": "structured",
+      "label": "Zulassung: Ohne Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur:</p><ul><li><p>Einen Meisterbrief oder </p></li><li><p>Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder </p></li><li><p>Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachw…",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "headline": "Ohne Abitur",
+        "text": "Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur: • Einen Meisterbrief oder • Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder • Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachweisen. *Wenn Du Deine berufliche Ausbildung und Berufserfahrung innerhalb Europas, aber außerhalb von Deutschland, abgeschlossen hast, führt die Hochschule eine Gleichwertigkeitsprüfung durch. Ausbildungen aus der EU können dann als gleichwertig akzeptiert werden, wenn eine mit einer deutschen Berufsausbildung vergleichbare Berufsausbildung auf dem Niveau DQR 4 vorliegt."
+      }
+    },
+    "gm.admission.3": {
+      "id": "gm.admission.3",
+      "kind": "structured",
+      "label": "Zulassung: Deutschkenntnisse",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*:</p><ul><li><p>TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen)</p></li><li><p>DSH (DSH1)</p></li><li><p>Telc (Telc Deutsch B2)</p></li><li><p>ÖSD (ÖSD B2)</p></li></ul><p><strong>Beachte:</strong> Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein.<br />*Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für …",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "headline": "Deutschkenntnisse",
+        "text": "Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*: • TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen) • DSH (DSH1) • Telc (Telc Deutsch B2) • ÖSD (ÖSD B2) Beachte: Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein. *Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für Deutsch B2 (GER) zu akzeptieren."
+      }
+    },
+    "gm.career.1": {
+      "id": "gm.career.1",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Mitarbeitende:r in zentralen Diensten im Krankenhaus",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/0/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/0",
+        "title": "Mitarbeitende:r in zentralen Diensten im Krankenhaus"
+      }
+    },
+    "gm.career.2": {
+      "id": "gm.career.2",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Referent:in bei Ärzte- und Pflegekammern oder Sozial- und Gesundheitsämtern/-ministerien",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/1/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/1",
+        "title": "Referent:in bei Ärzte- und Pflegekammern oder Sozial- und Gesundheitsämtern/-ministerien"
+      }
+    },
+    "gm.career.3": {
+      "id": "gm.career.3",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Angestellte:r in der ambulanten und stationären Pflege",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/2/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/2",
+        "title": "Angestellte:r in der ambulanten und stationären Pflege"
+      }
+    },
+    "gm.cost.1": {
+      "id": "gm.cost.1",
+      "kind": "structured",
+      "label": "Zusatzkosten: Optionale Zusatzkosten für internationalen Skriptversand",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. <br /><br /><em>*Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern</em></p>\",\"id\":1,\"title\":\"Optionale Zusatzkosten für internationalen Skriptversand\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "text": "Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. *Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern",
+        "title": "Optionale Zusatzkosten für internationalen Skriptversand"
+      }
+    },
+    "gm.cost.4": {
+      "id": "gm.cost.4",
+      "kind": "structured",
+      "label": "Zusatzkosten: Graduierungsgebühren",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.",
+        "title": "Graduierungsgebühren"
+      }
+    },
+    "gm.cost.8": {
+      "id": "gm.cost.8",
+      "kind": "structured",
+      "label": "Zusatzkosten: Zusatzinformationen",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. <br /><br />Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.</p>\",\"id\":8,\"title\":\"Zusatzinformationen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "text": "Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.",
+        "title": "Zusatzinformationen"
+      }
+    },
+    "gm.cta.beratung": {
+      "id": "gm.cta.beratung",
+      "kind": "structured",
+      "label": "Studienberatung: Rückruf vereinbaren",
+      "source": {
+        "excerpt": "{\"_uid\":\"b033149e-baa4-4662-9573-5cfa0c2678ab\",\"callbackForm\":\"c8df615b-2273-4410-a71c-5ce28dced91b\",\"chatConversationTemplate\":\"\",\"component\":\"contact-option\",\"description\":\"\",\"headline\":\"Rückruf vereinbaren\",\"link\":\"\",\"type\":\"callback\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/contactBubbleGroup/options/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "action": "Rückruf vereinbaren",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      }
+    },
+    "gm.cta.bewerben": {
+      "id": "gm.cta.bewerben",
+      "kind": "structured",
+      "label": "Online bewerben",
+      "source": {
+        "excerpt": "{\"_uid\":\"eff78035-f031-4bc5-b421-ed9dc1f37ce0\",\"buttonType\":\"default\",\"checkHrefForExistence\":false,\"component\":\"button\",\"disabled\":false,\"href\":{\"cached_url\":\"obw/fs\",\"fieldtype\":\"multilink\",\"id\":\"d04c8cd5-b7bf-4eba-9841-05cc27ee4773\",\"linktype\":\"story\",\"url\":\"\"},\"iconAfter\":\"\",\"iconBefore\":\"\",\"isObw\":true,\"notExistingText\":\"\",\"passQueryParameter\":false,\"submit\":false,\"text\":\"Studienplatz sichern\",\"trackingEventname\":\"\",\"trackingLabel\":\"\",\"trackingPosition\":\"\",\"trackingType\":\"\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/sideContent/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "action": "Studienplatz sichern",
+        "url": "https://www.iu.de/obw/fs"
+      }
+    },
+    "gm.cta.infomaterial": {
+      "id": "gm.cta.infomaterial",
+      "kind": "structured",
+      "label": "Infomaterial anfordern (Formular auf der Programmseite)",
+      "source": {
+        "excerpt": "{\"_uid\":\"1f370b0e-d840-494b-a37a-47de811f9978\",\"component\":\"generic-relation\",\"content\":[{\"_uid\":\"b4a4991d-c767-45ae-a9b6-dff496937600\",\"alignment\":\"start\",\"component\":\"headline\",\"description\":{\"content\":[{\"type\":\"paragraph\"}],\"type\":\"doc\"},\"headline\":\"Jetzt Studienbroschüre anfordern - digital & interaktiv\",\"highlighted\":false,\"iconBefore\":\"\",\"semanticElement\":\"h2\",\"size\":\"h2\",\"subline\":\"\"},{\"_uid\":\"816a2cca-e8fa-452b-80ab-e39400772c0a\",\"component\":\"grid\",\"content\":[{\"_uid\":\"08c16125-5b02-460b-bc08-d1e983ce7b42\",\"backgroundColor\":\"\",\"colSpan\":\"8\",\"colStart\":\"\",\"component\":\"column\",\"content\":[…",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/1565dd3c-2893-4fed-96c8-5a4ab33bf86f/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "action": "Studienbroschüre anfordern",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      }
+    },
+    "gm.degree": {
+      "id": "gm.degree",
+      "kind": "structured",
+      "label": "Abschluss",
+      "source": {
+        "excerpt": "{\"abbreviation\":\"B.A.\",\"name\":\"Bachelor of Arts\",\"type\":\"bachelor\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/degree",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "abbreviation": "B.A.",
+        "name": "Bachelor of Arts",
+        "type": "bachelor"
+      }
+    },
+    "gm.ects": {
+      "id": "gm.ects",
+      "kind": "structured",
+      "label": "ECTS-Punkte",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": 180
+    },
+    "gm.ects.hours": {
+      "derivedFrom": [
+        "gm.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "gm.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    },
+    "gm.fee.36": {
+      "id": "gm.fee.36",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":350.53,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 399,
+        "months": 36,
+        "timeModel": "Vollzeit"
+      }
+    },
+    "gm.fee.48": {
+      "id": "gm.fee.48",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":307.65,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 344,
+        "months": 48,
+        "timeModel": "Teilzeit I"
+      }
+    },
+    "gm.fee.72": {
+      "id": "gm.fee.72",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":234.76,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 259,
+        "months": 72,
+        "timeModel": "Teilzeit II"
+      }
+    },
+    "gm.fee.graduation": {
+      "id": "gm.fee.graduation",
+      "kind": "structured",
+      "label": "Graduierungsgebühr",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "amount": 699,
+        "currency": "EUR"
+      }
+    },
+    "gm.fee.total.36": {
+      "derivedFrom": [
+        "gm.fee.36",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    "gm.fee.total.48": {
+      "derivedFrom": [
+        "gm.fee.48",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    "gm.fee.total.72": {
+      "derivedFrom": [
+        "gm.fee.72",
+        "gm.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "gm.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    "gm.image.career": {
+      "id": "gm.image.career",
+      "kind": "structured",
+      "label": "Bild Karriere",
+      "source": {
+        "excerpt": "{\"alt\":\"Frau hält Vortrag an Flipchart\",\"aspect_ratio\":1.5390534821085033,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iubh/image/upload/v1603441103/04%20-%20Karriere/MBA/Health%20Care%20Management/2010-mba-health-care-management-karriere-3_f7xk5m.jpg\",\"focus\":\"\",\"height\":2599,\"id\":\"\",\"is_external_url\":false,\"meta_data\":{\"real\":true},\"name\":\"\",\"public_id\":\"04 - Karriere/MBA/Health Care Management/2010-mba-health-care-management-karriere-3_f7xk5m\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/image",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Frau hält Vortrag an Flipchart",
+        "file": "sources/gesundheitsmanagement/images/career.jpg"
+      }
+    },
+    "gm.image.hero": {
+      "id": "gm.image.hero",
+      "kind": "structured",
+      "label": "Titelbild",
+      "source": {
+        "excerpt": "{\"alt\":\"Bachelor Gesundheitsmanagement: Frau steht im Flur einer Gesundheitseinrichtung\",\"aspect_ratio\":1.7777777777777777,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iugroup/image/upload/v1772014440/2602-Web-Medium-Hero-Bachelor-Gesundheitsmanagement_hkrxj2.webp\",\"focus\":\"\",\"height\":2250,\"id\":\"\",\"is_external_url\":false,\"meta_data\":[],\"name\":\"\",\"public_id\":\"2602-Web-Medium-Hero-Bachelor-Gesundheitsmanagement_hkrxj2\",\"source\":\"\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/header/0/characterImage",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Bachelor Gesundheitsmanagement: Frau steht im Flur einer Gesundheitseinrichtung",
+        "file": "sources/gesundheitsmanagement/images/hero.webp"
+      }
+    },
+    "gm.locations": {
+      "id": "gm.locations",
+      "kind": "structured",
+      "label": "Studienort",
+      "source": {
+        "excerpt": "Online",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/locations",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Online"
+    },
+    "gm.mhb.bbak01": {
+      "id": "gm.mhb.bbak01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Bachelorarbeit",
+      "source": {
+        "excerpt": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 932,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Bachelorarbeit",
+        "courseFact": "gm.sem6.c4",
+        "description": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten."
+      }
+    },
+    "gm.mhb.bsta01-02": {
+      "id": "gm.mhb.bsta01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Statistik",
+      "source": {
+        "excerpt": "Der Begriff \"Statistik\" beschreibt i.d.R. zwei Phänomene: (i) die tabellarische und/oder grafische Aufbereitung von Daten und (ii) statistische Methoden, die verwendet werden, um Daten zu erheben, aufzubereiten und daraus Schlüsse zu ziehen. Daraus geht unmittelbar hervor, dass die Konfrontation mit Statistik allgegenwärtig ist - ob im Studium, in dem z.B. statistische Methoden in verwandten Kursen oder in Bachelor-Arbeiten Anwendung finden, oder im beruflichen Alltag, in dem z.B. Manager täglich mit statistischen Auswertungen konfrontiert sind, die sie verstehen und interpretieren müssen. Ziel des Kurses ist es daher, die wesentlichsten Elemente statistischer Verfahren zu vermitteln. Methodisch umfasst der Kurs zwei Schritte. Erstens werden theoretische Grundlagen zu den einzelnen statistischen Verfahren dargelegt und diese anhand von kleineren Beispielen und (interaktiven) Illustrationen vertieft. Zweitens werden die erlernten Methoden anhand von Anwendungsfällen einstudiert. Inhaltlich gliedert sich der Kurs in drei Teile. Die beschreibende (oder deskriptive) Statistik befasst sich mit unterschiedlichen Darstellungsformen von Daten. Die Wahrscheinlichkeitsrechnung dient vor allem als Grundlage für die schließende Statistik (oder Inferenzstatistik), bei der der Versuch unternommen wird, aus einer sog. Stichprobe Rückschlüsse auf die Grundgesamtheit zu ziehen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 93,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Statistik",
+        "courseFact": "gm.sem2.c4",
+        "description": "Der Begriff \"Statistik\" beschreibt i.d.R. zwei Phänomene: (i) die tabellarische und/oder grafische Aufbereitung von Daten und (ii) statistische Methoden, die verwendet werden, um Daten zu erheben, aufzubereiten und daraus Schlüsse zu ziehen. Daraus geht unmittelbar hervor, dass die Konfrontation mit Statistik allgegenwärtig ist - ob im Studium, in dem z.B. statistische Methoden in verwandten Kursen oder in Bachelor-Arbeiten Anwendung finden, oder im beruflichen Alltag, in dem z.B. Manager täglich mit statistischen Auswertungen konfrontiert sind, die sie verstehen und interpretieren müssen. Ziel des Kurses ist es daher, die wesentlichsten Elemente statistischer Verfahren zu vermitteln. Methodisch umfasst der Kurs zwei Schritte. Erstens werden theoretische Grundlagen zu den einzelnen statistischen Verfahren dargelegt und diese anhand von kleineren Beispielen und (interaktiven) Illustrationen vertieft. Zweitens werden die erlernten Methoden anhand von Anwendungsfällen einstudiert. Inhaltlich gliedert sich der Kurs in drei Teile. Die beschreibende (oder deskriptive) Statistik befasst sich mit unterschiedlichen Darstellungsformen von Daten. Die Wahrscheinlichkeitsrechnung dient vor allem als Grundlage für die schließende Statistik (oder Inferenzstatistik), bei der der Versuch unternommen wird, aus einer sog. Stichprobe Rückschlüsse auf die Grundgesamtheit zu ziehen."
+      }
+    },
+    "gm.mhb.bwgm01": {
+      "id": "gm.mhb.bwgm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in das Gesundheitsmanagement",
+      "source": {
+        "excerpt": "Die Studierenden lernen die Spezifika des Gesundheitsmarktes kennen. Verschiedene Modelle - Marktsysteme (z. B. USA), Beveridge (z. B. NHS in Großbritannien), Bismarcksches Krankenversicherungsmodell als Basis der heutigen deutschen gesetzlichen Krankenversicherungen - werden im aktuellen Kontext bearbeitet. Die gegenwärtigen Prozesse im Zusammenspiel von Regulierung und Deregulierung des Gesundheitsmarktes, von Marktwirtschaft und Sicherstellungsbedürfnissen werden diskutiert. Neue Potentiale des Gesundheitsmarktes, bspw. in Form eines wachsenden Gesundheitstourismus, werden vorgestellt und bewertet. Das betriebliche Gesundheitsmanagement wird als branchenübergreifendes Führungsinstrument vorgestellt.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 18,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Einführung in das Gesundheitsmanagement",
+        "courseFact": "gm.sem1.c1",
+        "description": "Die Studierenden lernen die Spezifika des Gesundheitsmarktes kennen. Verschiedene Modelle - Marktsysteme (z. B. USA), Beveridge (z. B. NHS in Großbritannien), Bismarcksches Krankenversicherungsmodell als Basis der heutigen deutschen gesetzlichen Krankenversicherungen - werden im aktuellen Kontext bearbeitet. Die gegenwärtigen Prozesse im Zusammenspiel von Regulierung und Deregulierung des Gesundheitsmarktes, von Marktwirtschaft und Sicherstellungsbedürfnissen werden diskutiert. Neue Potentiale des Gesundheitsmarktes, bspw. in Form eines wachsenden Gesundheitstourismus, werden vorgestellt und bewertet. Das betriebliche Gesundheitsmanagement wird als branchenübergreifendes Führungsinstrument vorgestellt."
+      }
+    },
+    "gm.mhb.dlbbwme01": {
+      "id": "gm.mhb.dlbbwme01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Managerial Economics",
+      "source": {
+        "excerpt": "Basis für (fast) alle ökonomischen Fragestellungen ist das Problem der Knappheit. Aufbauend auf dieser Erkenntnis befasst sich dieser Kurs mit drei zentralen Aspekten. Erstens wird das Zusammenspiel von Angebot und Nachfrage auf Märkten analysiert. Zweitens werden Erkenntnisse über das Verhalten von Konsumenten auf Märkten erarbeitet. Drittens stehen unternehmerische Entscheidungen im Mittelpunkt, die u.a. von der zur Verfügung stehenden Produktionstechnologie und den Wettbewerbsbedingungen auf Märkten abhängen. Diese drei Kernelemente werden aus einer anwendungsorientierten Perspektive vermittelt, in der jeweils der Bezug zu (aktuellen) Herausforderungen des Managements von Firmen hergestellt wird. Der Kurs beinhaltet daher sowohl die Auseinandersetzung mit ökonomischen Theorien als auch deren Anwendungen in der unternehmerischen Praxis.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 111,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Managerial Economics",
+        "courseFact": "gm.sem3.c1",
+        "description": "Basis für (fast) alle ökonomischen Fragestellungen ist das Problem der Knappheit. Aufbauend auf dieser Erkenntnis befasst sich dieser Kurs mit drei zentralen Aspekten. Erstens wird das Zusammenspiel von Angebot und Nachfrage auf Märkten analysiert. Zweitens werden Erkenntnisse über das Verhalten von Konsumenten auf Märkten erarbeitet. Drittens stehen unternehmerische Entscheidungen im Mittelpunkt, die u.a. von der zur Verfügung stehenden Produktionstechnologie und den Wettbewerbsbedingungen auf Märkten abhängen. Diese drei Kernelemente werden aus einer anwendungsorientierten Perspektive vermittelt, in der jeweils der Bezug zu (aktuellen) Herausforderungen des Managements von Firmen hergestellt wird. Der Kurs beinhaltet daher sowohl die Auseinandersetzung mit ökonomischen Theorien als auch deren Anwendungen in der unternehmerischen Praxis."
+      }
+    },
+    "gm.mhb.dlbdbapm01": {
+      "id": "gm.mhb.dlbdbapm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Agiles Projektmanagement",
+      "source": {
+        "excerpt": "Unter Anwendung bekannter Methoden und Techniken aus dem Themengebiet des agilen Projektmanagements bearbeiten die Studierenden in diesem Kurs selbstständig eine praktische Fragestellung und erhalten so eine praktische Einführung in das agile Projektmanagement. Dabei erfolgt die Anwendung der einzelnen Grundprinzipien auch in Gegenüberstellung zu plangetriebenem Projektmanagement. Um agiles Projektmanagement nicht nur zu verstehen, sondern auch zu erfahren, werden Werte, Aktivitäten, Rollen und Artefakte typischer agiler Vorgehensweisen am Beispiel Scrum vertieft und an einem Beispielprojekt umgesetzt. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 55,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: Agiles Projektmanagement",
+        "courseFact": "gm.sem1.c5",
+        "description": "Unter Anwendung bekannter Methoden und Techniken aus dem Themengebiet des agilen Projektmanagements bearbeiten die Studierenden in diesem Kurs selbstständig eine praktische Fragestellung und erhalten so eine praktische Einführung in das agile Projektmanagement. Dabei erfolgt die Anwendung der einzelnen Grundprinzipien auch in Gegenüberstellung zu plangetriebenem Projektmanagement. Um agiles Projektmanagement nicht nur zu verstehen, sondern auch zu erfahren, werden Werte, Aktivitäten, Rollen und Artefakte typischer agiler Vorgehensweisen am Beispiel Scrum vertieft und an einem Beispielprojekt umgesetzt. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    "gm.mhb.dlbhcmpbgm01": {
+      "id": "gm.mhb.dlbhcmpbgm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Betriebliches Gesundheitsmanagement",
+      "source": {
+        "excerpt": "Unternehmen müssen dazu beitragen, dass ihre Beschäftigten gesund bleiben. In diesem Kurs wird das betriebliche Gesundheitsmanagement (BGM) thematisiert. Dabei stehen die drei Säulen des BGM: der Arbeits- und Gesundheitsschutz, das Eingliederungsmanagement und die betriebliche Gesundheitsförderung im Mittelpunkt. Grundlage für ein zielorientiertes BGM ist die Analyse des aktuellen Ausgangszustandes gesundheitsbezogener Angebote eines Unternehmens. Darauf aufbauend kann eine gezielte Gestaltung, Steuerung und Evaluation von Maßnahmen und Konzepten im Bereich dieser drei Säulen erfolgen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 158,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: Betriebliches Gesundheitsmanagement",
+        "courseFact": "gm.sem3.c5",
+        "description": "Unternehmen müssen dazu beitragen, dass ihre Beschäftigten gesund bleiben. In diesem Kurs wird das betriebliche Gesundheitsmanagement (BGM) thematisiert. Dabei stehen die drei Säulen des BGM: der Arbeits- und Gesundheitsschutz, das Eingliederungsmanagement und die betriebliche Gesundheitsförderung im Mittelpunkt. Grundlage für ein zielorientiertes BGM ist die Analyse des aktuellen Ausgangszustandes gesundheitsbezogener Angebote eines Unternehmens. Darauf aufbauend kann eine gezielte Gestaltung, Steuerung und Evaluation von Maßnahmen und Konzepten im Bereich dieser drei Säulen erfolgen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    "gm.mhb.dlbhcmpdlg01": {
+      "id": "gm.mhb.dlbhcmpdlg01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Dienstleistungsmanagement im Gesundheitswesen",
+      "source": {
+        "excerpt": "Dieser Kurs integriert wichtige Gesundheitsmanagementkonzepte und betont die Relevanz effektiver Dienstleistungsstrategien in der heutigen Gesundheitsbranche. Studierende erwerben Kenntnisse über die Herausforderungen des Dienstleistungsmanagements im Gesundheitswesen und entwickeln die Fähigkeit, innovative Lösungen zur Steigerung der Patientenzufriedenheit und Effizienz von Gesundheitseinrichtungen zu gestalten und einen positiven Einfluss auf die Qualität der Gesundheitsdienstleistungen auszuüben. Der Fokus des Moduls liegt auf praktischen Anwendungen der theoretischen Grundlagen in Kombination mit branchenspezifischen Herausforderungen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt wird, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden und des Praxispartners.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 879,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: Dienstleistungsmanagement im Gesundheitswesen",
+        "courseFact": "gm.sem6.c1",
+        "description": "Dieser Kurs integriert wichtige Gesundheitsmanagementkonzepte und betont die Relevanz effektiver Dienstleistungsstrategien in der heutigen Gesundheitsbranche. Studierende erwerben Kenntnisse über die Herausforderungen des Dienstleistungsmanagements im Gesundheitswesen und entwickeln die Fähigkeit, innovative Lösungen zur Steigerung der Patientenzufriedenheit und Effizienz von Gesundheitseinrichtungen zu gestalten und einen positiven Einfluss auf die Qualität der Gesundheitsdienstleistungen auszuüben. Der Fokus des Moduls liegt auf praktischen Anwendungen der theoretischen Grundlagen in Kombination mit branchenspezifischen Herausforderungen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt wird, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden und des Praxispartners."
+      }
+    },
+    "gm.mhb.dlbhcmpeh01": {
+      "id": "gm.mhb.dlbhcmpeh01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: E-Health",
+      "source": {
+        "excerpt": "Dieser Kurs setzt an der Schnittstelle von Technologie und Gesundheitswesen an und hebt die Relevanz und das Potenzial der Digitalisierung im medizinischen Umfeld hervor. Er vermittelt die Bedeutung der Digitalisierung im Gesundheitswesen, indem aktuelle Entwicklungen in den Bereichen Medizininformatik, Medizin-IT und Telematik in den Fokus gerückt werden. Die Studierenden lernen, wie digitale Technologien die Art und Weise verändern, wie Patienten betreut und medizinische Informationen bereitgestellt werden. Der Kurs ermöglicht den Studierenden, die Potenziale und Herausforderungen der digitalen Gesundheitsversorgung sowie der digitalen Transformation zu verstehen und innovative Lösungen zu entwickeln, um die Effizienz und Qualität der Versorgung zu verbessern. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 194,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: E-Health",
+        "courseFact": "gm.sem4.c5",
+        "description": "Dieser Kurs setzt an der Schnittstelle von Technologie und Gesundheitswesen an und hebt die Relevanz und das Potenzial der Digitalisierung im medizinischen Umfeld hervor. Er vermittelt die Bedeutung der Digitalisierung im Gesundheitswesen, indem aktuelle Entwicklungen in den Bereichen Medizininformatik, Medizin-IT und Telematik in den Fokus gerückt werden. Die Studierenden lernen, wie digitale Technologien die Art und Weise verändern, wie Patienten betreut und medizinische Informationen bereitgestellt werden. Der Kurs ermöglicht den Studierenden, die Potenziale und Herausforderungen der digitalen Gesundheitsversorgung sowie der digitalen Transformation zu verstehen und innovative Lösungen zu entwickeln, um die Effizienz und Qualität der Versorgung zu verbessern. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    "gm.mhb.dlbhcmpmgw01": {
+      "id": "gm.mhb.dlbhcmpmgw01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Personalmanagement im Gesundheitswesen",
+      "source": {
+        "excerpt": "Der in vielen Ländern (wie Deutschland) vorherrschende demografische Wandel hin zu einer immer älteren Gesellschaft führt zu einer wachsenden Bedeutung des Gesundheitssektors: Zum einen treten viele Erkrankungen vermehrt im Alter auf, zum anderen stehen immer weniger junge Nachwuchskräfte dem Gesundheitsmarkt zur Verfügung. Somit gewinnen auch qualifizierte Ausbildungen im Bereich Gesundheitsmanagement immer mehr an Bedeutung. Der Schlüssel zu einer Gesundheitsversorgung auf qualitativ hochwertigem Niveau liegt in effektivem und effizientem Personalmanagement, das die optimale Nutzung verfügbarer Arbeitskraft - und damit der \"Ressource Personal\" (Humanressourcen) - gewährleistet. In diesem Kurs erhalten die Studierenden einen Über- und Einblick in die Thematik des Personalmanagements. Essenzielle Themen wie Personalmanagement, Personalplanung, Personalbindung, Personalentwicklung, Personalgewinnung sowie Personalführung werden im speziellen Kontext des Gesundheitssektors adressiert. Dabei werden besonders die Herausforderungen und Besonderheiten dieser Branche betrachtet, etwa der akute Personalmangel und die daraus resultierenden Anforderungen an die Personalplanung und -gewinnung in Deutschland. Wirksame Strategien zur Personalbindung und zu verschiedenen Gewinnungsstrategien von qualifizierten Mitarbeitenden werden aufgezeigt. Im Bereich Personalbindung und -entwicklung legt der Kurs ein Grundverständnis, wie positive berufliche und persönliche Entwicklung von Mitarbeitenden gefördert werden kann, und wie dadurch letztlich ein positiver Nutzen und Erfolg nicht nur für das Individuum, sondern auch für die jeweilige Einrichtung erzielt wird. Zudem lernen Studierende Techniken und Methoden kennen, die darauf ausgerichtet sind, sie zu effektiven Führungskräften auszubilden. Bei allem liegt der Fokus stets auf den aktuellen Forschungsergebnissen und evidenzbasierten Ansätzen, um zukünftige Gesundheitsmanager:innen optimal auf ihre Rolle vorzubereiten.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 135,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Personalmanagement im Gesundheitswesen",
+        "courseFact": "gm.sem3.c3",
+        "description": "Der in vielen Ländern (wie Deutschland) vorherrschende demografische Wandel hin zu einer immer älteren Gesellschaft führt zu einer wachsenden Bedeutung des Gesundheitssektors: Zum einen treten viele Erkrankungen vermehrt im Alter auf, zum anderen stehen immer weniger junge Nachwuchskräfte dem Gesundheitsmarkt zur Verfügung. Somit gewinnen auch qualifizierte Ausbildungen im Bereich Gesundheitsmanagement immer mehr an Bedeutung. Der Schlüssel zu einer Gesundheitsversorgung auf qualitativ hochwertigem Niveau liegt in effektivem und effizientem Personalmanagement, das die optimale Nutzung verfügbarer Arbeitskraft - und damit der \"Ressource Personal\" (Humanressourcen) - gewährleistet. In diesem Kurs erhalten die Studierenden einen Über- und Einblick in die Thematik des Personalmanagements. Essenzielle Themen wie Personalmanagement, Personalplanung, Personalbindung, Personalentwicklung, Personalgewinnung sowie Personalführung werden im speziellen Kontext des Gesundheitssektors adressiert. Dabei werden besonders die Herausforderungen und Besonderheiten dieser Branche betrachtet, etwa der akute Personalmangel und die daraus resultierenden Anforderungen an die Personalplanung und -gewinnung in Deutschland. Wirksame Strategien zur Personalbindung und zu verschiedenen Gewinnungsstrategien von qualifizierten Mitarbeitenden werden aufgezeigt. Im Bereich Personalbindung und -entwicklung legt der Kurs ein Grundverständnis, wie positive berufliche und persönliche Entwicklung von Mitarbeitenden gefördert werden kann, und wie dadurch letztlich ein positiver Nutzen und Erfolg nicht nur für das Individuum, sondern auch für die jeweilige Einrichtung erzielt wird. Zudem lernen Studierende Techniken und Methoden kennen, die darauf ausgerichtet sind, sie zu effektiven Führungskräften auszubilden. Bei allem liegt der Fokus stets auf den aktuellen Forschungsergebnissen und evidenzbasierten Ansätzen, um zukünftige Gesundheitsmanager:innen optimal auf ihre Rolle vorzubereiten."
+      }
+    },
+    "gm.mhb.dlbhcmpngp01": {
+      "id": "gm.mhb.dlbhcmpngp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Nachhaltigkeit im Gesundheitswesen und in der Pflege",
+      "source": {
+        "excerpt": "Dieser Kurs betont die wachsende Notwendigkeit nachhaltiger Ansätze und Methoden im Gesundheitssektor. Er ermöglicht den Studierenden, die Dringlichkeit von Nachhaltigkeit im Gesundheitswesen zu erkennen und konkrete Maßnahmen zur Ressourcenschonung zu entwickeln. Der Kurs konzentriert sich auf die Analyse von Umsetzungsmöglichkeiten in der Praxis, die Herausforderungen, die sich dabei ergeben, sowie die Entwicklung von Lösungsstrategien, die auf ökologischen, ökonomischen und sozialen Aspekten basieren. Dies befähigt die Studierenden, Handlungsoptionen abzuleiten und aktiv zur Schaffung einer nachhaltigeren Gesundheitsversorgung beizutragen, die sowohl die Bedürfnisse der heutigen Generation als auch zukünftiger Generationen berücksichtigt. Insgesamt trägt der Kurs dazu bei, das Gesundheitswesen zukunftsfähiger zu gestalten und einen Beitrag zur globalen Nachhaltigkeitsagenda zu leisten. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 102,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: Nachhaltigkeit im Gesundheitswesen und in der Pflege",
+        "courseFact": "gm.sem2.c5",
+        "description": "Dieser Kurs betont die wachsende Notwendigkeit nachhaltiger Ansätze und Methoden im Gesundheitssektor. Er ermöglicht den Studierenden, die Dringlichkeit von Nachhaltigkeit im Gesundheitswesen zu erkennen und konkrete Maßnahmen zur Ressourcenschonung zu entwickeln. Der Kurs konzentriert sich auf die Analyse von Umsetzungsmöglichkeiten in der Praxis, die Herausforderungen, die sich dabei ergeben, sowie die Entwicklung von Lösungsstrategien, die auf ökologischen, ökonomischen und sozialen Aspekten basieren. Dies befähigt die Studierenden, Handlungsoptionen abzuleiten und aktiv zur Schaffung einer nachhaltigeren Gesundheitsversorgung beizutragen, die sowohl die Bedürfnisse der heutigen Generation als auch zukünftiger Generationen berücksichtigt. Insgesamt trägt der Kurs dazu bei, das Gesundheitswesen zukunftsfähiger zu gestalten und einen Beitrag zur globalen Nachhaltigkeitsagenda zu leisten. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    "gm.mhb.dlbhcmpqmg01": {
+      "id": "gm.mhb.dlbhcmpqmg01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Qualitätsmanagement im Gesundheitswesen",
+      "source": {
+        "excerpt": "Die Studierenden beschäftigen sich in diesem Kurs mit den bedeutendsten Methoden und Modellen des Qualitätsmanagements und verquicken diese mit ihrer eigenen Erfahrung in den verschiedenen Gesundheitseinrichtungen. Es gilt, möglichen Gestaltungsmöglichkeiten und Optimierungen auszuloten sowie bestehende QM-Tools im Kontext der digitalen Transformationen auf den Prüfstand zu stellen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 444,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Projekt: Qualitätsmanagement im Gesundheitswesen",
+        "courseFact": "gm.sem5.c1",
+        "description": "Die Studierenden beschäftigen sich in diesem Kurs mit den bedeutendsten Methoden und Modellen des Qualitätsmanagements und verquicken diese mit ihrer eigenen Erfahrung in den verschiedenen Gesundheitseinrichtungen. Es gilt, möglichen Gestaltungsmöglichkeiten und Optimierungen auszuloten sowie bestehende QM-Tools im Kontext der digitalen Transformationen auf den Prüfstand zu stellen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    "gm.mhb.dlbhcmsgw01": {
+      "id": "gm.mhb.dlbhcmsgw01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Seminar: Gesundheitsmarkt im Wandel",
+      "source": {
+        "excerpt": "Im Rahmen des Seminars \"Gesundheitsmarkt im Wandel\" erstellen die Studierenden zu einem Fachthema eine Seminararbeit. Die Studierenden stellen so unter Beweis, dass sie in der Lage sind, sich selbstständig anhand eines oder mehrerer Megatrends und Entwicklungen in ein Thema im Bereich Gesundheitsmarkt im Wandel, wie z. B. vertikale Integration, Digitalisierung und/oder Demografie, einzuarbeiten und die gewonnenen Erkenntnisse strukturiert zu dokumentieren.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 166,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Seminar: Gesundheitsmarkt im Wandel",
+        "courseFact": "gm.sem4.c1",
+        "description": "Im Rahmen des Seminars \"Gesundheitsmarkt im Wandel\" erstellen die Studierenden zu einem Fachthema eine Seminararbeit. Die Studierenden stellen so unter Beweis, dass sie in der Lage sind, sich selbstständig anhand eines oder mehrerer Megatrends und Entwicklungen in ein Thema im Bereich Gesundheitsmarkt im Wandel, wie z. B. vertikale Integration, Digitalisierung und/oder Demografie, einzuarbeiten und die gewonnenen Erkenntnisse strukturiert zu dokumentieren."
+      }
+    },
+    "gm.mhb.dlbwirpsg01": {
+      "id": "gm.mhb.dlbwirpsg01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+      "source": {
+        "excerpt": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 48,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+        "courseFact": "gm.sem1.c4",
+        "description": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln."
+      }
+    },
+    "gm.mhb.dlgabs01-01": {
+      "id": "gm.mhb.dlgabs01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Abrechnungssysteme im Gesundheitswesen",
+      "source": {
+        "excerpt": "Die Studierenden lernen die wichtigsten Abrechnungssysteme in der ambulanten und stationären Gesundheitsversorgung kennen und ordnen ihre Entstehung vor dem Hintergrund politischer und ökonomischer Sachzwänge ein. Sie erwerben grundlegende Kenntnisse über die Anwendung ausgewählter Abrechnungssysteme sowie ihrer jeweiligen Stärken, Schwächen und Entwicklungsbedarfe. Darüber hinaus erkennen sie die wichtigsten Anwendungsfelder der Abrechnungssysteme und können bestimmte Ausnahmen bzw. Sonderfälle identifizieren.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 181,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Abrechnungssysteme im Gesundheitswesen",
+        "courseFact": "gm.sem4.c3",
+        "description": "Die Studierenden lernen die wichtigsten Abrechnungssysteme in der ambulanten und stationären Gesundheitsversorgung kennen und ordnen ihre Entstehung vor dem Hintergrund politischer und ökonomischer Sachzwänge ein. Sie erwerben grundlegende Kenntnisse über die Anwendung ausgewählter Abrechnungssysteme sowie ihrer jeweiligen Stärken, Schwächen und Entwicklungsbedarfe. Darüber hinaus erkennen sie die wichtigsten Anwendungsfelder der Abrechnungssysteme und können bestimmte Ausnahmen bzw. Sonderfälle identifizieren."
+      }
+    },
+    "gm.mhb.dlgcng01-01": {
+      "id": "gm.mhb.dlgcng01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Controlling im Gesundheitswesen",
+      "source": {
+        "excerpt": "In diesem Kurs lernen die Studierenden Hintergründe, Begriffe, Methoden und Instrumente des Controllings allgemein und seiner Fortentwicklung im Bereich Gesundheit kennen. Dabei wird auf die funktionsspezifischen Bereiche des Controllings auf das Gesundheitswesen bezogen vertieft eingegangen. Die Studierenden arbeiten an Fallaufgaben und -studien und erwerben so grundlegende Erfahrungen und Kenntnisse der Controlling-Instrumente, die sie bei Gestaltungsaufgaben und Herausforderungen im Controlling des ambulanten und stationären Gesundheitsmarktes lösungsorientiert einsetzen können. Zudem werden die Besonderheiten des Reporting im Gesundheitswesen dargestellt. Darüber hinaus werden Schnittstellen bzw. Abgrenzungen des Controllings gegenüber anderen Managementaufgaben dargestellt.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 173,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Controlling im Gesundheitswesen",
+        "courseFact": "gm.sem4.c2",
+        "description": "In diesem Kurs lernen die Studierenden Hintergründe, Begriffe, Methoden und Instrumente des Controllings allgemein und seiner Fortentwicklung im Bereich Gesundheit kennen. Dabei wird auf die funktionsspezifischen Bereiche des Controllings auf das Gesundheitswesen bezogen vertieft eingegangen. Die Studierenden arbeiten an Fallaufgaben und -studien und erwerben so grundlegende Erfahrungen und Kenntnisse der Controlling-Instrumente, die sie bei Gestaltungsaufgaben und Herausforderungen im Controlling des ambulanten und stationären Gesundheitsmarktes lösungsorientiert einsetzen können. Zudem werden die Besonderheiten des Reporting im Gesundheitswesen dargestellt. Darüber hinaus werden Schnittstellen bzw. Abgrenzungen des Controllings gegenüber anderen Managementaufgaben dargestellt."
+      }
+    },
+    "gm.mhb.dlgmoe01-01": {
+      "id": "gm.mhb.dlgmoe01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Medizin für Nichtmediziner:innen I",
+      "source": {
+        "excerpt": "Die Studierenden lernen die Entstehung, Entwicklung und Ausprägung der gegenwärtigen Medizin in Wissenschaft und Praxis im ambulanten, stationären und teilstationären Setting kennen. Dies leitet über zum Erwerb von übergreifendem und Detailwissen über Medizin im Blick auf die lokale Verortung von Diagnostik, Therapie und Rehabilitation. Die Studierenden erlangen zudem Wissen über die Ausbildung, Tätigkeit und Rahmenbedingungen von Berufsbildern in Medizin, Pflege, Therapie und entsprechenden Assistenzberufen. Sie eignen sich im Weiteren eine terminologische Grundkompetenz im Blick auf den Aufbau der medizinischen Fachsprache und deren Anwendung an. Dies mündet in exemplarischen Erkenntnissen über Fachrichtungen und ganzheitliche sowie spezialisierte Perspektiven.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 41,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Medizin für Nichtmediziner:innen I",
+        "courseFact": "gm.sem1.c3",
+        "description": "Die Studierenden lernen die Entstehung, Entwicklung und Ausprägung der gegenwärtigen Medizin in Wissenschaft und Praxis im ambulanten, stationären und teilstationären Setting kennen. Dies leitet über zum Erwerb von übergreifendem und Detailwissen über Medizin im Blick auf die lokale Verortung von Diagnostik, Therapie und Rehabilitation. Die Studierenden erlangen zudem Wissen über die Ausbildung, Tätigkeit und Rahmenbedingungen von Berufsbildern in Medizin, Pflege, Therapie und entsprechenden Assistenzberufen. Sie eignen sich im Weiteren eine terminologische Grundkompetenz im Blick auf den Aufbau der medizinischen Fachsprache und deren Anwendung an. Dies mündet in exemplarischen Erkenntnissen über Fachrichtungen und ganzheitliche sowie spezialisierte Perspektiven."
+      }
+    },
+    "gm.mhb.dlgrgw01": {
+      "id": "gm.mhb.dlgrgw01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Recht im Gesundheitswesen",
+      "source": {
+        "excerpt": "Die Studierenden lernen die rechtlichen Rahmenbedingungen und Rechtsbezüge zu medizinischen, pflegerischen und administrativen Tätigkeiten mit Blick auf die verschiedenen Disziplinen und Arbeitsbereiche des ambulanten und stationären Sektors im deutschen Gesundheitswesen kennen. Dabei werden die unterschiedlichen Akteure und Institutionen, deren Rollen, Pflichten und Handlungsspielräume im professionellen Setting beleuchtet. Auch die Grundzüge des Verfahrens- und Prozessrechts, Gesetzesreformen und europäische Einflüsse auf das deutsche Gesundheitsrecht werden thematisiert.",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 188,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "course": "Recht im Gesundheitswesen",
+        "courseFact": "gm.sem4.c4",
+        "description": "Die Studierenden lernen die rechtlichen Rahmenbedingungen und Rechtsbezüge zu medizinischen, pflegerischen und administrativen Tätigkeiten mit Blick auf die verschiedenen Disziplinen und Arbeitsbereiche des ambulanten und stationären Sektors im deutschen Gesundheitswesen kennen. Dabei werden die unterschiedlichen Akteure und Institutionen, deren Rollen, Pflichten und Handlungsspielräume im professionellen Setting beleuchtet. Auch die Grundzüge des Verfahrens- und Prozessrechts, Gesetzesreformen und europäische Einflüsse auf das deutsche Gesundheitsrecht werden thematisiert."
+      }
+    },
+    "gm.mhb.workload": {
+      "id": "gm.mhb.workload",
+      "kind": "structured",
+      "label": "Arbeitsaufwand je Modul laut Modulhandbuch",
+      "source": {
+        "excerpt": "ECTS- Credits 5 Zeitaufwand Studierende 150 h",
+        "fetchedAt": "2026-12-14T18:02:47.433Z",
+        "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+        "page": 16,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      },
+      "value": {
+        "ects": 5,
+        "hours": 150
+      }
+    },
+    "gm.model.duales-mystudium": {
+      "id": "gm.model.duales-mystudium",
+      "kind": "structured",
+      "label": "Studienmodell Duales myStudium",
+      "source": {
+        "excerpt": "210",
+        "fetchedAt": "2026-12-14T18:02:46.805Z",
+        "file": "sources/gesundheitsmanagement/pages/duales-mystudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/dms/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 210,
+        "label": "Duales myStudium",
+        "locations": "Virtueller Campus",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/dms/"
+      }
+    },
+    "gm.model.duales-studium": {
+      "id": "gm.model.duales-studium",
+      "kind": "structured",
+      "label": "Studienmodell Duales Studium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:46.353Z",
+        "file": "sources/gesundheitsmanagement/pages/duales-studium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/ds/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 180,
+        "label": "Duales Studium",
+        "locations": "Hamburg, Leipzig, München",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/ds/"
+      }
+    },
+    "gm.model.duales-virtuell": {
+      "id": "gm.model.duales-virtuell",
+      "kind": "structured",
+      "label": "Studienmodell Duales Studium virtuell",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:46.590Z",
+        "file": "sources/gesundheitsmanagement/pages/duales-virtuell.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/virtuell/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 180,
+        "label": "Duales Studium virtuell",
+        "locations": "Virtueller Dualer Campus (VDC)",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/virtuell/"
+      }
+    },
+    "gm.model.fernstudium": {
+      "id": "gm.model.fernstudium",
+      "kind": "structured",
+      "label": "Studienmodell Fernstudium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 180,
+        "label": "Fernstudium",
+        "locations": "Online",
+        "semesters": 6,
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      }
+    },
+    "gm.name": {
+      "id": "gm.name",
+      "kind": "structured",
+      "label": "Studiengang",
+      "source": {
+        "excerpt": "Gesundheits­management",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Gesundheits­management"
+    },
+    "gm.pdf.modulhandbuch": {
+      "id": "gm.pdf.modulhandbuch",
+      "kind": "structured",
+      "label": "Modulhandbuch",
+      "source": {
+        "excerpt": "{\"title\":\"Modulhandbuch\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "title": "Modulhandbuch",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+      }
+    },
+    "gm.pdf.studienablaufplan": {
+      "id": "gm.pdf.studienablaufplan",
+      "kind": "structured",
+      "label": "Studienablaufplan",
+      "source": {
+        "excerpt": "{\"title\":\"Studienablaufplan\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1721113401/sap_ba_gesundheitsmanagement_180_FS-BAHCM-02_de_fs_iw0k2t.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "title": "Studienablaufplan",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1721113401/sap_ba_gesundheitsmanagement_180_FS-BAHCM-02_de_fs_iw0k2t.pdf"
+      }
+    },
+    "gm.sem1.c1": {
+      "id": "gm.sem1.c1",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Gesundheitsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in das Gesundheitsmanagement"
+      }
+    },
+    "gm.sem1.c2": {
+      "id": "gm.sem1.c2",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Betriebswirtschaftslehre\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Betriebswirtschaftslehre"
+      }
+    },
+    "gm.sem1.c3": {
+      "id": "gm.sem1.c3",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Medizin für Nichtmediziner:innen I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Medizin für Nichtmediziner:innen I"
+      }
+    },
+    "gm.sem1.c4": {
+      "id": "gm.sem1.c4",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit"
+      }
+    },
+    "gm.sem1.c5": {
+      "id": "gm.sem1.c5",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Agiles Projektmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Projekt: Agiles Projektmanagement"
+      }
+    },
+    "gm.sem1.c6": {
+      "id": "gm.sem1.c6",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem2.c1": {
+      "id": "gm.sem2.c1",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Rahmenbedingungen des Gesundheitsmarktes\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Rahmenbedingungen des Gesundheitsmarktes"
+      }
+    },
+    "gm.sem2.c2": {
+      "id": "gm.sem2.c2",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Buchführung und Bilanzierung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Buchführung und Bilanzierung"
+      }
+    },
+    "gm.sem2.c3": {
+      "id": "gm.sem2.c3",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Medizin für Nichtmediziner:innen II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Medizin für Nichtmediziner:innen II"
+      }
+    },
+    "gm.sem2.c4": {
+      "id": "gm.sem2.c4",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Statistik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Statistik"
+      }
+    },
+    "gm.sem2.c5": {
+      "id": "gm.sem2.c5",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Nachhaltigkeit im Gesundheitswesen und in der Pflege\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Projekt: Nachhaltigkeit im Gesundheitswesen und in der Pflege"
+      }
+    },
+    "gm.sem2.c6": {
+      "id": "gm.sem2.c6",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem3.c1": {
+      "id": "gm.sem3.c1",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Managerial Economics\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Managerial Economics"
+      }
+    },
+    "gm.sem3.c2": {
+      "id": "gm.sem3.c2",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kosten- und Leistungsrechnung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Kosten- und Leistungsrechnung"
+      }
+    },
+    "gm.sem3.c3": {
+      "id": "gm.sem3.c3",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalmanagement im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Personalmanagement im Gesundheitswesen"
+      }
+    },
+    "gm.sem3.c4": {
+      "id": "gm.sem3.c4",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Marketing"
+      }
+    },
+    "gm.sem3.c5": {
+      "id": "gm.sem3.c5",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Betriebliches Gesundheitsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Projekt: Betriebliches Gesundheitsmanagement"
+      }
+    },
+    "gm.sem3.c6": {
+      "id": "gm.sem3.c6",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem4.c1": {
+      "id": "gm.sem4.c1",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Gesundheitsmarkt im Wandel\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Seminar: Gesundheitsmarkt im Wandel"
+      }
+    },
+    "gm.sem4.c2": {
+      "id": "gm.sem4.c2",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Controlling im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Controlling im Gesundheitswesen"
+      }
+    },
+    "gm.sem4.c3": {
+      "id": "gm.sem4.c3",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Abrechnungssysteme im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Abrechnungssysteme im Gesundheitswesen"
+      }
+    },
+    "gm.sem4.c4": {
+      "id": "gm.sem4.c4",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Recht im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Recht im Gesundheitswesen"
+      }
+    },
+    "gm.sem4.c5": {
+      "id": "gm.sem4.c5",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: E-Health\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Projekt: E-Health"
+      }
+    },
+    "gm.sem4.c6": {
+      "id": "gm.sem4.c6",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem5.c1": {
+      "id": "gm.sem5.c1",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Qualitätsmanagement im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Projekt: Qualitätsmanagement im Gesundheitswesen"
+      }
+    },
+    "gm.sem5.c2": {
+      "id": "gm.sem5.c2",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul A\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul A"
+      }
+    },
+    "gm.sem5.c3": {
+      "id": "gm.sem5.c3",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul B\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul B"
+      }
+    },
+    "gm.sem5.c4": {
+      "id": "gm.sem5.c4",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem6.c1": {
+      "id": "gm.sem6.c1",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Dienstleistungsmanagement im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Projekt: Dienstleistungsmanagement im Gesundheitswesen"
+      }
+    },
+    "gm.sem6.c2": {
+      "id": "gm.sem6.c2",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul C \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    "gm.sem6.c3": {
+      "id": "gm.sem6.c3",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    "gm.sem6.c4": {
+      "id": "gm.sem6.c4",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Bachelorarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Bachelorarbeit"
+      }
+    },
+    "gm.semesters": {
+      "id": "gm.semesters",
+      "kind": "structured",
+      "label": "Regelstudienzeit in Semestern",
+      "source": {
+        "excerpt": "6",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/semesters",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": 6
+    },
+    "gm.timemodel.36": {
+      "id": "gm.timemodel.36",
+      "kind": "structured",
+      "label": "Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":350.53,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Schnell zum Abschluss.",
+          "Für alle, die sich voll auf ihr Studium konzentrieren wollen.",
+          "Ca. 40 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.",
+        "months": 36,
+        "subtitle": "Höheres Lerntempo – Vollgas",
+        "timeModel": "Vollzeit"
+      }
+    },
+    "gm.timemodel.48": {
+      "id": "gm.timemodel.48",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":307.65,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Unsere Empfehlung und beliebt bei IU-Studis.",
+          "Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.",
+          "Ca. 30 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.",
+        "months": 48,
+        "subtitle": "Mittleres Lerntempo – Gleichmäßigkeit",
+        "timeModel": "Teilzeit I"
+      }
+    },
+    "gm.timemodel.72": {
+      "id": "gm.timemodel.72",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":234.76,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Besonders entspannt Lernen mit wenig Wochenpensum.",
+          "Ideal bei vielen anderen Verpflichtungen.",
+          "Ca. 20 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.",
+        "months": 72,
+        "subtitle": "Niedriges Lerntempo – Flexibilität",
+        "timeModel": "Teilzeit II"
+      }
+    },
+    "gm.timemodels": {
+      "id": "gm.timemodels",
+      "kind": "structured",
+      "label": "Zeitmodelle in Monaten",
+      "source": {
+        "excerpt": "36, 48, 72",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/timeModelsInMonths",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": [
+        36,
+        48,
+        72
+      ]
+    },
+    "gm.txt.anerkennung-50-90": {
+      "brief": "s16-anerkennung",
+      "id": "gm.txt.anerkennung-50-90",
+      "kind": "agent",
+      "label": "Anerkennung der Ausbildung",
+      "source": {
+        "excerpt": "Im Bachelor Gesundheitsmanagement profitierst Du besonders von der Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) - und sparst Dir durch die Anerkennung zwischen 50 und 90 ECTS-Punkten. Du kannst auch von anderen Ausbildungen profitieren.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "recognition",
+      "value": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) spart man durch Anerkennung zwischen 50 und 90 ECTS-Punkte; auch andere Ausbildungen können angerechnet werden."
+    },
+    "gm.txt.anerkennung-frist": {
+      "brief": "s16-anerkennung",
+      "id": "gm.txt.anerkennung-frist",
+      "kind": "agent",
+      "label": "Antrag vor Ende des Probemonats",
+      "source": {
+        "excerpt": "füllst Du einfach unseren Anerkennungsantrag aus - unverbindlich und 100% online. Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du den Antrag unbedingt vor Ende des Probemonats einreichen.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/1/content/1/content/0/items/1/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "recognition",
+      "value": "Der Anerkennungsantrag ist unverbindlich und online; um alle Vorteile zu sichern, sollte er vor Ende des Probemonats eingereicht werden."
+    },
+    "gm.txt.anerkennung-kaufleute": {
+      "brief": "s16-anerkennung",
+      "id": "gm.txt.anerkennung-kaufleute",
+      "kind": "agent",
+      "label": "Kaufleute im Gesundheitswesen IHK",
+      "source": {
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) sparst Du im Bachelor Gesundheitsmanagement 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/bf89cf5a-5f3b-4459-8621-84b3d3f4b838/content/content/1/content/1/content/0/items/0/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "recognition",
+      "value": "Mit einer Ausbildung als Kaufmann:frau im Gesundheitswesen (IHK) spart man 74 ECTS-Punkte mit Abitur oder 64 ECTS-Punkte ohne Abitur."
+    },
+    "gm.txt.berufsfelder": {
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "id": "gm.txt.berufsfelder",
+      "kind": "agent",
+      "label": "Berufsfelder",
+      "source": {
+        "excerpt": "Bahne Dir Wege in vielfältige Berufsfelder - von der Verwaltung über die Beratung bis hin zum Qualitätsmanagement.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "career",
+      "value": "Das Studium führt in vielfältige Berufsfelder, von der Verwaltung über die Beratung bis zum Qualitätsmanagement."
+    },
+    "gm.txt.gesundheitswesen-mitgestalten": {
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "id": "gm.txt.gesundheitswesen-mitgestalten",
+      "kind": "agent",
+      "label": "Worum es geht",
+      "source": {
+        "excerpt": "Du willst das Gesundheitswesen aktiv mitgestalten, ohne dabei Deine gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben? Mit dem Fernstudium Gesundheitsmanagement (B.A.)",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "intro",
+      "value": "Das Fernstudium Gesundheitsmanagement (B.A.) richtet sich an alle, die das Gesundheitswesen mitgestalten wollen, ohne ihre gegenwärtige Karriere oder persönliche Verpflichtungen aufzugeben."
+    },
+    "gm.txt.ki-versorgungsforschung": {
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "id": "gm.txt.ki-versorgungsforschung",
+      "kind": "agent",
+      "label": "Fachbereiche",
+      "source": {
+        "excerpt": "Tauche ein in Fachbereiche wie künstliche Intelligenz und Versorgungsforschung",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "Das Studium umfasst Fachbereiche wie künstliche Intelligenz und Versorgungsforschung."
+    },
+    "gm.txt.ohne-nc": {
+      "brief": "s17-zulassung",
+      "id": "gm.txt.ohne-nc",
+      "kind": "agent",
+      "label": "Ohne NC",
+      "source": {
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "admission",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich."
+    },
+    "gm.txt.pflege": {
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "id": "gm.txt.pflege",
+      "kind": "agent",
+      "label": "Angestellte:r in der ambulanten und stationären Pflege",
+      "source": {
+        "excerpt": "Mit gesetzlicher Expertise und organisatorischem Geschick kümmerst Du Dich um reibungslose Abläufe und trägst rechtliche Verantwortung.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/2/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "career",
+      "value": "In der ambulanten und stationären Pflege sorgt man mit gesetzlicher Expertise und organisatorischem Geschick für reibungslose Abläufe und trägt rechtliche Verantwortung."
+    },
+    "gm.txt.pflegemanagement": {
+      "brief": "s05-inhalte",
+      "id": "gm.txt.pflegemanagement",
+      "kind": "agent",
+      "label": "Spezialisierungstracks",
+      "source": {
+        "excerpt": "Spezialisierungstracks wie Pflegemanagement führen Dich zu Spezialwissen, das Dich von anderen Gesundheitsmanager:innen abhebt.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "Spezialisierungstracks wie Pflegemanagement führen zu Spezialwissen."
+    },
+    "gm.txt.praktikum-30-ects": {
+      "brief": "s07-karriere-boost-dein-praktikum-im-fernstu",
+      "id": "gm.txt.praktikum-30-ects",
+      "kind": "agent",
+      "label": "Praktikum oder Praxismodule",
+      "source": {
+        "excerpt": "Bei uns hast Du die Möglichkeit, Dein Wissen in einem integrierten Praktikum im Handlungsfeld Deines Studiengangs (30 ECTS-Punkte) zu vertiefen. Alternativ kannst Du Deine Expertise in praxisnahen Modulen (30 ECTS-Punkte) ausbauen. Entscheide Dich einfach im ersten Semester für die Art von Praxisbezug, die zu Dir und Deinen Zielen passt.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "practice",
+      "value": "Im ersten Semester entscheidet man sich zwischen einem integrierten Praktikum im Handlungsfeld des Studiengangs und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten."
+    },
+    "gm.txt.praxisnah": {
+      "brief": "s00-du-willst-das-gesundheitswesen-aktiv-mit",
+      "id": "gm.txt.praxisnah",
+      "kind": "agent",
+      "label": "Praxisnaher Ansatz",
+      "source": {
+        "excerpt": "Profitiere von unserem praxisnahen Ansatz, welcher Dich auf reale Herausforderungen im Gesundheitsmanagement vorbereitet.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "Ein praxisnaher Ansatz bereitet auf reale Herausforderungen im Gesundheitsmanagement vor."
+    },
+    "gm.txt.probemonat": {
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "id": "gm.txt.probemonat",
+      "kind": "agent",
+      "label": "Probemonat",
+      "source": {
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "costs",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht."
+    },
+    "gm.txt.referent": {
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "id": "gm.txt.referent",
+      "kind": "agent",
+      "label": "Referent:in bei Kammern oder Ämtern",
+      "source": {
+        "excerpt": "als Referent:in bist Du der Dreh- und Angelpunkt für frische Ideen und die Umsetzung neuester Gesetzesänderungen. Deine Expertise im Projektmanagement und Datenhandling",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/1/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "career",
+      "value": "Als Referent:in bei Ärzte- und Pflegekammern oder Gesundheitsbehörden bringt man neue Ideen ein und setzt Gesetzesänderungen um, mit Expertise in Projektmanagement und Datenhandling."
+    },
+    "gm.txt.spezialisierungstracks": {
+      "brief": "s06-spezialisierungstracks",
+      "id": "gm.txt.spezialisierungstracks",
+      "kind": "agent",
+      "label": "Spezialisierungstracks",
+      "source": {
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/1/content/0/content/1/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen."
+    },
+    "gm.txt.start-heute": {
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "id": "gm.txt.start-heute",
+      "kind": "agent",
+      "label": "Start",
+      "source": {
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen."
+    },
+    "gm.txt.studienformat": {
+      "brief": "s02-zusammenfassung",
+      "id": "gm.txt.studienformat",
+      "kind": "agent",
+      "label": "Studium kurz und knapp",
+      "source": {
+        "excerpt": "Zeit- & ortsunabhängiges Studium, Interaktive Online-Lehrveranstaltungen, Online-Campus, Lern-KI Syntea, Prüfungen online oder am nächsten Prüfungszentrum",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/411ea471-8e73-4db6-adbd-3a06684712d5/content/content/1/content/3/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "flexibility",
+      "value": "Das Studium umfasst interaktive Online-Lehrveranstaltungen, den Online-Campus und die Lern-KI Syntea; Prüfungen gibt es online oder am nächsten Prüfungszentrum."
+    },
+    "gm.txt.wahlmodule": {
+      "brief": "s05-inhalte",
+      "id": "gm.txt.wahlmodule",
+      "kind": "agent",
+      "label": "Pflicht- und Wahlmodule",
+      "source": {
+        "excerpt": "Während die Pflichtmodule Dich in die Tiefen des Gesundheitsmanagements eintauchen lassen, garantieren Wahlmodule wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung eine individuelle Schärfung Deines Profils.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "Pflichtmodule führen in die Tiefen des Gesundheitsmanagements; Wahlmodule wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung schärfen das Profil."
+    },
+    "gm.txt.wahlpflicht-abc": {
+      "brief": "s05-inhalte",
+      "id": "gm.txt.wahlpflicht-abc",
+      "kind": "agent",
+      "label": "Wahlpflichtbereiche A bis C",
+      "source": {
+        "excerpt": "In Wahlpflichtbereich A, B und C wählst Du jeweils zwei Wahlpflichtmodule.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "content",
+      "value": "In den Wahlpflichtbereichen A, B und C wählt man jeweils zwei Wahlpflichtmodule."
+    },
+    "gm.txt.zeit-ortsunabhaengig": {
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "id": "gm.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "label": "Zeit- und ortsunabhängig",
+      "source": {
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/0/description",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "flexibility",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7."
+    },
+    "gm.txt.zentrale-dienste": {
+      "brief": "s11-als-profi-im-bereich-gesundheitsmanageme",
+      "id": "gm.txt.zentrale-dienste",
+      "kind": "agent",
+      "label": "Mitarbeitende:r in zentralen Diensten im Krankenhaus",
+      "source": {
+        "excerpt": "Als Mitarbeitende:r für zentrale Dienste im Krankenhaus sammelst Du wertvolle Kennzahlen, entwickelst daraus Handlungsempfehlungen und steuerst maßgeblich den Kurs im Krankenhausmanagement.",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/0/content/0/content",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "topic": "career",
+      "value": "In zentralen Diensten im Krankenhaus sammelt man Kennzahlen, entwickelt daraus Handlungsempfehlungen und steuert das Krankenhausmanagement mit."
+    },
+    "gm.wpf.a": {
+      "id": "gm.wpf.a",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich A",
+      "source": {
+        "excerpt": "Wahlpflichtmodul A (Es sind 10 ECTS Punkte zu wählen) ",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul A (Es sind 10 ECTS Punkte zu wählen)"
+    },
+    "gm.wpf.a.c1": {
+      "id": "gm.wpf.a.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Krankenkassenmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das Krankenkassenmanagement"
+      }
+    },
+    "gm.wpf.a.c10": {
+      "id": "gm.wpf.a.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitsökonomie II (Zweiter Gesundheitsmarkt) \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/9",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitsökonomie II (Zweiter Gesundheitsmarkt)"
+      }
+    },
+    "gm.wpf.a.c11": {
+      "id": "gm.wpf.a.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Technik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/10",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Technik im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.a.c12": {
+      "id": "gm.wpf.a.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digital Health\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/11",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Digital Health"
+      }
+    },
+    "gm.wpf.a.c13": {
+      "id": "gm.wpf.a.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Investition und Finanzierung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/12",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Investition und Finanzierung"
+      }
+    },
+    "gm.wpf.a.c14": {
+      "id": "gm.wpf.a.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialpolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/13",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Sozialpolitik"
+      }
+    },
+    "gm.wpf.a.c15": {
+      "id": "gm.wpf.a.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Anatomie und Physiologie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/14",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Anatomie und Physiologie"
+      }
+    },
+    "gm.wpf.a.c16": {
+      "id": "gm.wpf.a.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialrecht\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/15",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Sozialrecht"
+      }
+    },
+    "gm.wpf.a.c2": {
+      "id": "gm.wpf.a.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitspolitik"
+      }
+    },
+    "gm.wpf.a.c3": {
+      "id": "gm.wpf.a.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Krankenhausmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das Krankenhausmanagement"
+      }
+    },
+    "gm.wpf.a.c4": {
+      "id": "gm.wpf.a.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Krankenhaussettings – Rahmenbedingungen und Handlungsstrategien\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Krankenhaussettings - Rahmenbedingungen und Handlungsstrategien"
+      }
+    },
+    "gm.wpf.a.c5": {
+      "id": "gm.wpf.a.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Pflegemanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das Pflegemanagement"
+      }
+    },
+    "gm.wpf.a.c6": {
+      "id": "gm.wpf.a.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Handlungsansätze im Pflegemarkt\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Handlungsansätze im Pflegemarkt"
+      }
+    },
+    "gm.wpf.a.c7": {
+      "id": "gm.wpf.a.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Praxismanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/6",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das Praxismanagement"
+      }
+    },
+    "gm.wpf.a.c8": {
+      "id": "gm.wpf.a.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Spezifika des Praxismanagements\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/7",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Spezifika des Praxismanagements"
+      }
+    },
+    "gm.wpf.a.c9": {
+      "id": "gm.wpf.a.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitsökonomie I (Zielgruppenarbeit)\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/8",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Gesundheitsökonomie I (Zielgruppenarbeit)"
+      }
+    },
+    "gm.wpf.b": {
+      "id": "gm.wpf.b",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich B",
+      "source": {
+        "excerpt": "Wahlpflichtmodul B (Es sind 10 ECTS Punkte zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul B (Es sind 10 ECTS Punkte zu wählen)"
+    },
+    "gm.wpf.b.c1": {
+      "id": "gm.wpf.b.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsforschung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Versorgungsforschung"
+      }
+    },
+    "gm.wpf.b.c10": {
+      "id": "gm.wpf.b.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Budgetverhandlungen im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/9",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Budgetverhandlungen im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.b.c11": {
+      "id": "gm.wpf.b.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"mHealth: Monitoring und Interventionen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/10",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "mHealth: Monitoring und Interventionen"
+      }
+    },
+    "gm.wpf.b.c12": {
+      "id": "gm.wpf.b.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in Datenschutz und IT-Sicherheit\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/11",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in Datenschutz und IT-Sicherheit"
+      }
+    },
+    "gm.wpf.b.c13": {
+      "id": "gm.wpf.b.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Investition und Finanzierung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/12",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Investition und Finanzierung"
+      }
+    },
+    "gm.wpf.b.c14": {
+      "id": "gm.wpf.b.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialpolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/13",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Sozialpolitik"
+      }
+    },
+    "gm.wpf.b.c15": {
+      "id": "gm.wpf.b.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Anatomie und Physiologie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/14",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Anatomie und Physiologie"
+      }
+    },
+    "gm.wpf.b.c16": {
+      "id": "gm.wpf.b.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Pflegemanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/15",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in das Pflegemanagement"
+      }
+    },
+    "gm.wpf.b.c17": {
+      "id": "gm.wpf.b.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialrecht\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/16",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Sozialrecht"
+      }
+    },
+    "gm.wpf.b.c2": {
+      "id": "gm.wpf.b.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Versorgungsmanagement"
+      }
+    },
+    "gm.wpf.b.c3": {
+      "id": "gm.wpf.b.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Gesundheitspolitik"
+      }
+    },
+    "gm.wpf.b.c4": {
+      "id": "gm.wpf.b.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Versorgungsmanagement"
+      }
+    },
+    "gm.wpf.b.c5": {
+      "id": "gm.wpf.b.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Pflegecontrolling\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Pflegecontrolling"
+      }
+    },
+    "gm.wpf.b.c6": {
+      "id": "gm.wpf.b.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Qualitätsmanagement in der Pflege\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Qualitätsmanagement in der Pflege"
+      }
+    },
+    "gm.wpf.b.c7": {
+      "id": "gm.wpf.b.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsforschung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/6",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Versorgungsforschung"
+      }
+    },
+    "gm.wpf.b.c8": {
+      "id": "gm.wpf.b.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/7",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Versorgungsmanagement"
+      }
+    },
+    "gm.wpf.b.c9": {
+      "id": "gm.wpf.b.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Preispolitik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/8",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Preispolitik im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.c": {
+      "id": "gm.wpf.c",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich C",
+      "source": {
+        "excerpt": "Wahlpflichtmodul C (Es sind 10 ECTS Punkte zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul C (Es sind 10 ECTS Punkte zu wählen)"
+    },
+    "gm.wpf.c.c1": {
+      "id": "gm.wpf.c.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Preispolitik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Preispolitik im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.c.c10": {
+      "id": "gm.wpf.c.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digitale Transformation und Ethik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/9",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Digitale Transformation und Ethik im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.c.c11": {
+      "id": "gm.wpf.c.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Betriebliches Gesundheitsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/10",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Betriebliches Gesundheitsmanagement"
+      }
+    },
+    "gm.wpf.c.c12": {
+      "id": "gm.wpf.c.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Betriebliches Gesundheitsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/11",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Betriebliches Gesundheitsmanagement"
+      }
+    },
+    "gm.wpf.c.c13": {
+      "id": "gm.wpf.c.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Global Digital Health \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/12",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Global Digital Health"
+      }
+    },
+    "gm.wpf.c.c14": {
+      "id": "gm.wpf.c.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Internationale Gesundheitssysteme\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/13",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Internationale Gesundheitssysteme"
+      }
+    },
+    "gm.wpf.c.c15": {
+      "id": "gm.wpf.c.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Global Health\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/14",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Global Health"
+      }
+    },
+    "gm.wpf.c.c16": {
+      "id": "gm.wpf.c.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/15",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitspsychologie"
+      }
+    },
+    "gm.wpf.c.c17": {
+      "id": "gm.wpf.c.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheit, Stress und Schlaf\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/16",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheit, Stress und Schlaf"
+      }
+    },
+    "gm.wpf.c.c18": {
+      "id": "gm.wpf.c.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialpolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/17",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Sozialpolitik"
+      }
+    },
+    "gm.wpf.c.c19": {
+      "id": "gm.wpf.c.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitspolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/18",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitspolitik"
+      }
+    },
+    "gm.wpf.c.c2": {
+      "id": "gm.wpf.c.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Budgetverhandlungen im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Budgetverhandlungen im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.c.c20": {
+      "id": "gm.wpf.c.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitstourismus I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/19",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitstourismus I"
+      }
+    },
+    "gm.wpf.c.c21": {
+      "id": "gm.wpf.c.c21",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheitstourismus II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/20",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gesundheitstourismus II"
+      }
+    },
+    "gm.wpf.c.c22": {
+      "id": "gm.wpf.c.c22",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Fitnessmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/21",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fitnessmanagement"
+      }
+    },
+    "gm.wpf.c.c23": {
+      "id": "gm.wpf.c.c23",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Advanced Leadership I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/22",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Advanced Leadership I"
+      }
+    },
+    "gm.wpf.c.c24": {
+      "id": "gm.wpf.c.c24",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Advanced Leadership II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/23",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Advanced Leadership II"
+      }
+    },
+    "gm.wpf.c.c25": {
+      "id": "gm.wpf.c.c25",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensführung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/24",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Unternehmensführung"
+      }
+    },
+    "gm.wpf.c.c26": {
+      "id": "gm.wpf.c.c26",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensrecht\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/25",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Unternehmensrecht"
+      }
+    },
+    "gm.wpf.c.c27": {
+      "id": "gm.wpf.c.c27",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Business Consulting I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/26",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Business Consulting I"
+      }
+    },
+    "gm.wpf.c.c28": {
+      "id": "gm.wpf.c.c28",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Business Consulting II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/27",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Business Consulting II"
+      }
+    },
+    "gm.wpf.c.c29": {
+      "id": "gm.wpf.c.c29",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"International Management\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/28",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "International Management"
+      }
+    },
+    "gm.wpf.c.c3": {
+      "id": "gm.wpf.c.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Abrechnungssysteme der Kranken-, Alten-, Heilerziehungspflege\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Abrechnungssysteme der Kranken-, Alten-, Heilerziehungspflege"
+      }
+    },
+    "gm.wpf.c.c30": {
+      "id": "gm.wpf.c.c30",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Spezialaspekte des Projektmanagements \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/29",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Spezialaspekte des Projektmanagements"
+      }
+    },
+    "gm.wpf.c.c31": {
+      "id": "gm.wpf.c.c31",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Business-Controlling I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/30",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Business-Controlling I"
+      }
+    },
+    "gm.wpf.c.c32": {
+      "id": "gm.wpf.c.c32",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Business-Controlling II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/31",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Business-Controlling II"
+      }
+    },
+    "gm.wpf.c.c33": {
+      "id": "gm.wpf.c.c33",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalwesen Spezialisierung I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/32",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Personalwesen Spezialisierung I"
+      }
+    },
+    "gm.wpf.c.c34": {
+      "id": "gm.wpf.c.c34",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalwesen Spezialisierung II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/33",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Personalwesen Spezialisierung II"
+      }
+    },
+    "gm.wpf.c.c35": {
+      "id": "gm.wpf.c.c35",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Arbeitsrecht I: Begründung des Arbeitsverhältnisses\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/34",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Arbeitsrecht I: Begründung des Arbeitsverhältnisses"
+      }
+    },
+    "gm.wpf.c.c36": {
+      "id": "gm.wpf.c.c36",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Arbeitsrecht II: Leistungsstörungen und Beendigung des Arbeitsverhältnisses\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/35",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Arbeitsrecht II: Leistungsstörungen und Beendigung des Arbeitsverhältnisses"
+      }
+    },
+    "gm.wpf.c.c37": {
+      "id": "gm.wpf.c.c37",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/36",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Positive Psychologie"
+      }
+    },
+    "gm.wpf.c.c38": {
+      "id": "gm.wpf.c.c38",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Leadership\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/37",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Positive Leadership"
+      }
+    },
+    "gm.wpf.c.c39": {
+      "id": "gm.wpf.c.c39",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Onlinemarketing\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/38",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Onlinemarketing"
+      }
+    },
+    "gm.wpf.c.c4": {
+      "id": "gm.wpf.c.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Finanzierungssysteme Kranken-, Alten-, Heilerziehungspflege\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Finanzierungssysteme Kranken-, Alten-, Heilerziehungspflege"
+      }
+    },
+    "gm.wpf.c.c40": {
+      "id": "gm.wpf.c.c40",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Social-Media-Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/39",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Social-Media-Marketing"
+      }
+    },
+    "gm.wpf.c.c41": {
+      "id": "gm.wpf.c.c41",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"E-Commerce I\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/40",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "E-Commerce I"
+      }
+    },
+    "gm.wpf.c.c42": {
+      "id": "gm.wpf.c.c42",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"E-Commerce II\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/41",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "E-Commerce II"
+      }
+    },
+    "gm.wpf.c.c43": {
+      "id": "gm.wpf.c.c43",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Artificial Intelligence\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/42",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Artificial Intelligence"
+      }
+    },
+    "gm.wpf.c.c44": {
+      "id": "gm.wpf.c.c44",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: KI-Exzellenz mit kreativen Prompt-Techniken\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/43",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: KI-Exzellenz mit kreativen Prompt-Techniken"
+      }
+    },
+    "gm.wpf.c.c45": {
+      "id": "gm.wpf.c.c45",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Fremdsprache Englisch\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/44",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fremdsprache Englisch"
+      }
+    },
+    "gm.wpf.c.c46": {
+      "id": "gm.wpf.c.c46",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Anatomie und Physiologie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/45",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Anatomie und Physiologie"
+      }
+    },
+    "gm.wpf.c.c47": {
+      "id": "gm.wpf.c.c47",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Pflegemanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/46",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in das Pflegemanagement"
+      }
+    },
+    "gm.wpf.c.c48": {
+      "id": "gm.wpf.c.c48",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialrecht\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/47",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Sozialrecht"
+      }
+    },
+    "gm.wpf.c.c49": {
+      "id": "gm.wpf.c.c49",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Lebenslanges und digitales Lernen: Kompetenzen und Praktiken \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/48",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Lebenslanges und digitales Lernen: Kompetenzen und Praktiken"
+      }
+    },
+    "gm.wpf.c.c5": {
+      "id": "gm.wpf.c.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Investition und Finanzierung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Investition und Finanzierung"
+      }
+    },
+    "gm.wpf.c.c50": {
+      "id": "gm.wpf.c.c50",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Project: AWS - Cloud Essentials\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/49",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Project: AWS - Cloud Essentials"
+      }
+    },
+    "gm.wpf.c.c51": {
+      "id": "gm.wpf.c.c51",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Project: AWS - Cloud Essentials\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/50",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Project: AWS - Cloud Essentials"
+      }
+    },
+    "gm.wpf.c.c52": {
+      "id": "gm.wpf.c.c52",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Biodiversität: Herausforderungen, Handlungsfelder und Lösungsansätze\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/51",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Biodiversität: Herausforderungen, Handlungsfelder und Lösungsansätze"
+      }
+    },
+    "gm.wpf.c.c53": {
+      "id": "gm.wpf.c.c53",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Klimawandel: Herausforderungen, Handlungsfelder und Lösungsansätze\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/52",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Klimawandel: Herausforderungen, Handlungsfelder und Lösungsansätze"
+      }
+    },
+    "gm.wpf.c.c54": {
+      "id": "gm.wpf.c.c54",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Self-Leadership: Kompetenzen und Praktiken \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/53",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Self-Leadership: Kompetenzen und Praktiken"
+      }
+    },
+    "gm.wpf.c.c55": {
+      "id": "gm.wpf.c.c55",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Büromanagement: Einführung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/54",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Büromanagement: Einführung"
+      }
+    },
+    "gm.wpf.c.c56": {
+      "id": "gm.wpf.c.c56",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Büromanagement: Vertiefung \"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/55",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Büromanagement: Vertiefung"
+      }
+    },
+    "gm.wpf.c.c6": {
+      "id": "gm.wpf.c.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Technik im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Technik im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.c.c7": {
+      "id": "gm.wpf.c.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Versorgungsforschung\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/6",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Versorgungsforschung"
+      }
+    },
+    "gm.wpf.c.c8": {
+      "id": "gm.wpf.c.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"HTA und Pharmakoökonomie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/7",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "HTA und Pharmakoökonomie"
+      }
+    },
+    "gm.wpf.c.c9": {
+      "id": "gm.wpf.c.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digitale Medien und Technologien in Therapie und Pflege\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/8",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Digitale Medien und Technologien in Therapie und Pflege"
+      }
+    },
+    "gm.wpf.d": {
+      "id": "gm.wpf.d",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich D",
+      "source": {
+        "excerpt": "Wahlpflichtmodul D (Wenn Du Dich für das Praktikum entscheidest)",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul D (Wenn Du Dich für das Praktikum entscheidest)"
+    },
+    "gm.wpf.d.c1": {
+      "id": "gm.wpf.d.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":30,\"title\":\"Praktikum: Gesundheits- und Pflegemanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 30,
+        "group": "D",
+        "title": "Praktikum: Gesundheits- und Pflegemanagement"
+      }
+    },
+    "gm.wpf.d2": {
+      "id": "gm.wpf.d2",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich D2",
+      "source": {
+        "excerpt": "Wahlpflichtmodul D (Wenn Du Dich für die 6 Module entscheidest) ",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/title",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul D (Wenn Du Dich für die 6 Module entscheidest)"
+    },
+    "gm.wpf.d2.c1": {
+      "id": "gm.wpf.d2.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kollaboratives Arbeiten\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/0",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Kollaboratives Arbeiten"
+      }
+    },
+    "gm.wpf.d2.c2": {
+      "id": "gm.wpf.d2.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Gesundheitsökonomie\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/1",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Einführung in die Gesundheitsökonomie"
+      }
+    },
+    "gm.wpf.d2.c3": {
+      "id": "gm.wpf.d2.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interprofessionelle und kultursensible Zusammenarbeit im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/2",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Interprofessionelle und kultursensible Zusammenarbeit im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.d2.c4": {
+      "id": "gm.wpf.d2.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesundheit und Prävention\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/3",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Gesundheit und Prävention"
+      }
+    },
+    "gm.wpf.d2.c5": {
+      "id": "gm.wpf.d2.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Aktuelle Themen der Digitalisierung im Gesundheitswesen\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/4",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Seminar: Aktuelle Themen der Digitalisierung im Gesundheitswesen"
+      }
+    },
+    "gm.wpf.d2.c6": {
+      "id": "gm.wpf.d2.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht D2: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Public Health Intervention\"}",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/4/courses/5",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D2",
+        "title": "Public Health Intervention"
+      }
+    },
+    "gm.zfu": {
+      "id": "gm.zfu",
+      "kind": "structured",
+      "label": "ZFU-Zulassungsnummer",
+      "source": {
+        "excerpt": "158514c",
+        "fetchedAt": "2026-12-14T18:02:46.112Z",
+        "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+        "pointer": "/props/zfu",
+        "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+      },
+      "value": "158514c"
+    }
+  },
+  "programme": {
+    "id": "gesundheitsmanagement",
+    "name": "Gesundheitsmanagement",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+  },
+  "skipped": {},
+  "standalone": "standalone/gesundheitsmanagement/index.html",
+  "structure": "1a",
+  "variants": [
+    {
+      "file": "gesundheitsmanagement/index.html",
+      "id": "default"
+    },
+    {
+      "file": "gesundheitsmanagement/teilzeit.html",
+      "id": "teilzeit"
+    },
+    {
+      "file": "gesundheitsmanagement/vergleich-soziale-arbeit.html",
+      "id": "vergleich-soziale-arbeit"
+    },
+    {
+      "file": "gesundheitsmanagement/vergleich-psychologie.html",
+      "id": "vergleich-psychologie"
+    },
+    {
+      "file": "gesundheitsmanagement/vergleich-betriebswirtschaftslehre.html",
+      "id": "vergleich-betriebswirtschaftslehre"
+    },
+    {
+      "file": "gesundheitsmanagement/vergleich-wirtschaftspsychologie.html",
+      "id": "vergleich-wirtschaftspsychologie"
+    },
+    {
+      "file": "gesundheitsmanagement/wiederkehrend.html",
+      "id": "wiederkehrend"
+    },
+    {
+      "file": "gesundheitsmanagement/bewerbung-offen.html",
+      "id": "bewerbung-offen"
+    }
+  ]
+}

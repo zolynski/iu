@@ -1,0 +1,17 @@
+{
+  "block": "teilzeit-hero",
+  "verdicts": [
+    {
+      "sentenceHash": "a4d7f13e569c344c",
+      "factsHash": "309f4633322e65d9",
+      "verdict": "supported",
+      "reason": "Teilzeit I 48 und Teilzeit II 72 Monate belegt; Teilzeit und 24/7 Online-Prüfungen in sa.txt.zeit-ortsunabhaengig."
+    },
+    {
+      "sentenceHash": "09a9ccfab72c2c44",
+      "factsHash": "04f89902dec1d3f8",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-lernzeiten."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "block": "faq-6",
+  "briefHash": "d3af258bbdd7ff93",
+  "sentences": [
+    {
+      "text": "Du studierst in Vollzeit 36 Monate, in Teilzeit I 48 Monate und in Teilzeit II 72 Monate.",
+      "facts": [
+        "sa.txt.faq-dauer"
+      ]
+    },
+    {
+      "text": "Bei Bedarf kannst Du Dein Studium kostenlos um bis zu 12 Monate verlängern und ein Urlaubssemester einlegen.",
+      "facts": [
+        "sa.txt.faq-verlaengerung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "sources/wirtschaftspsychologie/images/career.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:56.147Z",
+    "file": "sources/wirtschaftspsychologie/images/career.jpg",
+    "sha256Received": "b7fb24c38298e025b6206cb4ca934f682469da0662319579de87a0dc372c8e1f",
+    "sha256Stored": "b7fb24c38298e025b6206cb4ca934f682469da0662319579de87a0dc372c8e1f",
+    "url": "https://res.cloudinary.com/iubh/image/upload/v1649858222/04%20-%20Karriere/Bachelor/Wirtschaftspsychologie/2010-wirtschaftspsychologie-karriere-1_lj2dfi.jpg"
+  },
+  "sources/wirtschaftspsychologie/images/hero.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:55.668Z",
+    "file": "sources/wirtschaftspsychologie/images/hero.jpg",
+    "sha256Received": "15aa0b7bd219ba74ac8379f3ef2e4b680c14e1f1a6fab9f8a3f9a9b16aa131af",
+    "sha256Stored": "15aa0b7bd219ba74ac8379f3ef2e4b680c14e1f1a6fab9f8a3f9a9b16aa131af",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1683547085/2101-kv-wirtschaftspsychologie2_iz4s09_qv8ort.jpg"
+  },
+  "sources/wirtschaftspsychologie/pages/duales-mystudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:52.853Z",
+    "file": "sources/wirtschaftspsychologie/pages/duales-mystudium.html",
+    "sha256Received": "f6923c4e9690d4a3f74ed439b9802be2f73f0428280468bdac886c5ae880e579",
+    "sha256Stored": "636ea7d2d643f36e40417147196e5eeb7db7d1bb288ac4f0ad2ec1b76d724ad4",
+    "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/duales-studium/dms/"
+  },
+  "sources/wirtschaftspsychologie/pages/duales-mystudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:52.853Z",
+    "file": "sources/wirtschaftspsychologie/pages/duales-mystudium.json",
+    "sha256Received": "f6923c4e9690d4a3f74ed439b9802be2f73f0428280468bdac886c5ae880e579",
+    "sha256Stored": "652f2f2dfc8257762c4a96a789c17879256848d80440aee7c0be6f1127774173",
+    "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/duales-studium/dms/"
+  },
+  "sources/wirtschaftspsychologie/pages/fernstudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:52.583Z",
+    "file": "sources/wirtschaftspsychologie/pages/fernstudium.html",
+    "sha256Received": "1ffbd4ab883fd4e01456999f88e44d0627758ac183a11123ad6c7ff153cec4cc",
+    "sha256Stored": "0feceec78c787845e65ced9d3c1d2b3f7c805c81e6e183b6b4fb3bb9dc2333c5",
+    "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+  },
+  "sources/wirtschaftspsychologie/pages/fernstudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:52.583Z",
+    "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+    "sha256Received": "1ffbd4ab883fd4e01456999f88e44d0627758ac183a11123ad6c7ff153cec4cc",
+    "sha256Stored": "7ad042bc070d0bcfb2bfd7b664da395e91a461c28fc9876dc8a4f4649fcf561a",
+    "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+  },
+  "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:53.558Z",
+    "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+    "sha256Received": "0b39f7993a0894639e4498fbd10937c38f39035cfb9a20a777a8f7835f94fecc",
+    "sha256Stored": "0b39f7993a0894639e4498fbd10937c38f39035cfb9a20a777a8f7835f94fecc",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+  },
+  "sources/wirtschaftspsychologie/pdfs/studienablaufplan.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:52.910Z",
+    "file": "sources/wirtschaftspsychologie/pdfs/studienablaufplan.pdf",
+    "sha256Received": "3157a514c4173e0dc0190115b2aaac15d1eb38f06e0efa41135497e9b64e6a94",
+    "sha256Stored": "3157a514c4173e0dc0190115b2aaac15d1eb38f06e0efa41135497e9b64e6a94",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1773300050/sap_ba_wirtschaftspsychologie_180_FS-WIPSY-02_de_fs_tnwyvh.pdf"
+  }
+}

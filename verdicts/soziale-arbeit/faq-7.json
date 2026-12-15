@@ -1,0 +1,5 @@
+{ "block": "faq-7", "verdicts": [
+  { "sentenceHash": "2c1b71cc05dc8fb3", "factsHash": "88e734df2d31db7b", "verdict": "supported", "reason": "Fakt nennt wörtlich, dass viele Studierende ein ausgeprägtes Gespür für Gerechtigkeit haben." },
+  { "sentenceHash": "ad13c33acfa058ff", "factsHash": "88e734df2d31db7b", "verdict": "supported", "reason": "Fakt nennt genau diese drei Persönlichkeitszüge als hilfreich." },
+  { "sentenceHash": "6581ccc494b5e53f", "factsHash": "32ab26013e2a456f", "verdict": "supported", "reason": "Paraphrase von 'kannst Du mit unserer Studienberatung besprechen'; nichts hinzugefügt." }
+] }

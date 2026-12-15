@@ -1,0 +1,20 @@
+{
+  "block": "hero-intro",
+  "briefHash": "1398556474e8f322",
+  "sentences": [
+    {
+      "text": "Im Bachelor Betriebswirtschaftslehre bekommst Du einen zeitgemäßen Überblick über wirtschaftswissenschaftliche Zusammenhänge und spezialisierst Dich praxisnah auf einen Fachbereich Deiner Wahl.",
+      "facts": [
+        "bwl.txt.ueberblick"
+      ]
+    },
+    {
+      "text": "Du schließt mit dem Bachelor of Arts (B.A.) ab und sammelst in 6 Semestern 180 ECTS-Punkte.",
+      "facts": [
+        "bwl.degree",
+        "bwl.semesters",
+        "bwl.ects"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "block": "was-du-lernst",
+  "briefHash": "b5dff0e952e7b4cd",
+  "sentences": [
+    {
+      "text": "Du baust eine breite wirtschaftswissenschaftliche Wissensbasis auf und verbindest BWL-Grundlagen mit einem hohen Praxisbezug.",
+      "facts": [
+        "bwl.txt.wissensbasis",
+        "bwl.txt.grundlagen-praxis"
+      ]
+    },
+    {
+      "text": "Dabei geht es auch um aktuelle Themen wie Nachhaltigkeit, Digitalisierung und Künstliche Intelligenz.",
+      "facts": [
+        "bwl.txt.aktuelle-themen"
+      ]
+    },
+    {
+      "text": "Der Wahlpflichtbereich bietet insgesamt 10 Spezialisierungen, zum Beispiel Accounting und Controlling, Handels- und Nachhaltigkeitsmanagement, Digital Business oder Unternehmensführung.",
+      "facts": [
+        "bwl.txt.zehn-spezialisierungen"
+      ]
+    },
+    {
+      "text": "In den Wahlpflichtbereichen A, B und C wählst Du jeweils zwei Wahlpflichtmodule.",
+      "facts": [
+        "bwl.txt.wahlpflicht-abc"
+      ]
+    },
+    {
+      "text": "Im ersten Semester entscheidest Du Dich zwischen einem integrierten Praktikum und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "facts": [
+        "bwl.txt.praktikum-30-ects"
+      ]
+    },
+    {
+      "text": "Das Wahlpflichtmodul Salesforce Platform Management läuft in Kooperation mit Salesforce und bereitet Dich auf Zertifizierungen vor.",
+      "facts": [
+        "bwl.txt.salesforce"
+      ]
+    }
+  ]
+}

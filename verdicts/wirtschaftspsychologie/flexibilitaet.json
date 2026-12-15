@@ -1,0 +1,29 @@
+{
+  "block": "flexibilitaet",
+  "verdicts": [
+    {
+      "sentenceHash": "e3b95324e353a394",
+      "factsHash": "de4aeea3f38d81f0",
+      "verdict": "supported",
+      "reason": "Facts give Vollzeit 36 months ~40 h, Teilzeit I 48 months ~30 h, Teilzeit II 72 months ~20 h per week."
+    },
+    {
+      "sentenceHash": "7fb688139049b8a4",
+      "factsHash": "2927616fa52afb22",
+      "verdict": "supported",
+      "reason": "Fact states you can switch between the three time models."
+    },
+    {
+      "sentenceHash": "d3cd14c65067691a",
+      "factsHash": "8d5242724907d0df",
+      "verdict": "supported",
+      "reason": "Fact states study is time- and location-independent, full- or part-time, with 24/7 online exams."
+    },
+    {
+      "sentenceHash": "83d3e694acca4006",
+      "factsHash": "159d44b189d1319a",
+      "verdict": "supported",
+      "reason": "Facts state free extension of up to 12 months and no fees during an Urlaubssemester."
+    }
+  ]
+}

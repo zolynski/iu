@@ -1,0 +1,37 @@
+{
+  "block": "zulassung",
+  "briefHash": "6a5e5da9b236cfea",
+  "sentences": [
+    {
+      "text": "Mit allgemeiner oder fachgebundener Hochschulreife oder mit Fachhochschulreife steigst Du direkt ein.",
+      "facts": [
+        "wipsy.admission.1"
+      ]
+    },
+    {
+      "text": "Ohne Abitur geht es mit einem Meisterbrief, einer Aufstiegsfortbildung oder einer mindestens zweijährigen anerkannten Berufsausbildung in Deutschland mit anschließend mindestens 3 Jahren Berufserfahrung in Vollzeit.",
+      "facts": [
+        "wipsy.admission.2"
+      ]
+    },
+    {
+      "text": "Einen NC gibt es nicht.",
+      "facts": [
+        "wipsy.txt.ohne-nc"
+      ]
+    },
+    {
+      "text": "Aus- oder Weiterbildung, Berufserfahrung oder ein früheres Studium lassen sich schon vor Deiner Bewerbung unverbindlich und online auf Anrechnung prüfen.",
+      "facts": [
+        "wipsy.txt.anerkennung-vorleistungen"
+      ]
+    },
+    {
+      "text": "Für jeden anerkannten ECTS-Punkt sparst Du 30 Euro Studiengebühren; diese Kostenreduktion gibt es nur, wenn Du den Antrag vor Ende des Probemonats stellst.",
+      "facts": [
+        "wipsy.txt.anerkennung-30-euro",
+        "wipsy.txt.anerkennung-frist"
+      ]
+    }
+  ]
+}

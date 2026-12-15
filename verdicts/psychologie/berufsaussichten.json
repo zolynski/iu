@@ -1,0 +1,9 @@
+{
+  "block": "berufsaussichten",
+  "verdicts": [
+    { "sentenceHash": "b97e53468b680cc1", "factsHash": "892cc72765f84bf7", "verdict": "supported", "reason": "Same three example fields as the fact." },
+    { "sentenceHash": "10581c9fd462e04a", "factsHash": "245c6224a1455bc6", "verdict": "supported", "reason": "All three roles and their described tasks appear in the facts." },
+    { "sentenceHash": "7534d78225e45158", "factsHash": "2f934da694eb8903", "verdict": "supported", "reason": "No Approbation, not even with a subsequent Master: both stated." },
+    { "sentenceHash": "f9d1dc4a8b44f98c", "factsHash": "da53a665b4d9b5e8", "verdict": "supported", "reason": "Protected title via an appropriately oriented consecutive Master, and IU does not yet offer one: both stated." }
+  ]
+}

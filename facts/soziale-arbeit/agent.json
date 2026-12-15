@@ -1,0 +1,662 @@
+{
+  "programme": "soziale-arbeit",
+  "briefs": {
+    "s00-das-fernstudium-soziale-arbeit-vermittel": {
+      "briefHash": "194c0f123402a400"
+    },
+    "s01-zeit-und-ortsunabhaengig-mit-24-7-online": {
+      "briefHash": "d4bb72297491b982"
+    },
+    "s03-bewirb-dich-jetzt-und-starte-heute-oder-": {
+      "briefHash": "b08aee94574c1bb7"
+    },
+    "s04-bei-der-entwicklung-unserer-studieninhal": {
+      "briefHash": "80a4d55d26266ead",
+      "skipped": "module availability note; general and not a decision factor"
+    },
+    "s05-inhalte": {
+      "briefHash": "96d18d41964e6d53"
+    },
+    "s06-hinweis-zur-staatlichen-anerkennung-als-": {
+      "briefHash": "d1c99db5e64acffa",
+      "skipped": "only a headline and an intro sentence; the legal details are not in the prose"
+    },
+    "s07-spezialisierungstracks": {
+      "briefHash": "2ec4bcc3cb6412f3"
+    },
+    "s08-syntea-ist-die-lern-ki-der-iu-von-uns-en": {
+      "briefHash": "be7a64b99a3c0150"
+    },
+    "s09-lerne-deine-studiengangsleitungen-kennen": {
+      "briefHash": "aab050edc80fe101",
+      "skipped": "only a headline introducing the programme leads"
+    },
+    "s11-nach-deinem-bachelor-soziale-arbeit-bera": {
+      "briefHash": "45b84622a86daa33"
+    },
+    "s12-alle-unsere-studiengaenge-umfassen-folge": {
+      "briefHash": "eba1e8e7ad281628",
+      "skipped": "only a headline"
+    },
+    "s15-du-hast-fragen-zum-fernstudium-unsere-st": {
+      "briefHash": "b994a800aa814b68"
+    },
+    "s16-anerkennung": {
+      "briefHash": "53c1b3ae13d9a3d4"
+    },
+    "s17-zulassung": {
+      "briefHash": "0191d351841e6c67"
+    },
+    "s19-faq": {
+      "briefHash": "312e585aeb8782f9"
+    },
+    "s22-diese-studiengaenge-koennten-dich-auch-i": {
+      "briefHash": "9636670ee319fefe",
+      "skipped": "navigation to other programmes"
+    }
+  },
+  "facts": [
+    {
+      "id": "sa.txt.fachwissen",
+      "kind": "agent",
+      "brief": "s00-das-fernstudium-soziale-arbeit-vermittel",
+      "topic": "intro",
+      "label": "Worum es geht",
+      "value": "Das Fernstudium Soziale Arbeit vermittelt Fachwissen aus Theorien, Konzepten und Methoden der Sozialen Arbeit sowie ihren Bezugswissenschaften Pädagogik, Psychologie, Soziologie und Recht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Das Fernstudium Soziale Arbeit vermittelt Dir fundiertes Fachwissen aus Theorien, Konzepten und Methoden der Sozialen Arbeit sowie ihren Bezugswissenschaften Pädagogik, Psychologie, Soziologie und Recht."
+      }
+    },
+    {
+      "id": "sa.txt.fallbeispiele",
+      "kind": "agent",
+      "brief": "s00-das-fernstudium-soziale-arbeit-vermittel",
+      "topic": "content",
+      "label": "Fallbeispiele",
+      "value": "Konkrete Fallbeispiele bereiten auf die Anforderungen im Berufsalltag vor.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Konkrete Fallbeispiele bereiten Dich gezielt auf die Anforderungen im Berufsalltag vor."
+      }
+    },
+    {
+      "id": "sa.txt.spezialisierungen",
+      "kind": "agent",
+      "brief": "s00-das-fernstudium-soziale-arbeit-vermittel",
+      "topic": "content",
+      "label": "Spezialisierungen",
+      "value": "Man spezialisiert sich in Bereichen wie Kinder- und Jugendhilfe, Beratung und Coaching, Sozialmanagement oder Digitalisierung und KI.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du spezialisierst Dich in Bereichen wie Kinder- und Jugendhilfe, Beratung und Coaching, Sozialmanagement oder Digitalisierung und KI."
+      }
+    },
+    {
+      "id": "sa.txt.titel-staatlich-anerkannt",
+      "kind": "agent",
+      "brief": "s00-das-fernstudium-soziale-arbeit-vermittel",
+      "topic": "state-recognition",
+      "label": "Staatliche Anerkennung im Studium",
+      "value": "Im Rahmen des Studiums kann man den Titel Staatlich anerkannte:r Sozialarbeiter:in beziehungsweise Sozialpädagog:in erhalten und absolviert das Praktikum parallel zum Studium.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du kannst im Rahmen Deines Studiums den Titel Staatlich anerkannte:r Sozialarbeiter:in beziehungsweise Sozialpädagog:in erhalten und absolvierst Dein Praktikum parallel zum Studium."
+      }
+    },
+    {
+      "id": "sa.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "flexibility",
+      "label": "Zeit- und ortsunabhängig",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/6ddd07ca-fe90-4fa1-b201-b2c0232b3397/content/content/0/items/0/description",
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit."
+      }
+    },
+    {
+      "id": "sa.txt.digitaler-campus",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "content",
+      "label": "Digitaler Campus",
+      "value": "Gelernt wird auf einem digitalen Campus mit einer eigenen Lern-KI und multimedialen Tools.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/6ddd07ca-fe90-4fa1-b201-b2c0232b3397/content/content/0/items/1/description",
+        "excerpt": "auf Deinem digitalen Campus mit Deiner eigenen Lern-KI und multimedialen Tools."
+      }
+    },
+    {
+      "id": "sa.txt.akkreditierter-abschluss",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "state-recognition",
+      "label": "Akkreditierter Abschluss",
+      "value": "Der Abschluss ist akkreditiert und lautet »Staatlich anerkannte:r Sozialarbeiter:in bzw. Sozialpädagog:in«.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/6ddd07ca-fe90-4fa1-b201-b2c0232b3397/content/content/0/items/2/description",
+        "excerpt": "Akkreditierter Abschluss als \"Staatlich anerkannte:r Sozialarbeiter:in bzw. Sozialpädagog:in\"."
+      }
+    },
+    {
+      "id": "sa.txt.start-heute",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "start",
+      "label": "Start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin."
+      }
+    },
+    {
+      "id": "sa.txt.probemonat",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "costs",
+      "label": "Probemonat",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst."
+      }
+    },
+    {
+      "id": "sa.txt.bezugswissenschaften",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Inhalte",
+      "value": "Im Studium geht es um Theorien, Konzepte und Methoden der Sozialen Arbeit sowie um Bezugswissenschaften wie Psychologie, Methodenlehre, Wissenschaft der Sozialen Arbeit oder Soziologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "In deinem Fernstudium Soziale Arbeit widmest Du Dich den Theorien, Konzepten und Methoden der Sozialen Arbeit, sowie theoretischen Inhalten ihrer Bezugswissenschaften, wie unter anderem Psychologie, Methodenlehre, Wissenschaft der Sozialen Arbeit oder Soziologie."
+      }
+    },
+    {
+      "id": "sa.txt.sozialpolitik-recht",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Sozialpolitik, Sozialrecht, Pädagogik",
+      "value": "Weil die spätere Tätigkeit in sehr unterschiedlichen Handlungsfeldern liegen kann, vermittelt das Studium auch Kenntnisse in Sozialpolitik, Sozialrecht und Pädagogik.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Deine zukünftige Tätigkeit in der Sozialen Arbeit kann in den unterschiedlichsten Handlungsfeldern Sozialer Arbeit angesiedelt sein, weshalb Du auch Kenntnisse in Sozialpolitik, Sozialrecht und Pädagogik vermittelt bekommst."
+      }
+    },
+    {
+      "id": "sa.txt.dgsa",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "DGSA-Standards",
+      "value": "Das Curriculum orientiert sich an den fachlichen Standards der Deutschen Gesellschaft für Soziale Arbeit (DGSA).",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Das Curriculum ist wissenschaftlich fundiert aufgebaut und orientiert sich an den fachlichen Standards der Deutschen Gesellschaft für Soziale Arbeit (DGSA)"
+      }
+    },
+    {
+      "id": "sa.txt.selbstreflexion",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Fallbeispiele und Selbstreflexion",
+      "value": "Fallbeispiele aus der Praxis und Selbstreflexionskurse bereiten auf emotional anspruchsvolle Aufgaben vor.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Fallbeispiele aus der Praxis und Selbstreflexionskurse bereiten Dich zusätzlich auf emotional anspruchsvolle Aufgaben vor."
+      }
+    },
+    {
+      "id": "sa.txt.schwerpunkte",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Schwerpunkte",
+      "value": "In den letzten Semestern wählt man Schwerpunkte aus Spezialisierungen wie Kinder- und Jugendhilfe, Beratung und Coaching, Sozialmanagement oder Kindeswohlgefährdung und Traumapädagogik.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Während der letzten Semester wählst Du Deine Schwerpunkte aus vielfältigen Spezialisierungen wie zum Beispiel Kinder- und Jugendhilfe, Beratung und Coaching, Sozialmanagement oder Kindeswohlgefährdung und Traumapädagogik aus."
+      }
+    },
+    {
+      "id": "sa.txt.eigene-themen",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Eigene Themen",
+      "value": "In ausgewählten Kursen kann man eigene Themen aus dem eigenen Umfeld einbringen und wissenschaftlich ausarbeiten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Dabei kannst Du in ausgewählten Kursen auch eigene Themen aus Deinem Umfeld einbringen und diese wissenschaftlich hinterfragen und ausarbeiten."
+      }
+    },
+    {
+      "id": "sa.txt.begleitung",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Begleitung durch Lehrende",
+      "value": "Die Lehrenden begleiten umfassend, auch bei der Bachelorarbeit, und bringen einschlägige Praxiserfahrung in die Lehre ein.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Im Fernstudium Soziale Arbeit steht Dir zudem eine umfassende Begleitung durch die Lehrenden zur Verfügung, auch im Rahmen der Anfertigung Deiner Bachelorarbeit. Unsere Lehrenden verfügen dabei über einschlägige Praxiserfahrung und bringen diese aktiv in die Lehre ein"
+      }
+    },
+    {
+      "id": "sa.txt.wahlpflicht-abc",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Wahlpflichtbereiche A bis C",
+      "value": "In den Wahlpflichtbereichen A, B und C wählt man jeweils zwei Wahlpflichtmodule.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "In Wahlpflichtbereich A, B und C wählst Du jeweils zwei Wahlpflichtmodule."
+      }
+    },
+    {
+      "id": "sa.txt.wahlpflicht-d",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Praktikum oder Wahlpflichtbereich D",
+      "value": "Zu Beginn entscheidet man sich zwischen einem Praktikum bei einem Unternehmen, das mit einer Praxisreflexion abschließt, und allen Modulen des Wahlpflichtbereichs D; Mischformen sind nicht möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Wahlpflichtbereich D: Entscheide Dich zu Beginn zwischen einem Praktikum bei einem Unternehmen oder Modulen des Wahlpflichtbereichs D. Das Praktikum schließt Du mit einer Praxisreflexion ab. Entscheidest Du Dich für die Module aus Wahlpflichtbereich D, müssen alle Module aus diesem Bereich absolviert werden. Mischformen zwischen Praktikum und Wahlpflichtbereich D sind nicht möglich."
+      }
+    },
+    {
+      "id": "sa.txt.spezialisierungstracks",
+      "kind": "agent",
+      "brief": "s07-spezialisierungstracks",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/1/content/1/content",
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich."
+      }
+    },
+    {
+      "id": "sa.txt.syntea",
+      "kind": "agent",
+      "brief": "s08-syntea-ist-die-lern-ki-der-iu-von-uns-en",
+      "topic": "content",
+      "label": "Lern-KI Syntea",
+      "value": "Syntea ist die von der IU entwickelte Lern-KI, die den Kurs, die Materialien und den Lernstand kennt und 24/7 verfügbar ist.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c0c8b0d4-65cf-4cb0-9eb1-966ba5f57cc8/content/content/0/content/0/content/0/description",
+        "excerpt": "Syntea ist die Lern-KI der IU - von uns entwickelt, auf Dein Studium abgestimmt. Sie kennt Deinen Kurs, Deine Materialien und Deinen Lernstand. Andere KI-Tools antworten. Syntea denkt mit. 58 % LERNEN MIT SYNTEA • 24/7 FÜR DICH DA"
+      }
+    },
+    {
+      "id": "sa.txt.berufsfelder",
+      "kind": "agent",
+      "brief": "s11-nach-deinem-bachelor-soziale-arbeit-bera",
+      "topic": "career",
+      "label": "Berufsfelder",
+      "value": "Nach dem Bachelor berät und betreut man Kinder, Jugendliche und Erwachsene in verschiedenen Lebenslagen, etwa zu Armut, Migration, Inklusion und Kultur.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/0/description",
+        "excerpt": "Nach Deinem Bachelor Soziale Arbeit berätst und betreust Du Kinder, Jugendliche und Erwachsene in verschiedenen Lebenslagen. Dabei beschäftigst Du Dich mit Themen wie Armut, Migration, Inklusion und Kultur"
+      }
+    },
+    {
+      "id": "sa.txt.arbeitgeber",
+      "kind": "agent",
+      "brief": "s11-nach-deinem-bachelor-soziale-arbeit-bera",
+      "topic": "career",
+      "label": "Wo man arbeitet",
+      "value": "Gearbeitet wird zum Beispiel in Einrichtungen der Sozialen Arbeit, im öffentlichen Dienst, in Unternehmen, Krankenhäusern, Schulen oder im ambulanten Dienst.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/0/description",
+        "excerpt": "Ob in Einrichtungen der Sozialen Arbeit, im öffentlichen Dienst, in Unternehmen, Krankenhäusern, Schulen oder im ambulanten Dienst"
+      }
+    },
+    {
+      "id": "sa.txt.kinder-jugendhilfe",
+      "kind": "agent",
+      "brief": "s11-nach-deinem-bachelor-soziale-arbeit-bera",
+      "topic": "career",
+      "label": "Sozialpädagog:in in der Kinder- und Jugendhilfe",
+      "value": "In der Kinder- und Jugendhilfe unterstützt man Kinder und Jugendliche in ihrer Entwicklung, etwa in Kindertagesbetreuung, Jugendarbeit oder bei Erziehungshilfen freier oder öffentlicher Träger wie dem Jugendamt.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Wende Deine im Studium erlernten Kompetenzen an, um Kinder und Jugendliche in ihrer Entwicklung zu unterstützen und Benachteiligungen abzubauen. In der Kindertagesbetreuung, Jugendarbeit oder Jugendsozialarbeit sowie bei Erziehungshilfen von freien oder öffentlichen Trägern (z. B. Jugendamt)"
+      }
+    },
+    {
+      "id": "sa.txt.gemeinwesenarbeit",
+      "kind": "agent",
+      "brief": "s11-nach-deinem-bachelor-soziale-arbeit-bera",
+      "topic": "career",
+      "label": "Sozialarbeiter:in in der Gemeinwesenarbeit",
+      "value": "In der Gemeinwesenarbeit gestaltet man gemeinsam mit den Bewohner:innen das soziale Miteinander in Stadtteilen und Gemeinden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/1/content/0/content",
+        "excerpt": "Gestalte aktiv das soziale Miteinander in Stadtteilen und Gemeinden."
+      }
+    },
+    {
+      "id": "sa.txt.besondere-lebenslagen",
+      "kind": "agent",
+      "brief": "s11-nach-deinem-bachelor-soziale-arbeit-bera",
+      "topic": "career",
+      "label": "Sozialarbeiter:in für Erwachsene in besonderen Lebenslagen",
+      "value": "Man unterstützt Erwachsene in besonderen Lebenslagen wie Wohnungsnot, Erwerbslosigkeit, Armut oder Überschuldung, auch im Justizvollzug.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/2/content/0/content",
+        "excerpt": "Unterstütze Erwachsene in besonderen Lebenslagen wie Wohnungsnot, Erwerbslosigkeit, Armut oder Überschuldung. Auch im Justizvollzug kannst Du aktiv werden."
+      }
+    },
+    {
+      "id": "sa.txt.studienberatung",
+      "kind": "agent",
+      "brief": "s15-du-hast-fragen-zum-fernstudium-unsere-st",
+      "topic": "advice",
+      "label": "Studienberatung",
+      "value": "Die Studienberatung hilft bei Fragen zum Fernstudium kostenlos, individuell und persönlich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c839e3d3-9f8b-4ea5-a6ff-249f32542659/content/content/0/description",
+        "excerpt": "Unsere Studienberatung hilft Dir sehr gerne kostenlos weiter - individuell und persönlich."
+      }
+    },
+    {
+      "id": "sa.txt.anerkennung-pruefung",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Anerkennung von Vorleistungen",
+      "value": "Ob eine Aus- oder Weiterbildung, Berufserfahrung oder ein bisheriges Studium angerechnet werden kann, wird auf Wunsch schon vor der Bewerbung unverbindlich und online geprüft.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Du hast eine Aus- oder Weiterbildung, Berufserfahrung oder bereits studiert? Gerne prüfen wir schon vor Deiner Bewerbung fürs Fernstudium, ob und in welchem Umfang wir Deine Vorleistungen berücksichtigen können: unverbindlich und 100% online."
+      }
+    },
+    {
+      "id": "sa.txt.anerkennung-verkuerzung",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Kürzere Studienzeit",
+      "value": "Durch Anerkennung lassen sich einzelne Module oder ganze Semester überspringen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Verkürzung Deiner Studienzeit: Überspringe einzelne Module oder ganze Semester!"
+      }
+    },
+    {
+      "id": "sa.txt.anerkennung-ersparnis",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Ersparnis pro ECTS-Punkt",
+      "value": "Für jeden anerkannten ECTS-Punkt spart man 30 Euro Studiengebühren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Studiengebühren sparen: Für jeden anerkannten ECTS-Punkt sparst Du 30 Euro."
+      }
+    },
+    {
+      "id": "sa.txt.anerkennung-frist",
+      "kind": "agent",
+      "brief": "s16-anerkennung",
+      "topic": "recognition",
+      "label": "Frist für die Kostenreduktion",
+      "value": "Eine Kostenreduktion durch Anerkennung gibt es nur, wenn der Antrag vor Ende des Probemonats eingereicht wird; zur Verkürzung der Studienzeit ist der Antrag jederzeit möglich, auch während des Studiums.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/2/content",
+        "excerpt": "Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du nur darauf achten, dass Du Deinen Antrag noch vor Ende des Probemonats einreichst. Um Deine Studienzeit zu verkürzen, kannst Du Deinen Antrag zur Anerkennung von Vorleistungen jederzeit stellen - auch während Deines Studiums. Eine Kostenreduktion können wir Dir nach Ende des Probemonats allerdings nicht mehr gewähren."
+      }
+    },
+    {
+      "id": "sa.txt.ohne-abitur",
+      "kind": "agent",
+      "brief": "s17-zulassung",
+      "topic": "admission",
+      "label": "Ohne NC",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!"
+      }
+    },
+    {
+      "id": "sa.txt.faq-online",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "faq",
+      "label": "Online studieren",
+      "value": "Soziale Arbeit lässt sich an der IU online studieren; Lernmaterialien, Lehrveranstaltungen und digitale Services laufen über den Online-Campus.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/0/content/0/content",
+        "excerpt": "Du kannst Soziale Arbeit an der IU online studieren. Über den Online-Campus greifst Du auf Lernmaterialien, Lehrveranstaltungen und digitale Services zu;"
+      }
+    },
+    {
+      "id": "sa.txt.faq-pruefungsorte",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "flexibility",
+      "label": "Prüfungen",
+      "value": "Prüfungen sind je nach Modul online oder an einem Prüfungszentrum möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/0/content/0/content",
+        "excerpt": "Prüfungen sind je nach Modul online oder an einem Prüfungszentrum möglich."
+      }
+    },
+    {
+      "id": "sa.txt.faq-arbeitsweise",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "faq",
+      "label": "Wie das Online-Studium funktioniert",
+      "value": "Im Online-Studium arbeitet man mit digitalen Lernmaterialien, Fallanalysen, reflexiven Aufgaben und praxisbezogenen Projekten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/1/content/0/content",
+        "excerpt": "Im Online-Studium Soziale Arbeit arbeitest Du mit digitalen Lernmaterialien, Fallanalysen, reflexiven Aufgaben und praxisbezogenen Projekten."
+      }
+    },
+    {
+      "id": "sa.txt.faq-lernzeiten",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "flexibility",
+      "label": "Flexible Lernzeiten",
+      "value": "Die Lernzeiten lassen sich flexibel planen und das Studium passend zum Alltag organisieren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/1/content/0/content",
+        "excerpt": "Du planst Deine Lernzeiten flexibel und kannst das Studium passend zu Deinem Alltag organisieren."
+      }
+    },
+    {
+      "id": "sa.txt.faq-inhalte",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "content",
+      "label": "Inhalte",
+      "value": "Inhalte sind Sozialpädagogik, Beratung, Recht, gesellschaftliche Rahmenbedingungen, Methoden Sozialer Arbeit und professionelle Fallarbeit.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/2/content/0/content",
+        "excerpt": "Du beschäftigst Dich mit Sozialpädagogik, Beratung, Recht, gesellschaftlichen Rahmenbedingungen, Methoden Sozialer Arbeit und professioneller Fallarbeit."
+      }
+    },
+    {
+      "id": "sa.txt.faq-praxisformate",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "practice",
+      "label": "Praxisbezogene Lernformate",
+      "value": "Praxisbezogene Lernformate und berufsfeldnahe Aufgaben sind Bestandteil des Studiums.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/3/content/0/content",
+        "excerpt": "Praxisbezogene Lernformate und berufsfeldnahe Aufgaben sind Bestandteil des Studiums."
+      }
+    },
+    {
+      "id": "sa.txt.faq-praktikum-100-tage",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "state-recognition",
+      "label": "Praktikum für die staatliche Anerkennung",
+      "value": "Für die staatliche Anerkennung ist ein Praktikum im Umfang von 100 Tagen notwendig.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/3/content/0/content",
+        "excerpt": "Für die staatliche Anerkennung ist ein Praktikum im Umfang von 100 Tagen notwendig."
+      }
+    },
+    {
+      "id": "sa.txt.faq-taetigkeitsfelder",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "career",
+      "label": "Tätigkeitsfelder",
+      "value": "Mögliche Tätigkeitsfelder sind Beratung, Kinder- und Jugendhilfe, Sozialdienste, Bildungsarbeit, Integration oder soziale Organisationen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/4/content/0/content",
+        "excerpt": "Mögliche Tätigkeitsfelder liegen in Beratung, Kinder- und Jugendhilfe, Sozialdiensten, Bildungsarbeit, Integration oder sozialen Organisationen."
+      }
+    },
+    {
+      "id": "sa.txt.faq-dauer",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "flexibility",
+      "label": "Dauer je Zeitmodell",
+      "value": "Der Bachelor dauert in Vollzeit 36 Monate, in Teilzeit I 48 Monate und in Teilzeit II 72 Monate.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/5/content/0/content",
+        "excerpt": "Im Vollzeit-Bachelor studierst Du 36 Monate. In Teilzeit I (ca. 25 Stunden pro Woche) studierst Du 48 Monate. Und in Teilzeit II (ca. 15 Stunden pro Woche) studierst Du 72 Monate."
+      }
+    },
+    {
+      "id": "sa.txt.faq-verlaengerung",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "flexibility",
+      "label": "Verlängern oder pausieren",
+      "value": "Bei Bedarf lässt sich das Studium kostenlos um bis zu 12 Monate verlängern und ein Urlaubssemester einlegen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/5/content/0/content",
+        "excerpt": "Bei Bedarf kannst Du Dein Studium außerdem kostenlos um bis zu 12 Monate verlängern und ein Urlaubssemester einlegen."
+      }
+    },
+    {
+      "id": "sa.txt.faq-beweggruende",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "faq",
+      "label": "Beweggründe",
+      "value": "Viele, die Soziale Arbeit studieren, haben ein ausgeprägtes Gespür für Gerechtigkeit; hilfreich sind Kontaktfreudigkeit, Durchsetzungsstärke und Frustrationstoleranz.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/6/content/0/content",
+        "excerpt": "Viele Menschen, die Soziale Arbeit studieren, haben ein ausgeprägtes Gespür für Gerechtigkeit und eine Vision für eine bessere Gesellschaft. Persönlichkeitszüge, die Dir in dieser Laufbahn helfen, sind Kontaktfreudigkeit, Durchsetzungsstärke und Frustrationstoleranz."
+      }
+    },
+    {
+      "id": "sa.txt.faq-beratung-ziele",
+      "kind": "agent",
+      "brief": "s19-faq",
+      "topic": "advice",
+      "label": "Ziele besprechen",
+      "value": "Ob sich die eigenen Ziele mit dem Studium verwirklichen lassen, kann man mit der Studienberatung besprechen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/6/content/0/content",
+        "excerpt": "Ob Du mit dem Studium Soziale Arbeit Deine Ziele verwirklichen kannst, kannst Du mit unserer Studienberatung besprechen."
+      }
+    }
+  ]
+}

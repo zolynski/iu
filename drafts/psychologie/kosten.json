@@ -1,0 +1,32 @@
+{
+  "block": "kosten",
+  "briefHash": "db2cb9d30121abdc",
+  "sentences": [
+    {
+      "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr von 699 Euro enthalten, die am Ende des Studiums anfällt.",
+      "facts": [
+        "psy.cost.4",
+        "psy.fee.graduation"
+      ]
+    },
+    {
+      "text": "Den ersten Monat kannst Du kostenlos testen; Gebühren zahlst Du nur, wenn Du weitermachst.",
+      "facts": [
+        "psy.txt.probemonat"
+      ]
+    },
+    {
+      "text": "Für das Pflichtseminar »Experimentelle Forschung« in Frankfurt übernimmst Du gegebenenfalls Reise- und Unterkunftskosten selbst.",
+      "facts": [
+        "psy.cost.38"
+      ]
+    },
+    {
+      "text": "Ein Abschluss an der IU erfüllt die Voraussetzungen für viele Förderungen, etwa Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind; dazu kommen eigene Stipendien wie das IU Stipendium.",
+      "facts": [
+        "gl.txt.foerderung",
+        "gl.txt.iu-stipendium"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "conflicts": [],
+  "facts": [
+    {
+      "derivedFrom": [
+        "wipsy.fee.36",
+        "wipsy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "wipsy.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    {
+      "derivedFrom": [
+        "wipsy.fee.48",
+        "wipsy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "wipsy.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    {
+      "derivedFrom": [
+        "wipsy.fee.72",
+        "wipsy.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "wipsy.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    {
+      "derivedFrom": [
+        "wipsy.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "wipsy.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    }
+  ],
+  "programme": "wirtschaftspsychologie"
+}

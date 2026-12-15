@@ -1,0 +1,98 @@
+{
+  "sources/gesundheitsmanagement/images/career.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:50.268Z",
+    "file": "sources/gesundheitsmanagement/images/career.jpg",
+    "sha256Received": "b3c451989231b63d27f66566609455e078ee83643336d05cbd7d1bf2ca082281",
+    "sha256Stored": "b3c451989231b63d27f66566609455e078ee83643336d05cbd7d1bf2ca082281",
+    "url": "https://res.cloudinary.com/iubh/image/upload/v1603441103/04%20-%20Karriere/MBA/Health%20Care%20Management/2010-mba-health-care-management-karriere-3_f7xk5m.jpg"
+  },
+  "sources/gesundheitsmanagement/images/hero.webp": {
+    "contentType": "image/webp",
+    "fetchedAt": "2026-12-14T18:02:48.948Z",
+    "file": "sources/gesundheitsmanagement/images/hero.webp",
+    "sha256Received": "70b905597ae66ed2aeb41b4f01f2e4332d351a126c8f501e9f1db2ea6e32fa72",
+    "sha256Stored": "70b905597ae66ed2aeb41b4f01f2e4332d351a126c8f501e9f1db2ea6e32fa72",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1772014440/2602-Web-Medium-Hero-Bachelor-Gesundheitsmanagement_hkrxj2.webp"
+  },
+  "sources/gesundheitsmanagement/pages/duales-mystudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:46.805Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-mystudium.html",
+    "sha256Received": "759bd9ef50ee388a66a7f984bf8fb0d7e7e4169e8020b7671e0d52e7c2e42f63",
+    "sha256Stored": "1805e070d7463c61e7d611d86eaec2e967f5844d12c7b7e6cd17feccf6ba2ff9",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/dms/"
+  },
+  "sources/gesundheitsmanagement/pages/duales-mystudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:46.805Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-mystudium.json",
+    "sha256Received": "759bd9ef50ee388a66a7f984bf8fb0d7e7e4169e8020b7671e0d52e7c2e42f63",
+    "sha256Stored": "5e36132404c7e648b018d17d6c492e7f2a28a485af690630eee41d2a51d977b4",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/dms/"
+  },
+  "sources/gesundheitsmanagement/pages/duales-studium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:46.353Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-studium.html",
+    "sha256Received": "2e4c5e7ebdf48b4001d7aa27b3775da0598d3abda17a482f10de340edfe35bb4",
+    "sha256Stored": "19d83552dd56003b1fa897748e059addcceffd65e8173904eba989b4d25f9b10",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/ds/"
+  },
+  "sources/gesundheitsmanagement/pages/duales-studium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:46.353Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-studium.json",
+    "sha256Received": "2e4c5e7ebdf48b4001d7aa27b3775da0598d3abda17a482f10de340edfe35bb4",
+    "sha256Stored": "3b628cf46ea031f354df7836459962b180b85bf6a704a5acd432782a68dc9bc9",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/ds/"
+  },
+  "sources/gesundheitsmanagement/pages/duales-virtuell.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:46.590Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-virtuell.html",
+    "sha256Received": "49de0e8c7b289a3112eae598690b69d6716f918fb4ef2765ae5d9f3aab3b11ef",
+    "sha256Stored": "72aac256892635061434525a7ce93c0561160c69d6c41bd6d812ef42cd3bdff9",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/virtuell/"
+  },
+  "sources/gesundheitsmanagement/pages/duales-virtuell.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:46.590Z",
+    "file": "sources/gesundheitsmanagement/pages/duales-virtuell.json",
+    "sha256Received": "49de0e8c7b289a3112eae598690b69d6716f918fb4ef2765ae5d9f3aab3b11ef",
+    "sha256Stored": "dc0f78131f1b2641a63eb85a0692e03e10655555197114d809bb517a94fd5181",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/duales-studium/virtuell/"
+  },
+  "sources/gesundheitsmanagement/pages/fernstudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:46.112Z",
+    "file": "sources/gesundheitsmanagement/pages/fernstudium.html",
+    "sha256Received": "02d9542b2a06553c08784a975c52e22d1ef97643bb4ba4cd75314884f7e32383",
+    "sha256Stored": "85f32f45c5e4976c08be66b07434bbc920176eee4e2b1d3e0f05409cdacc6b7f",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+  },
+  "sources/gesundheitsmanagement/pages/fernstudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:46.112Z",
+    "file": "sources/gesundheitsmanagement/pages/fernstudium.json",
+    "sha256Received": "02d9542b2a06553c08784a975c52e22d1ef97643bb4ba4cd75314884f7e32383",
+    "sha256Stored": "dbdbedfcef545f94b7582bca7ba29c46de4fff76775f492cc8670f96a20125cc",
+    "url": "https://www.iu.de/bachelor/gesundheitsmanagement/fernstudium/"
+  },
+  "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:47.433Z",
+    "file": "sources/gesundheitsmanagement/pdfs/modulhandbuch.pdf",
+    "sha256Received": "c4ae6b21b02774e77a527e5857faf4c70ffb08909c154f1e7c333daa406e1634",
+    "sha256Stored": "c4ae6b21b02774e77a527e5857faf4c70ffb08909c154f1e7c333daa406e1634",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1728897590/ba_gesundheitsmanagement_fs-bahcm-02_de_nlwty7.pdf"
+  },
+  "sources/gesundheitsmanagement/pdfs/studienablaufplan.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:46.886Z",
+    "file": "sources/gesundheitsmanagement/pdfs/studienablaufplan.pdf",
+    "sha256Received": "f5a3f431ada9e3f17f23a68fcb826903eb8a54e4cf57c823e3f6cc0775a1c7e8",
+    "sha256Stored": "f5a3f431ada9e3f17f23a68fcb826903eb8a54e4cf57c823e3f6cc0775a1c7e8",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1721113401/sap_ba_gesundheitsmanagement_180_FS-BAHCM-02_de_fs_iw0k2t.pdf"
+  }
+}

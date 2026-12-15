@@ -1,0 +1,38 @@
+{
+  "block": "was-du-lernst",
+  "briefHash": "053878e4923a89e1",
+  "sentences": [
+    {
+      "text": "Pflichtmodule führen Dich in die Tiefen des Gesundheitsmanagements, und mit Wahlmodulen wie Technik im Gesundheitswesen oder KI in der Gesundheitsversorgung schärfst Du Dein Profil.",
+      "facts": [
+        "gm.txt.wahlmodule"
+      ]
+    },
+    {
+      "text": "Dazu gehören Fachbereiche wie künstliche Intelligenz und Versorgungsforschung.",
+      "facts": [
+        "gm.txt.ki-versorgungsforschung"
+      ]
+    },
+    {
+      "text": "Ein praxisnaher Ansatz bereitet Dich auf reale Herausforderungen im Gesundheitsmanagement vor.",
+      "facts": [
+        "gm.txt.praxisnah"
+      ]
+    },
+    {
+      "text": "In den Wahlpflichtbereichen A, B und C wählst Du jeweils zwei Wahlpflichtmodule; Spezialisierungstracks wie Pflegemanagement geben Dir dabei eine Richtung.",
+      "facts": [
+        "gm.txt.wahlpflicht-abc",
+        "gm.txt.pflegemanagement",
+        "gm.txt.spezialisierungstracks"
+      ]
+    },
+    {
+      "text": "Im ersten Semester entscheidest Du Dich zwischen einem integrierten Praktikum und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "facts": [
+        "gm.txt.praktikum-30-ects"
+      ]
+    }
+  ]
+}

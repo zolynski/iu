@@ -1,0 +1,36 @@
+{
+  "block": "berufsaussichten",
+  "briefHash": "5000deb2fe801fad",
+  "sentences": [
+    {
+      "text": "Nach Deinem Bachelor berätst und betreust Du Kinder, Jugendliche und Erwachsene in verschiedenen Lebenslagen, zum Beispiel in Einrichtungen der Sozialen Arbeit, im öffentlichen Dienst, in Krankenhäusern, Schulen oder im ambulanten Dienst.",
+      "facts": [
+        "sa.txt.berufsfelder",
+        "sa.txt.arbeitgeber"
+      ]
+    },
+    {
+      "text": "Du kannst etwa als Sozialpädagog:in in der Kinder- und Jugendhilfe arbeiten, als Sozialarbeiter:in in der Gemeinwesenarbeit oder mit Erwachsenen in besonderen Lebenslagen wie Wohnungsnot, Erwerbslosigkeit oder Überschuldung.",
+      "facts": [
+        "sa.career.1",
+        "sa.career.2",
+        "sa.career.3",
+        "sa.txt.kinder-jugendhilfe",
+        "sa.txt.gemeinwesenarbeit",
+        "sa.txt.besondere-lebenslagen"
+      ]
+    },
+    {
+      "text": "Im Rahmen des Studiums kannst Du den Titel Staatlich anerkannte:r Sozialarbeiter:in bzw. Sozialpädagog:in erhalten; das Praktikum absolvierst Du parallel zum Studium.",
+      "facts": [
+        "sa.txt.titel-staatlich-anerkannt"
+      ]
+    },
+    {
+      "text": "Für die staatliche Anerkennung ist ein Praktikum im Umfang von 100 Tagen notwendig.",
+      "facts": [
+        "sa.txt.faq-praktikum-100-tage"
+      ]
+    }
+  ]
+}

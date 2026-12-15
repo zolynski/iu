@@ -1,0 +1,35 @@
+{
+  "block": "was-du-lernst",
+  "verdicts": [
+    {
+      "sentenceHash": "aba53742db59bee4",
+      "factsHash": "910eaf6369b77a83",
+      "verdict": "supported",
+      "reason": "Fact states compulsory modules go deep into health management and electives like Technik im Gesundheitswesen or KI in der Gesundheitsversorgung sharpen the profile."
+    },
+    {
+      "sentenceHash": "b990cc5aa518bdae",
+      "factsHash": "fe1128514d605ed9",
+      "verdict": "supported",
+      "reason": "Fact states the study covers fields like artificial intelligence and Versorgungsforschung."
+    },
+    {
+      "sentenceHash": "f296b1b0315ef246",
+      "factsHash": "c6ed99ded1785226",
+      "verdict": "supported",
+      "reason": "Fact states a practical approach prepares for real challenges in health management."
+    },
+    {
+      "sentenceHash": "679e8f7445146245",
+      "factsHash": "1532c8fb17c8ba34",
+      "verdict": "supported",
+      "reason": "Facts state two modules each in Wahlpflichtbereich A, B and C, and specialisation tracks like Pflegemanagement give direction for module choice."
+    },
+    {
+      "sentenceHash": "44d991b93e96eb66",
+      "factsHash": "b65b657b2330f66f",
+      "verdict": "supported",
+      "reason": "Fact states the choice in the first semester between integrated internship and practical modules, each 30 ECTS."
+    }
+  ]
+}

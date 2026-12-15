@@ -1,0 +1,33 @@
+{
+  "block": "berufsaussichten",
+  "briefHash": "677dbd75d6f44834",
+  "sentences": [
+    {
+      "text": "Das Studium öffnet Dir vielfältige Berufsfelder, von der Verwaltung über die Beratung bis zum Qualitätsmanagement.",
+      "facts": [
+        "gm.txt.berufsfelder"
+      ]
+    },
+    {
+      "text": "In zentralen Diensten im Krankenhaus sammelst Du Kennzahlen, entwickelst daraus Handlungsempfehlungen und steuerst das Krankenhausmanagement mit.",
+      "facts": [
+        "gm.career.1",
+        "gm.txt.zentrale-dienste"
+      ]
+    },
+    {
+      "text": "Als Referent:in bei Ärzte- und Pflegekammern oder Sozial- und Gesundheitsämtern bringst Du neue Ideen ein und setzt Gesetzesänderungen um.",
+      "facts": [
+        "gm.career.2",
+        "gm.txt.referent"
+      ]
+    },
+    {
+      "text": "In der ambulanten und stationären Pflege sorgst Du mit gesetzlicher Expertise und organisatorischem Geschick für reibungslose Abläufe.",
+      "facts": [
+        "gm.career.3",
+        "gm.txt.pflege"
+      ]
+    }
+  ]
+}

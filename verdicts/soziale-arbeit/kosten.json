@@ -1,0 +1,9 @@
+{
+  "block": "kosten",
+  "verdicts": [
+    { "sentenceHash": "bedbefa58b3df91d", "factsHash": "ad81e85ab25dc329", "verdict": "supported", "reason": "Einmalige Graduierungsgebühr von 699 Euro, im Gesamtpreis enthalten, fällig am Ende des Studiums: wörtlich so in sa.cost.4 / sa.fee.graduation." },
+    { "sentenceHash": "944ac08db6ef2bf6", "factsHash": "c7d70b8f5fbe9576", "verdict": "supported", "reason": "Paraphrase von sa.txt.probemonat: 1 Monat kostenlos testen, Gebühren nur bei Weitermachen; ein Testmonat liegt naturgemäß am Anfang." },
+    { "sentenceHash": "a8e37374b6e376a4", "factsHash": "f4c710052b17f59c", "verdict": "supported", "reason": "sa.cost.8 sagt genau: Desktop-PC oder Laptop für cloudbasierte Open-Source-Tools nötig, nicht im Leistungsumfang inkludiert." },
+    { "sentenceHash": "4928d48f6be0ecc0", "factsHash": "c8ba60b1b35f76c5", "verdict": "supported", "reason": "gl.txt.foerderung (viele Förderungen, Deutschlandstipendium/BAföG, sofern Vorgaben erfüllt) und gl.txt.iu-stipendium (eigene Stipendien wie IU Stipendium) decken beide Teile ab." }
+  ]
+}

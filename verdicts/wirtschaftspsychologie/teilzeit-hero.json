@@ -1,0 +1,11 @@
+{
+  "block": "teilzeit-hero",
+  "verdicts": [
+    {
+      "sentenceHash": "ff8657ed86d74c0f",
+      "factsHash": "86c9319a3f3edd09",
+      "verdict": "supported",
+      "reason": "Facts give Teilzeit I (48 months) and Teilzeit II (72 months) and 24/7 online exams in full- or part-time."
+    }
+  ]
+}

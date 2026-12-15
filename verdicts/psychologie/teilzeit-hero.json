@@ -1,0 +1,4 @@
+{ "block": "teilzeit-hero", "verdicts": [
+  { "sentenceHash": "15e69cbce379e5f2", "factsHash": "2d4aa1dd156d2cef", "verdict": "supported", "reason": "Teilzeit I 48 Monate, Teilzeit II 72 Monate; Teilzeit möglich mit Online-Prüfungen 24/7." },
+  { "sentenceHash": "efc232b3e9c3528c", "factsHash": "70668af70f1dd59b", "verdict": "supported", "reason": "Paraphrase von flexibel planbaren Lernzeiten passend zum Alltag." }
+] }

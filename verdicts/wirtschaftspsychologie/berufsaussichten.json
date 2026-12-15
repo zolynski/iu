@@ -1,0 +1,9 @@
+{
+  "block": "berufsaussichten",
+  "verdicts": [
+    { "sentenceHash": "e0e98ca317cb5951", "factsHash": "661cb062cbe37d49", "verdict": "supported", "reason": "Vielfältige Aufgaben an der Schnittstelle Mensch und Unternehmen für Absolvierende steht im Fakt." },
+    { "sentenceHash": "60c47d86f28ff6cc", "factsHash": "665f0ceaef03d485", "verdict": "supported", "reason": "Unterstützung bei Suche/Auswahl und eignungsdiagnostische Passungsanalyse sind zulässig paraphrasiert." },
+    { "sentenceHash": "5a221bb2e33eb089", "factsHash": "7f64f4796f1802c1", "verdict": "supported", "reason": "Verbesserung von Arbeitsprozessen, Zusammenarbeit, Zufriedenheit und Begleitung von Veränderungsprozessen stehen im Fakt." },
+    { "sentenceHash": "eca32b38d7a33226", "factsHash": "f91bfb0715a98302", "verdict": "supported", "reason": "Entspricht dem Faktwert (positive Arbeitskultur fördern, Mitarbeitende gezielt weiterentwickeln)." }
+  ]
+}

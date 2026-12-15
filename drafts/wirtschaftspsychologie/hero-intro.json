@@ -1,0 +1,20 @@
+{
+  "block": "hero-intro",
+  "briefHash": "0bc462ac69d9fc70",
+  "sentences": [
+    {
+      "text": "Warum kaufen Menschen ein bestimmtes Produkt, und wie werden Mitarbeitende motiviert? Wirtschaft und Psychologie sind eng verknüpft, und Du lernst, wie Du das nutzen kannst.",
+      "facts": [
+        "wipsy.txt.worum-es-geht"
+      ]
+    },
+    {
+      "text": "Du schließt mit dem Bachelor of Science (B.Sc.) ab und sammelst in 6 Semestern 180 ECTS-Punkte.",
+      "facts": [
+        "wipsy.degree",
+        "wipsy.semesters",
+        "wipsy.ects"
+      ]
+    }
+  ]
+}

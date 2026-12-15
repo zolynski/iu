@@ -1,0 +1,29 @@
+{
+  "block": "kosten",
+  "verdicts": [
+    {
+      "sentenceHash": "8c287c4b275c758a",
+      "factsHash": "a1e976bec7109381",
+      "verdict": "supported",
+      "reason": "Fact states the one-off 699 EUR graduation fee is included in the total price and due at the end of the studies."
+    },
+    {
+      "sentenceHash": "3984e3c5df3872c4",
+      "factsHash": "5372e2568296f06c",
+      "verdict": "supported",
+      "reason": "Fact states 1 month free trial, fees only if you continue."
+    },
+    {
+      "sentenceHash": "3592e3e97a1236b1",
+      "factsHash": "e6950eaacf26cde2",
+      "verdict": "supported",
+      "reason": "Fact states a desktop PC or laptop is needed for the cloud-based open-source tools and is not included."
+    },
+    {
+      "sentenceHash": "4928d48f6be0ecc0",
+      "factsHash": "c8ba60b1b35f76c5",
+      "verdict": "supported",
+      "reason": "Facts state IU degree meets requirements for many Förderungen (Deutschlandstipendium, BAföG) if conditions are met, and IU awards own scholarships like the IU Stipendium."
+    }
+  ]
+}

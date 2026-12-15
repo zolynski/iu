@@ -1,0 +1,3423 @@
+{
+  "facts": [
+    {
+      "id": "sa.name",
+      "kind": "structured",
+      "label": "Studiengang",
+      "source": {
+        "excerpt": "Soziale Arbeit",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Soziale Arbeit"
+    },
+    {
+      "id": "sa.degree",
+      "kind": "structured",
+      "label": "Abschluss",
+      "source": {
+        "excerpt": "{\"abbreviation\":\"B.A.\",\"name\":\"Bachelor of Arts\",\"type\":\"bachelor\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/degree",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "abbreviation": "B.A.",
+        "name": "Bachelor of Arts",
+        "type": "bachelor"
+      }
+    },
+    {
+      "id": "sa.ects",
+      "kind": "structured",
+      "label": "ECTS-Punkte",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": 180
+    },
+    {
+      "id": "sa.semesters",
+      "kind": "structured",
+      "label": "Regelstudienzeit in Semestern",
+      "source": {
+        "excerpt": "6",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/semesters",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": 6
+    },
+    {
+      "id": "sa.timemodels",
+      "kind": "structured",
+      "label": "Zeitmodelle in Monaten",
+      "source": {
+        "excerpt": "36, 48, 72",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/timeModelsInMonths",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": [
+        36,
+        48,
+        72
+      ]
+    },
+    {
+      "id": "sa.zfu",
+      "kind": "structured",
+      "label": "ZFU-Zulassungsnummer",
+      "source": {
+        "excerpt": "169216",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/zfu",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "169216"
+    },
+    {
+      "id": "sa.accreditation",
+      "kind": "structured",
+      "label": "Akkreditierung und Zulassung",
+      "source": {
+        "excerpt": "180 ECTS - DE: AR-Siegel, ZFU: 169216",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/accreditedProducts",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "180 ECTS - DE: AR-Siegel, ZFU: 169216"
+    },
+    {
+      "id": "sa.locations",
+      "kind": "structured",
+      "label": "Studienort",
+      "source": {
+        "excerpt": "Online",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/locations",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Online"
+    },
+    {
+      "id": "sa.sem1.c1",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Soziale Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in die Soziale Arbeit"
+      }
+    },
+    {
+      "id": "sa.sem1.c2",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in das wissenschaftliche Arbeiten für Pädagogik und Soziales\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in das wissenschaftliche Arbeiten für Pädagogik und Soziales"
+      }
+    },
+    {
+      "id": "sa.sem1.c3",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Berufsfeldentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Berufsfeldentwicklung"
+      }
+    },
+    {
+      "id": "sa.sem1.c4",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Pädagogik: historische, konzeptionelle und begriffliche Grundlagen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Pädagogik: historische, konzeptionelle und begriffliche Grundlagen"
+      }
+    },
+    {
+      "id": "sa.sem1.c5",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Beratung und Gesprächsführung in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Projekt: Beratung und Gesprächsführung in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.sem1.c6",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    {
+      "id": "sa.sem2.c1",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Theorien und Konzepte in der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Theorien und Konzepte in der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.sem2.c2",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Psychologie"
+      }
+    },
+    {
+      "id": "sa.sem2.c3",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Methoden und Instrumente der Sozialen Arbeit I\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Methoden und Instrumente der Sozialen Arbeit I"
+      }
+    },
+    {
+      "id": "sa.sem2.c4",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Soziologie\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Soziologie"
+      }
+    },
+    {
+      "id": "sa.sem2.c5",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Selbstreflexion, Persönlichkeitsentwicklung und Professionalisierung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Projekt: Selbstreflexion, Persönlichkeitsentwicklung und Professionalisierung"
+      }
+    },
+    {
+      "id": "sa.sem2.c6",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    {
+      "id": "sa.sem3.c1",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialgeschichte, Philosophie, Ethik\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Sozialgeschichte, Philosophie, Ethik"
+      }
+    },
+    {
+      "id": "sa.sem3.c2",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Methoden und Instrumente der Sozialen Arbeit II\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Methoden und Instrumente der Sozialen Arbeit II"
+      }
+    },
+    {
+      "id": "sa.sem3.c3",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Entwicklung und Sozialisation \"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Entwicklung und Sozialisation"
+      }
+    },
+    {
+      "id": "sa.sem3.c4",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Sozialpolitik\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Sozialpolitik"
+      }
+    },
+    {
+      "id": "sa.sem3.c5",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.sem3.c6",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    {
+      "id": "sa.sem4.c1",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Soziale Ungleichheit und Diversität\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Soziale Ungleichheit und Diversität"
+      }
+    },
+    {
+      "id": "sa.sem4.c2",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Perspektiven auf die (Trans-)Migrationsgesellschaft\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Perspektiven auf die (Trans-)Migrationsgesellschaft"
+      }
+    },
+    {
+      "id": "sa.sem4.c3",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Sozialrecht\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Sozialrecht"
+      }
+    },
+    {
+      "id": "sa.sem4.c4",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Qualitative Forschungsmethoden\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Qualitative Forschungsmethoden"
+      }
+    },
+    {
+      "id": "sa.sem4.c5",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kinderschutz bei Kindesmisshandlung und -vernachlässigung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Kinderschutz bei Kindesmisshandlung und -vernachlässigung"
+      }
+    },
+    {
+      "id": "sa.sem4.c6",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul D\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Wahlpflichtmodul D"
+      }
+    },
+    {
+      "id": "sa.sem5.c1",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul A\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul A"
+      }
+    },
+    {
+      "id": "sa.sem5.c2",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul B\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul B"
+      }
+    },
+    {
+      "id": "sa.sem5.c3",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Spezielle Rechtsbezüge der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Spezielle Rechtsbezüge der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.sem5.c4",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Quantitative Forschungsmethoden\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Quantitative Forschungsmethoden"
+      }
+    },
+    {
+      "id": "sa.sem6.c1",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "sa.sem6.c2",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Gesundheitsorientierte Soziale Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Gesundheitsorientierte Soziale Arbeit"
+      }
+    },
+    {
+      "id": "sa.sem6.c3",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Management sozialer Organisationen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Projekt: Management sozialer Organisationen"
+      }
+    },
+    {
+      "id": "sa.sem6.c4",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Bachelorarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Bachelorarbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.a",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich A",
+      "source": {
+        "excerpt": "Wahlpflichtmodul A (es sind 10 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul A (es sind 10 CP zu wählen)"
+    },
+    {
+      "id": "sa.wpf.a.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Supervision, Intervision, Coaching \"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Supervision, Intervision, Coaching"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Methoden der Einzel- und Gruppenberatung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Seminar: Methoden der Einzel- und Gruppenberatung"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in die Pädagogik der Kindheit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in die Pädagogik der Kindheit"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Erziehungs- und Bildungspartnerschaft\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Projekt: Erziehungs- und Bildungspartnerschaft"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Kinder- und Jugendhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in die Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die „Hilfen zur Erziehung“ (SGB VIII)\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in die \"Hilfen zur Erziehung\" (SGB VIII)"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Methodisches Handeln im Kinderschutz\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/6",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Seminar: Methodisches Handeln im Kinderschutz"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen der Traumapädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/7",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Grundlagen der Traumapädagogik"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Schulsozialarbeit und offener Ganztag\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/8",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Schulsozialarbeit und offener Ganztag"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Kooperation von Jugendhilfe und Schule\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/9",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Seminar: Kooperation von Jugendhilfe und Schule"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung: Sexualität in der sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/10",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung: Sexualität in der sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Sexuelle Bildung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/11",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Seminar: Sexuelle Bildung"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/12",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Sozialmanagement"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Aktuelle Themen im Sozialmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/13",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Aktuelle Themen im Sozialmanagement"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialpsychiatrischer Dienst und Suchthilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/14",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Sozialpsychiatrischer Dienst und Suchthilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Soziale Dienste für Erwachsene in besonderen Lebenslagen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/15",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Soziale Dienste für Erwachsene in besonderen Lebenslagen"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Digital Skills\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/16",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Digital Skills"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Gesellschaft und Digitale Medien\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/17",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Seminar: Gesellschaft und Digitale Medien"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in das Fachkonzept Sozialraumorientierung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/18",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Einführung in das Fachkonzept Sozialraumorientierung"
+      }
+    },
+    {
+      "id": "sa.wpf.a.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Handlungskontexte der Sozialraumorientierung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/19",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Handlungskontexte der Sozialraumorientierung"
+      }
+    },
+    {
+      "id": "sa.wpf.b",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich B",
+      "source": {
+        "excerpt": "Wahlpflichtmodul B (es sind 10 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul B (es sind 10 CP zu wählen)"
+    },
+    {
+      "id": "sa.wpf.b.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Systemische Beratung und Coaching\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Systemische Beratung und Coaching"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesprächsführung und Beratung in der Sozialen Arbeit - Rollenspiel\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Gesprächsführung und Beratung in der Sozialen Arbeit - Rollenspiel"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Frühkindliche Entwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Frühkindliche Entwicklung"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Frühkindliche Bildung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Frühkindliche Bildung"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Handlungsfelder der Kinder- und Jugendhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Handlungsfelder der Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Konzepte und Methoden in den „Hilfen zur Erziehung“\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Konzepte und Methoden in den \"Hilfen zur Erziehung\""
+      }
+    },
+    {
+      "id": "sa.wpf.b.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"  Seminar: Familienbildung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/6",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Familienbildung"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Traumapädagogik in Handlungsfeldern der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/7",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Traumapädagogik in Handlungsfeldern der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Kultur- und Medienarbeit im schulischen Kontext\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/8",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Kultur- und Medienarbeit im schulischen Kontext"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Zielgruppenspezifische Kultur- und Medienarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/9",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Zielgruppenspezifische Kultur- und Medienarbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das Themenfeld „Sexualisierte Gewalt“\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/10",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in das Themenfeld \"Sexualisierte Gewalt\""
+      }
+    },
+    {
+      "id": "sa.wpf.b.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Prävention und Intervention bei sexualisierter Gewalt\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/11",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Prävention und Intervention bei sexualisierter Gewalt"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gesellschaftlicher Wandel und soziale Innovation\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/12",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Gesellschaftlicher Wandel und soziale Innovation"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Qualitätsmanagement in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/13",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Qualitätsmanagement in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Beratungs- und Handlungskonzepte im Krankenhaus\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/14",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Beratungs- und Handlungskonzepte im Krankenhaus"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Soziale Dienste im Kontext von Alten- und Behindertenhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/15",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Soziale Dienste im Kontext von Alten- und Behindertenhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Didaktik und Methodik von E-Learning und digitalen Medien\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/16",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Didaktik und Methodik von E-Learning und digitalen Medien"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Digitale Tools und KI für pädagogische und soziale Berufe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/17",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Digitale Tools und KI für pädagogische und soziale Berufe"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in Konzepte und Verfahrensweisen der Gruppenarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/18",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in Konzepte und Verfahrensweisen der Gruppenarbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Methoden der Einzel- und Gruppenberatung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/19",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Methoden der Einzel- und Gruppenberatung"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c21",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Tiergestützte Intervention\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/20",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Tiergestützte Intervention"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c22",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Kinder- und Jugendhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/21",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in die Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c23",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"  Einführung in die „Hilfen zur Erziehung“ (SGB VIII)\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/22",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Einführung in die \"Hilfen zur Erziehung\" (SGB VIII)"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c24",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Methodisches Handeln im Kinderschutz\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/23",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Methodisches Handeln im Kinderschutz"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c25",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Leitungsfunktionen in sozialen Einrichtungen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/24",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Leitungsfunktionen in sozialen Einrichtungen"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c26",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Pädagogische Beziehungen und Professionalität\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/25",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Pädagogische Beziehungen und Professionalität"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c27",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/26",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Sozialmanagement"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c28",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/27",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c29",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Wissenschaft und Forschung in der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/28",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Wissenschaft und Forschung in der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c30",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Beziehungsgestaltung in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/29",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Beziehungsgestaltung in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c31",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Inklusion\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/30",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Inklusion"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c32",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personal und Unternehmensführung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/31",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Personal und Unternehmensführung"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c33",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projektmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/32",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projektmanagement"
+      }
+    },
+    {
+      "id": "sa.wpf.b.c34",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Digitalisierung in der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/33",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Digitalisierung in der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.c",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich C",
+      "source": {
+        "excerpt": "Wahlpflichtmodul C (es sind 10 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul C (es sind 10 CP zu wählen)"
+    },
+    {
+      "id": "sa.wpf.c.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Konfliktmanagement und Mediation\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Konfliktmanagement und Mediation"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Wissenschaft und Forschung in der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Wissenschaft und Forschung in der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Beziehungsgestaltung und Beratung in der Heilpädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Beziehungsgestaltung und Beratung in der Heilpädagogik"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Digitale Tools und KI für pädagogische und soziale Berufe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Digitale Tools und KI für pädagogische und soziale Berufe"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Pädagogische Beziehungen und Professionalität\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/5",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Pädagogische Beziehungen und Professionalität"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Sinnesbehinderungen, Sprachbehinderung und Lernbehinderung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/6",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Sinnesbehinderungen, Sprachbehinderung und Lernbehinderung"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Beziehungsarbeit in der Rehabilitation\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/7",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Beziehungsarbeit in der Rehabilitation"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Qualitätsmanagement in sozialen und pädagogischen Handlungsfeldern\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/8",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Qualitätsmanagement in sozialen und pädagogischen Handlungsfeldern"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Sozialmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/9",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Sozialmanagement"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen der Traumapädagogik\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/10",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Grundlagen der Traumapädagogik"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in die Kinder- und Jugendhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/11",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in die Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in die „Hilfen zur Erziehung“ (SGB VIII)\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/12",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in die \"Hilfen zur Erziehung\" (SGB VIII)"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in das Fachkonzept Sozialraumorientierung\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/13",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in das Fachkonzept Sozialraumorientierung"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in Konzepte und Verfahrensweisen der Gruppenarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/14",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in Konzepte und Verfahrensweisen der Gruppenarbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: E-Learning\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/15",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: E-Learning"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Handlungsfelder der Kinder- und Jugendhilfe\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/16",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Handlungsfelder der Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Konzepte und Methoden in den „Hilfen zur Erziehung“\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/17",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Konzepte und Methoden in den \"Hilfen zur Erziehung\""
+      }
+    },
+    {
+      "id": "sa.wpf.c.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Leitungsfunktionen in sozialen Einrichtungen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/18",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Leitungsfunktionen in sozialen Einrichtungen"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Social-Media-Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/19",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Social-Media-Marketing"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c21",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Heilpädagogische Interventionen für Kinder und Jugendliche\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/20",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Heilpädagogische Interventionen für Kinder und Jugendliche"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c22",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Außerschulische Kinder- und Jugendarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/21",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Außerschulische Kinder- und Jugendarbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c23",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Einführung in das lebenslange Lernen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/22",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in das lebenslange Lernen"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c24",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in die Gerontologie\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/23",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Einführung in die Gerontologie"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c25",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Soziale Arbeit und Gerontologie \"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/24",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Soziale Arbeit und Gerontologie"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c26",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Arbeitsrecht I: Begründung des Arbeitsverhältnisses\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/25",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Arbeitsrecht I: Begründung des Arbeitsverhältnisses"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c27",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Arbeitsrecht II: Leistungsstörungen und Beendigung des Arbeitsverhältnisses\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/26",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Arbeitsrecht II: Leistungsstörungen und Beendigung des Arbeitsverhältnisses"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c28",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Konzepte zur erfolgreichen Inklusion von Senior:innen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/27",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Konzepte zur erfolgreichen Inklusion von Senior:innen"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c29",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Seminar: Konzepte zur erfolgreichen Inklusion von Senior:innen \"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/28",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Konzepte zur erfolgreichen Inklusion von Senior:innen"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c30",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Artificial Intelligence\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/29",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Artificial Intelligence"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c31",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: KI-Exzellenz mit kreativen Prompt-Techniken\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/30",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: KI-Exzellenz mit kreativen Prompt-Techniken"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c32",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Persönlicher Karriereplan\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/31",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Persönlicher Karriereplan"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c33",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Persönlicher Elevator Pitch\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/32",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Persönlicher Elevator Pitch"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c34",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Gebärdensprache\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/33",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Gebärdensprache"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c35",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Fremdsprache Italienisch\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/34",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fremdsprache Italienisch"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c36",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Fremdsprache Französisch\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/35",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fremdsprache Französisch"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c37",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Fremdsprache Spanisch\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/36",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fremdsprache Spanisch"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c38",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Fremdsprache Englisch\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/37",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Fremdsprache Englisch"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c39",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Studium Generale I\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/38",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Studium Generale I"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c40",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Studium Generale II\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/39",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Studium Generale II"
+      }
+    },
+    {
+      "id": "sa.wpf.c.c41",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Digitalisierung in der Sozialen Arbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/40",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Seminar: Digitalisierung in der Sozialen Arbeit"
+      }
+    },
+    {
+      "id": "sa.wpf.d",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich D",
+      "source": {
+        "excerpt": "Wahlpflichtmodul D (es sind 20 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": "Wahlpflichtmodul D (es sind 20 CP zu wählen)"
+    },
+    {
+      "id": "sa.wpf.d.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":20,\"title\":\"Anerkennungspraktikum: Soziale Arbeit BASA-03\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 20,
+        "group": "D",
+        "title": "Anerkennungspraktikum: Soziale Arbeit BASA-03"
+      }
+    },
+    {
+      "id": "sa.wpf.d.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Konfliktmanagement und Mediation\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D",
+        "title": "Konfliktmanagement und Mediation"
+      }
+    },
+    {
+      "id": "sa.wpf.d.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interkulturelle und ethische Handlungskompetenzen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D",
+        "title": "Interkulturelle und ethische Handlungskompetenzen"
+      }
+    },
+    {
+      "id": "sa.wpf.d.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Kollaboratives Arbeiten\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/3",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D",
+        "title": "Kollaboratives Arbeiten"
+      }
+    },
+    {
+      "id": "sa.wpf.d.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht D: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Organisationsinternes Kommunikationsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/3/courses/4",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "D",
+        "title": "Projekt: Organisationsinternes Kommunikationsmanagement"
+      }
+    },
+    {
+      "id": "sa.fee.36",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":350.53,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 399,
+        "months": 36,
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "sa.timemodel.36",
+      "kind": "structured",
+      "label": "Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":350.53,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Schnell zum Abschluss.",
+          "Für alle, die sich voll auf ihr Studium konzentrieren wollen.",
+          "Ca. 40 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.",
+        "months": 36,
+        "subtitle": "Höheres Lerntempo – Vollgas",
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "sa.fee.48",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":307.65,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 344,
+        "months": 48,
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "sa.timemodel.48",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":307.65,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Unsere Empfehlung und beliebt bei IU-Studis.",
+          "Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.",
+          "Ca. 30 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.",
+        "months": 48,
+        "subtitle": "Mittleres Lerntempo – Gleichmäßigkeit",
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "sa.fee.72",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":234.76,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 259,
+        "months": 72,
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "sa.timemodel.72",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":2444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":234.76,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "bullets": [
+          "Besonders entspannt Lernen mit wenig Wochenpensum.",
+          "Ideal bei vielen anderen Verpflichtungen.",
+          "Ca. 20 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.",
+        "months": 72,
+        "subtitle": "Niedriges Lerntempo – Flexibilität",
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "sa.cost.4",
+      "kind": "structured",
+      "label": "Zusatzkosten: Graduierungsgebühren",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.",
+        "title": "Graduierungsgebühren"
+      }
+    },
+    {
+      "id": "sa.fee.graduation",
+      "kind": "structured",
+      "label": "Graduierungsgebühr",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "amount": 699,
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "sa.cost.1",
+      "kind": "structured",
+      "label": "Zusatzkosten: Optionale Zusatzkosten für internationalen Skriptversand",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. <br /><br /><em>*Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern</em></p>\",\"id\":1,\"title\":\"Optionale Zusatzkosten für internationalen Skriptversand\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "text": "Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. *Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern",
+        "title": "Optionale Zusatzkosten für internationalen Skriptversand"
+      }
+    },
+    {
+      "id": "sa.cost.8",
+      "kind": "structured",
+      "label": "Zusatzkosten: Zusatzinformationen",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. <br /><br />Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.</p>\",\"id\":8,\"title\":\"Zusatzinformationen\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "text": "Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.",
+        "title": "Zusatzinformationen"
+      }
+    },
+    {
+      "id": "sa.admission.1",
+      "kind": "structured",
+      "label": "Zulassung: Mit (Fach-)Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. <br /><br />Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwor…",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "headline": "Mit (Fach-)Abitur",
+        "text": "Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwortet Dir hierzu alle Deine Fragen. *Für Bewerber:innen mit internationalen Schulabschlüssen (z.B. IB-Diploma) oder im Ausland erworbenen Schulabschlüssen führt die Hochschule eine Gleichwertigkeitsprüfung (gemäß Anabin) durch."
+      }
+    },
+    {
+      "id": "sa.admission.2",
+      "kind": "structured",
+      "label": "Zulassung: Ohne Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur:</p><ul><li><p>Einen Meisterbrief oder </p></li><li><p>Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder </p></li><li><p>Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachw…",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "headline": "Ohne Abitur",
+        "text": "Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur: • Einen Meisterbrief oder • Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder • Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachweisen. *Wenn Du Deine berufliche Ausbildung und Berufserfahrung innerhalb Europas, aber außerhalb von Deutschland, abgeschlossen hast, führt die Hochschule eine Gleichwertigkeitsprüfung durch. Ausbildungen aus der EU können dann als gleichwertig akzeptiert werden, wenn eine mit einer deutschen Berufsausbildung vergleichbare Berufsausbildung auf dem Niveau DQR 4 vorliegt."
+      }
+    },
+    {
+      "id": "sa.admission.3",
+      "kind": "structured",
+      "label": "Zulassung: Deutschkenntnisse",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*:</p><ul><li><p>TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen)</p></li><li><p>DSH (DSH1)</p></li><li><p>Telc (Telc Deutsch B2)</p></li><li><p>ÖSD (ÖSD B2)</p></li></ul><p><strong>Beachte:</strong> Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein.<br />*Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für …",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/2",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "headline": "Deutschkenntnisse",
+        "text": "Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*: • TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen) • DSH (DSH1) • Telc (Telc Deutsch B2) • ÖSD (ÖSD B2) Beachte: Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein. *Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für Deutsch B2 (GER) zu akzeptieren."
+      }
+    },
+    {
+      "id": "sa.cta.infomaterial",
+      "kind": "structured",
+      "label": "Infomaterial anfordern (Formular auf der Programmseite)",
+      "source": {
+        "excerpt": "{\"_uid\":\"1f370b0e-d840-494b-a37a-47de811f9978\",\"component\":\"generic-relation\",\"content\":[{\"_uid\":\"b4a4991d-c767-45ae-a9b6-dff496937600\",\"alignment\":\"start\",\"component\":\"headline\",\"description\":{\"content\":[{\"type\":\"paragraph\"}],\"type\":\"doc\"},\"headline\":\"Jetzt Studienbroschüre anfordern - digital & interaktiv\",\"highlighted\":false,\"iconBefore\":\"\",\"semanticElement\":\"h2\",\"size\":\"h2\",\"subline\":\"\"},{\"_uid\":\"816a2cca-e8fa-452b-80ab-e39400772c0a\",\"component\":\"grid\",\"content\":[{\"_uid\":\"08c16125-5b02-460b-bc08-d1e983ce7b42\",\"backgroundColor\":\"\",\"colSpan\":\"8\",\"colStart\":\"\",\"component\":\"column\",\"content\":[…",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/1565dd3c-2893-4fed-96c8-5a4ab33bf86f/content",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "action": "Studienbroschüre anfordern",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      }
+    },
+    {
+      "id": "sa.cta.beratung",
+      "kind": "structured",
+      "label": "Studienberatung: Rückruf vereinbaren",
+      "source": {
+        "excerpt": "{\"_uid\":\"b033149e-baa4-4662-9573-5cfa0c2678ab\",\"callbackForm\":\"c8df615b-2273-4410-a71c-5ce28dced91b\",\"chatConversationTemplate\":\"\",\"component\":\"contact-option\",\"description\":\"\",\"headline\":\"Rückruf vereinbaren\",\"link\":\"\",\"type\":\"callback\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/contactBubbleGroup/options/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "action": "Rückruf vereinbaren",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      }
+    },
+    {
+      "id": "sa.cta.bewerben",
+      "kind": "structured",
+      "label": "Online bewerben",
+      "source": {
+        "excerpt": "{\"_uid\":\"eff78035-f031-4bc5-b421-ed9dc1f37ce0\",\"buttonType\":\"default\",\"checkHrefForExistence\":false,\"component\":\"button\",\"disabled\":false,\"href\":{\"cached_url\":\"obw/fs\",\"fieldtype\":\"multilink\",\"id\":\"d04c8cd5-b7bf-4eba-9841-05cc27ee4773\",\"linktype\":\"story\",\"url\":\"\"},\"iconAfter\":\"\",\"iconBefore\":\"\",\"isObw\":true,\"notExistingText\":\"\",\"passQueryParameter\":false,\"submit\":false,\"text\":\"Studienplatz sichern\",\"trackingEventname\":\"\",\"trackingLabel\":\"\",\"trackingPosition\":\"\",\"trackingType\":\"\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/sideContent/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "action": "Studienplatz sichern",
+        "url": "https://www.iu.de/obw/fs"
+      }
+    },
+    {
+      "id": "sa.career.1",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Sozialpädagog:in in der Kinder- und Jugendhilfe",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/0/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/0",
+        "title": "Sozialpädagog:in in der Kinder- und Jugendhilfe"
+      }
+    },
+    {
+      "id": "sa.career.2",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Sozialarbeiter:in in der Gemeinwesenarbeit ",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/1/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/1",
+        "title": "Sozialarbeiter:in in der Gemeinwesenarbeit"
+      }
+    },
+    {
+      "id": "sa.career.3",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Sozialarbeiter:in für Erwachsene in besonderen Lebenslagen",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/content/0/items/2/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/11/content/1/content/0/items/2",
+        "title": "Sozialarbeiter:in für Erwachsene in besonderen Lebenslagen"
+      }
+    },
+    {
+      "id": "sa.faq.1",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Kann ich Soziale Arbeit online studieren?",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/0/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/0",
+        "title": "Kann ich Soziale Arbeit online studieren?"
+      }
+    },
+    {
+      "id": "sa.faq.2",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Wie funktioniert das Online-Studium Soziale Arbeit?",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/1/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/1",
+        "title": "Wie funktioniert das Online-Studium Soziale Arbeit?"
+      }
+    },
+    {
+      "id": "sa.faq.3",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Inhalte hat das Fernstudium Soziale Arbeit?",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/2/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/2",
+        "title": "Welche Inhalte hat das Fernstudium Soziale Arbeit?"
+      }
+    },
+    {
+      "id": "sa.faq.4",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Praxisanteile gibt es im Fernstudium Soziale Arbeit?",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/3/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/3",
+        "title": "Welche Praxisanteile gibt es im Fernstudium Soziale Arbeit?"
+      }
+    },
+    {
+      "id": "sa.faq.5",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Berufsperspektiven bietet das Fernstudium Soziale Arbeit?",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/4/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/4",
+        "title": "Welche Berufsperspektiven bietet das Fernstudium Soziale Arbeit?"
+      }
+    },
+    {
+      "id": "sa.faq.6",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Wie lange studiert man Soziale Arbeit? ",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/5/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/5",
+        "title": "Wie lange studiert man Soziale Arbeit?"
+      }
+    },
+    {
+      "id": "sa.faq.7",
+      "kind": "structured",
+      "label": "Häufige Frage",
+      "source": {
+        "excerpt": "Welche Beweggründe solltest Du haben, um Soziale Arbeit zu studieren? ",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/19/content/1/items/6/title",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/19/content/1/items/6",
+        "title": "Welche Beweggründe solltest Du haben, um Soziale Arbeit zu studieren?"
+      }
+    },
+    {
+      "id": "sa.image.hero",
+      "kind": "structured",
+      "label": "Titelbild",
+      "source": {
+        "excerpt": "{\"alt\":\"Bachelor Soziale Arbeit: Frau mit Gruppe von Kindern\",\"aspect_ratio\":1.7777777777777777,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iugroup/image/upload/v1770911412/2601-Web-Medium-Hero-Bachelor-Soziale-Arbeit_tuxal3.webp\",\"focus\":\"\",\"height\":2250,\"id\":\"\",\"is_external_url\":false,\"meta_data\":[],\"name\":\"\",\"public_id\":\"2601-Web-Medium-Hero-Bachelor-Soziale-Arbeit_tuxal3\",\"source\":\"\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/header/0/characterImage",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Bachelor Soziale Arbeit: Frau mit Gruppe von Kindern",
+        "file": "sources/soziale-arbeit/images/hero.webp"
+      }
+    },
+    {
+      "id": "sa.image.career",
+      "kind": "structured",
+      "label": "Bild Karriere",
+      "source": {
+        "excerpt": "{\"alt\":\"\",\"aspect_ratio\":1.7777777777777777,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iubh/image/upload/v1623069495/04%20-%20Karriere/Bachelor/Soziale%20Arbeit/2106_ba_soziale_arbeit_karriere_jugendsozialarbeit.jpg\",\"focus\":\"\",\"height\":2250,\"id\":\"\",\"is_external_url\":false,\"meta_data\":{\"real\":true},\"name\":\"\",\"public_id\":\"04 - Karriere/Bachelor/Soziale Arbeit/2106_ba_soziale_arbeit_karriere_jugendsozialarbeit\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/11/content/1/image",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "",
+        "file": "sources/soziale-arbeit/images/career.jpg"
+      }
+    },
+    {
+      "id": "sa.pdf.studienablaufplan",
+      "kind": "structured",
+      "label": "Studienablaufplan",
+      "source": {
+        "excerpt": "{\"title\":\"Studienablaufplan\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1762346051/sap_ba_soziale-arbeit_180_FS-BASA-03_de_fs_dc1mi4.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/0",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "title": "Studienablaufplan",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1762346051/sap_ba_soziale-arbeit_180_FS-BASA-03_de_fs_dc1mi4.pdf"
+      }
+    },
+    {
+      "id": "sa.pdf.modulhandbuch",
+      "kind": "structured",
+      "label": "Modulhandbuch",
+      "source": {
+        "excerpt": "{\"title\":\"Modulhandbuch\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/1",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "title": "Modulhandbuch",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      }
+    },
+    {
+      "id": "sa.model.fernstudium",
+      "kind": "structured",
+      "label": "Studienmodell Fernstudium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:24.281Z",
+        "file": "sources/soziale-arbeit/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 180,
+        "label": "Fernstudium",
+        "locations": "Online",
+        "semesters": 6,
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+      }
+    },
+    {
+      "id": "sa.model.duales-studium",
+      "kind": "structured",
+      "label": "Studienmodell Duales Studium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:24.552Z",
+        "file": "sources/soziale-arbeit/pages/duales-studium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/ds/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 180,
+        "label": "Duales Studium",
+        "locations": "Aachen, Augsburg, Berlin, Bielefeld, Bonn, Braunschweig, Bremen, Dortmund, Dresden, Duisburg, Düsseldorf, Erfurt, Frankfurt am Main, Hamburg, Hannover, Karlsruhe, Köln, Leipzig, Mainz, Mannheim, München, Münster, Nürnberg, Stuttgart",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/ds/"
+      }
+    },
+    {
+      "id": "sa.model.duales-mystudium",
+      "kind": "structured",
+      "label": "Studienmodell Duales myStudium",
+      "source": {
+        "excerpt": "210",
+        "fetchedAt": "2026-12-14T18:02:24.807Z",
+        "file": "sources/soziale-arbeit/pages/duales-mystudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/dms/"
+      },
+      "value": {
+        "degree": "B.A.",
+        "ects": 210,
+        "label": "Duales myStudium",
+        "locations": "Virtueller Campus",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/dms/"
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsaesa01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in die Soziale Arbeit",
+      "source": {
+        "excerpt": "Die Studierenden erlangen in diesem Modul Kenntnis darüber, inwiefern sich Soziale Arbeit von der Sozialpädagogik unterscheidet und wo Überlappungen und Gegensätze im Vergleich mit den Grunddisziplinen der Soziologie, Psychologie, Pädagogik und Medizin existieren. Auf dieser Basis wird dann sowohl auf die Soziale Arbeit als wissenschaftliche Disziplin inklusive ihrer empirischen Fundierung und Praxisforschung exemplarisch eingegangen als auch überblicksartig der Sektor der Sozialen Arbeit mit entsprechenden (zuständigen) Behörden, Aufsichtsorganen, Verbänden und sektorinternen Dienst- oder Tätigkeitsgruppen erläutert (z. B. Heilpädagoge, Sachbearbeiter, Lehrkraft). Ergänzend werden spezielle Tätigkeiten im sozialen Sektor beleuchtet, die einerseits anderen - zum Beispiel heilkundlichen oder juristischen - Tätigkeiten sehr nahe kommen und deshalb eng gesetzte Handlungsrichtlinien und Grenzen haben und/oder andererseits speziellen Ausübungsbedingungen unterliegen (Therapie, Rechtsberatung etc.).",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 20,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Einführung in die Soziale Arbeit",
+        "courseFact": "sa.sem1.c1",
+        "description": "Die Studierenden erlangen in diesem Modul Kenntnis darüber, inwiefern sich Soziale Arbeit von der Sozialpädagogik unterscheidet und wo Überlappungen und Gegensätze im Vergleich mit den Grunddisziplinen der Soziologie, Psychologie, Pädagogik und Medizin existieren. Auf dieser Basis wird dann sowohl auf die Soziale Arbeit als wissenschaftliche Disziplin inklusive ihrer empirischen Fundierung und Praxisforschung exemplarisch eingegangen als auch überblicksartig der Sektor der Sozialen Arbeit mit entsprechenden (zuständigen) Behörden, Aufsichtsorganen, Verbänden und sektorinternen Dienst- oder Tätigkeitsgruppen erläutert (z. B. Heilpädagoge, Sachbearbeiter, Lehrkraft). Ergänzend werden spezielle Tätigkeiten im sozialen Sektor beleuchtet, die einerseits anderen - zum Beispiel heilkundlichen oder juristischen - Tätigkeiten sehr nahe kommen und deshalb eng gesetzte Handlungsrichtlinien und Grenzen haben und/oder andererseits speziellen Ausübungsbedingungen unterliegen (Therapie, Rechtsberatung etc.)."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbwirpso01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in das wissenschaftliche Arbeiten für Pädagogik und Soziales",
+      "source": {
+        "excerpt": "Die Anwendung guter wissenschaftlicher Praxis gehört zu den akademischen Basisqualifikationen und stellt ein unverzichtbares Instrumentarium des Studiums dar. In diesem Kurs geht es um das grundlegende methodische Repertoire des wissenschaftlichen Arbeitens und Denkens für Bachelor-Studierende im Fächercluster Pädagogik und Soziales. Hierzu gehört ein überblicksartiges wissenschaftstheoretisches Verständnis ebenso wie das Kennenlernen grundlegender - dem Bachelor-Niveau angemessener - Forschungsmethoden und -instrumente zum Verfassen wissenschaftlicher Texte. Die Studierenden erhalten erste Einblicke in die Thematik und werden an das Grundlagenwissen herangeführt, das ihnen beim Erstellen wissenschaftlicher Arbeiten dient.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 27,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Einführung in das wissenschaftliche Arbeiten für Pädagogik und Soziales",
+        "courseFact": "sa.sem1.c2",
+        "description": "Die Anwendung guter wissenschaftlicher Praxis gehört zu den akademischen Basisqualifikationen und stellt ein unverzichtbares Instrumentarium des Studiums dar. In diesem Kurs geht es um das grundlegende methodische Repertoire des wissenschaftlichen Arbeitens und Denkens für Bachelor-Studierende im Fächercluster Pädagogik und Soziales. Hierzu gehört ein überblicksartiges wissenschaftstheoretisches Verständnis ebenso wie das Kennenlernen grundlegender - dem Bachelor-Niveau angemessener - Forschungsmethoden und -instrumente zum Verfassen wissenschaftlicher Texte. Die Studierenden erhalten erste Einblicke in die Thematik und werden an das Grundlagenwissen herangeführt, das ihnen beim Erstellen wissenschaftlicher Arbeiten dient."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsabfe01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Berufsfeldentwicklung",
+      "source": {
+        "excerpt": "Der Kurs verbindet einen vertieften Einblick über die vielfältigen Arbeits- und Berufsfelder der Sozialen Arbeit mit einer Reflexion der Studierenden bezüglich ihrer eigenen Berufswahl. Die Studierenden erlangen einen Überblick über die Vielschichtigkeit der Felder der Sozialen Arbeit und vergleichen ihre eigenen Bilder und Vorstellungen von Sozialer Arbeit mit ausgewählten fachlichen Perspektiven, beruflichen Anforderungen und Zielstellungen. Die Studierenden setzen sich mit fachlichen und gesellschaftlichen Herausforderungen in bevorzugten Handlungsfeldern auseinander. Sie recherchieren zu aktuellen Trends, Themen, Entwicklungen und bestehenden Spannungsfeldern der Sozialen Arbeit und können ebenso geschichtliche Aspekte, strukturelle Rahmenbedingungen und AdressatInnenperspektiven thematisieren. Im Kurs reflektieren die Studierenden auch ihre eigenen Motive der Berufswahl und erstellen einen individuellen Entwicklungsplan, in dem sie sich mit ihren Interessen, bevorzugten Tätigkeiten, Kompetenzen und Entwicklungschancen auseinandersetzen. Ziel ist es, die Studierenden auf die komplexen Anforderungen in der Praxis vorzubereiten und ihre berufliche Identität zu stärken.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 35,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Berufsfeldentwicklung",
+        "courseFact": "sa.sem1.c3",
+        "description": "Der Kurs verbindet einen vertieften Einblick über die vielfältigen Arbeits- und Berufsfelder der Sozialen Arbeit mit einer Reflexion der Studierenden bezüglich ihrer eigenen Berufswahl. Die Studierenden erlangen einen Überblick über die Vielschichtigkeit der Felder der Sozialen Arbeit und vergleichen ihre eigenen Bilder und Vorstellungen von Sozialer Arbeit mit ausgewählten fachlichen Perspektiven, beruflichen Anforderungen und Zielstellungen. Die Studierenden setzen sich mit fachlichen und gesellschaftlichen Herausforderungen in bevorzugten Handlungsfeldern auseinander. Sie recherchieren zu aktuellen Trends, Themen, Entwicklungen und bestehenden Spannungsfeldern der Sozialen Arbeit und können ebenso geschichtliche Aspekte, strukturelle Rahmenbedingungen und AdressatInnenperspektiven thematisieren. Im Kurs reflektieren die Studierenden auch ihre eigenen Motive der Berufswahl und erstellen einen individuellen Entwicklungsplan, in dem sie sich mit ihren Interessen, bevorzugten Tätigkeiten, Kompetenzen und Entwicklungschancen auseinandersetzen. Ziel ist es, die Studierenden auf die komplexen Anforderungen in der Praxis vorzubereiten und ihre berufliche Identität zu stärken."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsapaed01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Pädagogik: historische, konzeptionelle und begriffliche Grundlagen",
+      "source": {
+        "excerpt": "Der Kurs führt in die Erziehungswissenschaft als einer wesentlichen Grundlage des Studienfachs ein. Er thematisiert den Unterschied zwischen Erziehungswissenschaft und Pädagogik sowie das \"Gewordensein\" (Adorno) der Disziplin. Mithilfe dieser einleitenden historischen Beschreibung setzt sich das Modul anschließend intensiv mit relevanten Grundbegriffe und Konzepte sowie Strömungen der Erziehungswissenschaft auseinander und grenzt diese zu anderen Disziplinen (z.B. Psychologie etc.) ab. In einem nächsten Schritt stehen dann die differenzierten Herausforderungen der verschiedenen Lebensalter vor dem Hintergrund professionellen pädagogischen Handelns im Vordergrund. Grundlegend für das gesamte Modul ist das Verstehen und Anwenden von Pädagogik als professionellem Fremdverstehen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 43,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Pädagogik: historische, konzeptionelle und begriffliche Grundlagen",
+        "courseFact": "sa.sem1.c4",
+        "description": "Der Kurs führt in die Erziehungswissenschaft als einer wesentlichen Grundlage des Studienfachs ein. Er thematisiert den Unterschied zwischen Erziehungswissenschaft und Pädagogik sowie das \"Gewordensein\" (Adorno) der Disziplin. Mithilfe dieser einleitenden historischen Beschreibung setzt sich das Modul anschließend intensiv mit relevanten Grundbegriffe und Konzepte sowie Strömungen der Erziehungswissenschaft auseinander und grenzt diese zu anderen Disziplinen (z.B. Psychologie etc.) ab. In einem nächsten Schritt stehen dann die differenzierten Herausforderungen der verschiedenen Lebensalter vor dem Hintergrund professionellen pädagogischen Handelns im Vordergrund. Grundlegend für das gesamte Modul ist das Verstehen und Anwenden von Pädagogik als professionellem Fremdverstehen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsapbgsph01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Beratung und Gesprächsführung in sozialen und pädagogischen Handlungsfeldern",
+      "source": {
+        "excerpt": "Fachkräfte in sozialen und pädagogischen Handlungsfeldern müssen über fundierte Kompetenzen in Beratung und Gesprächsführung verfügen. Diese werden den Studierenden, unter anderem durch Konzepte, Theorien und praktische Werkzeuge vermittelt, um ein kompetentes und kritisch reflektiertes professionelles Handeln in unterschiedlichen Kontexten entwickeln zu können. Über die Erarbeitung von Kompetenzen in verbaler und nonverbaler Kommunikation hinaus, liegt der Schwerpunkt auf Themen wie Ressourcenorientierung, Beziehungsgestaltung, sowie auf der kritischen Reflexion spezifischer Beratungssituationen. Studierende erlangen ein umfassendes Verständnis für die Komplexität und Vielschichtigkeit sozialarbeiterischer und sozialpädagogischer Beratungsprozesse. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werdensoll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevanteFragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 50,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Projekt: Beratung und Gesprächsführung in sozialen und pädagogischen Handlungsfeldern",
+        "courseFact": "sa.sem1.c5",
+        "description": "Fachkräfte in sozialen und pädagogischen Handlungsfeldern müssen über fundierte Kompetenzen in Beratung und Gesprächsführung verfügen. Diese werden den Studierenden, unter anderem durch Konzepte, Theorien und praktische Werkzeuge vermittelt, um ein kompetentes und kritisch reflektiertes professionelles Handeln in unterschiedlichen Kontexten entwickeln zu können. Über die Erarbeitung von Kompetenzen in verbaler und nonverbaler Kommunikation hinaus, liegt der Schwerpunkt auf Themen wie Ressourcenorientierung, Beziehungsgestaltung, sowie auf der kritischen Reflexion spezifischer Beratungssituationen. Studierende erlangen ein umfassendes Verständnis für die Komplexität und Vielschichtigkeit sozialarbeiterischer und sozialpädagogischer Beratungsprozesse. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werdensoll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevanteFragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsatksa01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Theorien und Konzepte in der Sozialen Arbeit",
+      "source": {
+        "excerpt": "Der Kurs bietet zunächst einen Überblick über die Debatten in der Disziplin Soziale Arbeit zur Frage ihres Gegenstandes sowie zum Theorieverständnis und Wissenschaftsverständnis in der Sozialen Arbeit. Im Folgenden werden historische Theoriebezüge der Sozialarbeit und Sozialpädagogik bis 1945 eingeführt. Es folgen differenzierte Darlegungen der Theoriediskurse im Nachkriegsdeutschland bis in die 1970er Jahre. Die systematisierende Auseinandersetzung mit neueren und aktuellen Theorien Sozialer Arbeit macht den jeweiligen Praxisbezug deutlich. Der Kurs schließt mit einer Diskussion der Herausforderungen und Perspektiven theoretischer Diskurse in der Sozialen Arbeit ab.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 58,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Theorien und Konzepte in der Sozialen Arbeit",
+        "courseFact": "sa.sem2.c1",
+        "description": "Der Kurs bietet zunächst einen Überblick über die Debatten in der Disziplin Soziale Arbeit zur Frage ihres Gegenstandes sowie zum Theorieverständnis und Wissenschaftsverständnis in der Sozialen Arbeit. Im Folgenden werden historische Theoriebezüge der Sozialarbeit und Sozialpädagogik bis 1945 eingeführt. Es folgen differenzierte Darlegungen der Theoriediskurse im Nachkriegsdeutschland bis in die 1970er Jahre. Die systematisierende Auseinandersetzung mit neueren und aktuellen Theorien Sozialer Arbeit macht den jeweiligen Praxisbezug deutlich. Der Kurs schließt mit einer Diskussion der Herausforderungen und Perspektiven theoretischer Diskurse in der Sozialen Arbeit ab."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsapsy01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Psychologie",
+      "source": {
+        "excerpt": "Die Studierenden lernen die Grundlagen und Kerninhalte der Wissenschaftsdisziplin Psychologie und ihrer Diskurse. Es werden die bedeutsamsten Begriffe vorgestellt, in die Vielfalt forschender Ansätze und therapeutischer Schulen eingeführt und Kenntnis über psychologische Berufsbilder und Ausübungsformen erlangt. Damit bauen die Studierenden ein Grundlagenwissen auf, dass es ihnen ermöglicht, in späteren Studienabschnitten und im Beruf belastbare Einschätzungen aus psychologischer Perspektive vorzunehmen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 65,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Psychologie",
+        "courseFact": "sa.sem2.c2",
+        "description": "Die Studierenden lernen die Grundlagen und Kerninhalte der Wissenschaftsdisziplin Psychologie und ihrer Diskurse. Es werden die bedeutsamsten Begriffe vorgestellt, in die Vielfalt forschender Ansätze und therapeutischer Schulen eingeführt und Kenntnis über psychologische Berufsbilder und Ausübungsformen erlangt. Damit bauen die Studierenden ein Grundlagenwissen auf, dass es ihnen ermöglicht, in späteren Studienabschnitten und im Beruf belastbare Einschätzungen aus psychologischer Perspektive vorzunehmen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsamisa01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Methoden und Instrumente der Sozialen Arbeit I",
+      "source": {
+        "excerpt": "Die Studierenden lernen in diesem Kurs anhand praktischer Anwendungsbeispiele und Handlungstheorien Arten, Einsatz, Zielgruppenspezifika verschiedener Methoden und Instrumente der Sozialen Arbeit kennen. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 73,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Methoden und Instrumente der Sozialen Arbeit I",
+        "courseFact": "sa.sem2.c3",
+        "description": "Die Studierenden lernen in diesem Kurs anhand praktischer Anwendungsbeispiele und Handlungstheorien Arten, Einsatz, Zielgruppenspezifika verschiedener Methoden und Instrumente der Sozialen Arbeit kennen. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsaso01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Soziologie",
+      "source": {
+        "excerpt": "Im Kurs werden zentrale soziologische Grundbegriffe vermittelt, um den soziologischen Blick auf das Individuum in seinen gesellschaftlichen Zusammenhängen zu schärfen. Die Studierenden lernen einige soziologische Gesellschaftheorien und zentrale theoretische Perspektiven der Soziologie auf soziales Handeln, soziale Ordnung, soziale Probleme und sozialen Wandel kennen. Darüber hinaus werden konkrete Bezüge zur Sozialen Arbeit hergestellt und relevante soziologische Teilgebiete vorgestellt, z.B. die Familien-, Stadt- und Gesundheitssoziologie. Es wird außerdem die Relevanz soziologischer Analyse für die Bereiche Wirtschaft und Recht deutlich.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 81,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Soziologie",
+        "courseFact": "sa.sem2.c4",
+        "description": "Im Kurs werden zentrale soziologische Grundbegriffe vermittelt, um den soziologischen Blick auf das Individuum in seinen gesellschaftlichen Zusammenhängen zu schärfen. Die Studierenden lernen einige soziologische Gesellschaftheorien und zentrale theoretische Perspektiven der Soziologie auf soziales Handeln, soziale Ordnung, soziale Probleme und sozialen Wandel kennen. Darüber hinaus werden konkrete Bezüge zur Sozialen Arbeit hergestellt und relevante soziologische Teilgebiete vorgestellt, z.B. die Familien-, Stadt- und Gesundheitssoziologie. Es wird außerdem die Relevanz soziologischer Analyse für die Bereiche Wirtschaft und Recht deutlich."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbkppspp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Selbstreflexion, Persönlichkeitsentwicklung und Professionalisierung",
+      "source": {
+        "excerpt": "Die Studierenden werden in diesem Kurs durch eine strukturierte Projektarbeit ihre für die professionelle Identität und Handlungsfähigkeit notwendige (Selbst-) Reflexionskompetenz ausbauen und stärken. Als zukünftige Fachkraft werden sie zugleich als Person in vielen Arbeitssituationen unmittelbar herausgefordert. Um diese Kompetenzen zu entwickeln, setzen sich die Studierenden mit der eigenen Persönlichkeit sowie zentralen biografischen Themen und Erfahrungen auseinander und wenden dabei zugleich Methoden und Verfahrensweisen insbesondere der ressourcenorientierten Biografiearbeit an. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 89,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Projekt: Selbstreflexion, Persönlichkeitsentwicklung und Professionalisierung",
+        "courseFact": "sa.sem2.c5",
+        "description": "Die Studierenden werden in diesem Kurs durch eine strukturierte Projektarbeit ihre für die professionelle Identität und Handlungsfähigkeit notwendige (Selbst-) Reflexionskompetenz ausbauen und stärken. Als zukünftige Fachkraft werden sie zugleich als Person in vielen Arbeitssituationen unmittelbar herausgefordert. Um diese Kompetenzen zu entwickeln, setzen sich die Studierenden mit der eigenen Persönlichkeit sowie zentralen biografischen Themen und Erfahrungen auseinander und wenden dabei zugleich Methoden und Verfahrensweisen insbesondere der ressourcenorientierten Biografiearbeit an. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsaspe01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Sozialgeschichte, Philosophie, Ethik",
+      "source": {
+        "excerpt": "Die Studierenden lernen, inwieweit und in welcher Form, in welcher Ausprägung und bestimmt durch welche Sozialgruppen oder Personen, die soziale Gegenwart bestimmt wurde. Exemplarisch werden diese Faktoren an historischen Ereignissen, philosophischen Theorien, religiösen und ethischen Vorstellungen, politischen Ideen oder Dogmen und praktischen soziopolitischen Initiativen und Bewegungen beschrieben. Diese Beispiele dienen dem grundlegenden Verständnis, warum sich die deutsche und mitteleuropäische Gesellschaft zur jetzigen Form entwickelt hat, welche Zusammenhänge und Tendenzen zu erkennen sind und wie sie sich von anderen Vergemeinschaftungsformen und Gesellschaftsformen abhebt. Was bedeutet das für das Individuum? Fragen zur sozialen und ethischen Verantwortung, zur persönlichen Freiheit und Selbstverwirklichung, Rechte und Pflichten in der deutschen Grundordnung des frühen 21. Jahrhunderts runden dieses Thema ab.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 97,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Sozialgeschichte, Philosophie, Ethik",
+        "courseFact": "sa.sem3.c1",
+        "description": "Die Studierenden lernen, inwieweit und in welcher Form, in welcher Ausprägung und bestimmt durch welche Sozialgruppen oder Personen, die soziale Gegenwart bestimmt wurde. Exemplarisch werden diese Faktoren an historischen Ereignissen, philosophischen Theorien, religiösen und ethischen Vorstellungen, politischen Ideen oder Dogmen und praktischen soziopolitischen Initiativen und Bewegungen beschrieben. Diese Beispiele dienen dem grundlegenden Verständnis, warum sich die deutsche und mitteleuropäische Gesellschaft zur jetzigen Form entwickelt hat, welche Zusammenhänge und Tendenzen zu erkennen sind und wie sie sich von anderen Vergemeinschaftungsformen und Gesellschaftsformen abhebt. Was bedeutet das für das Individuum? Fragen zur sozialen und ethischen Verantwortung, zur persönlichen Freiheit und Selbstverwirklichung, Rechte und Pflichten in der deutschen Grundordnung des frühen 21. Jahrhunderts runden dieses Thema ab."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsamisa02-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Methoden und Instrumente der Sozialen Arbeit II",
+      "source": {
+        "excerpt": "Die Studierenden lernen in diesem Kurs anhand praktischer Anwendungsbeispiele und Handlungstheorien Arten, Einsatz, Zielgruppenspezifika verschiedener Methoden und Instrumente der Sozialen Arbeit kennen. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 104,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Methoden und Instrumente der Sozialen Arbeit II",
+        "courseFact": "sa.sem3.c2",
+        "description": "Die Studierenden lernen in diesem Kurs anhand praktischer Anwendungsbeispiele und Handlungstheorien Arten, Einsatz, Zielgruppenspezifika verschiedener Methoden und Instrumente der Sozialen Arbeit kennen. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsaeus01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Entwicklung und Sozialisation",
+      "source": {
+        "excerpt": "Der Kurs bietet eine Einführung in entwicklungs- und sozialisationstheoretische Grundlagen. Er ist interdisziplinär angelegt und vereint biologische, psychologische, pädagogische und soziologische Perspektiven auf das Aufwachsen und Älterwerden von Menschen. Die Studierenden lernen zentrale Theorien und Modelle kennen, um die altersspezifische Lebenssituation der Adressat/ innen Sozialer Arbeit besser einschätzen zu können. Sie setzen sich in diesem Zusammenhang auch mit der Frage auseinander, warum Menschen so wurden, wie sie sind (Anlage-Umwelt- Problematik). Der interdisziplinäre Zuschnitt des Kurses erlaubt es in besonderer Weise, jenseits von einseitigen Antworten den Beitrag verschiedener Disziplinen (einschließlich deren internen Debatten) zu dieser Frage zu erarbeiten. Ziel des Kurses ist es, Handlungsspielräume für Erziehung und Hilfe altersgemäß einschätzen und angemessene Handlungskonzepte auswählen zu können.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 112,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Entwicklung und Sozialisation",
+        "courseFact": "sa.sem3.c3",
+        "description": "Der Kurs bietet eine Einführung in entwicklungs- und sozialisationstheoretische Grundlagen. Er ist interdisziplinär angelegt und vereint biologische, psychologische, pädagogische und soziologische Perspektiven auf das Aufwachsen und Älterwerden von Menschen. Die Studierenden lernen zentrale Theorien und Modelle kennen, um die altersspezifische Lebenssituation der Adressat/ innen Sozialer Arbeit besser einschätzen zu können. Sie setzen sich in diesem Zusammenhang auch mit der Frage auseinander, warum Menschen so wurden, wie sie sind (Anlage-Umwelt- Problematik). Der interdisziplinäre Zuschnitt des Kurses erlaubt es in besonderer Weise, jenseits von einseitigen Antworten den Beitrag verschiedener Disziplinen (einschließlich deren internen Debatten) zu dieser Frage zu erarbeiten. Ziel des Kurses ist es, Handlungsspielräume für Erziehung und Hilfe altersgemäß einschätzen und angemessene Handlungskonzepte auswählen zu können."
+      }
+    },
+    {
+      "id": "sa.mhb.dlgspo01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Sozialpolitik",
+      "source": {
+        "excerpt": "Die Studierenden lernen grundlegende politikwissenschaftliche und (teils) soziologische Betrachtungsperspektiven auf das Aktionsfeld Sozialpolitik kennen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 119,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Sozialpolitik",
+        "courseFact": "sa.sem3.c4",
+        "description": "Die Studierenden lernen grundlegende politikwissenschaftliche und (teils) soziologische Betrachtungsperspektiven auf das Aktionsfeld Sozialpolitik kennen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsapmsph01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern",
+      "source": {
+        "excerpt": "Es wird den Studierenden ermöglicht umfassende Kenntnisse zu Theorien und Methoden der Sozialen Arbeit, sowie zu deren Anwendung zu erlangen. Sie erlangen weitreichende Kompetenzen im Bereich der Konstruktion des eigenen, reflektierten professionellen Handelns, was die Entwicklung der Fähigkeit zu analytischem Vorgehen, vor dem Hintergrund zentraler Theorien und Konzepte der Sozialen Arbeit einschließt. Darüber hinaus erlernen sie grundlegende Werte, wie die Reflexion von Diversität und Ethik, Empathie, Respekt und eine wertschätzende Kommunikation in ihr professionelles Handeln zu integrieren und die Beziehungsgestaltung mit Klient:innen hierauf basierend zu gestalten. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 126,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Projekt: Methodenkompetenzen in sozialen und pädagogischen Handlungsfeldern",
+        "courseFact": "sa.sem3.c5",
+        "description": "Es wird den Studierenden ermöglicht umfassende Kenntnisse zu Theorien und Methoden der Sozialen Arbeit, sowie zu deren Anwendung zu erlangen. Sie erlangen weitreichende Kompetenzen im Bereich der Konstruktion des eigenen, reflektierten professionellen Handelns, was die Entwicklung der Fähigkeit zu analytischem Vorgehen, vor dem Hintergrund zentraler Theorien und Konzepte der Sozialen Arbeit einschließt. Darüber hinaus erlernen sie grundlegende Werte, wie die Reflexion von Diversität und Ethik, Empathie, Respekt und eine wertschätzende Kommunikation in ihr professionelles Handeln zu integrieren und die Beziehungsgestaltung mit Klient:innen hierauf basierend zu gestalten. Ein integraler Fokus auf die Förderung der methodischen Handlungskompetenzen ermöglicht den Studierenden, berufsbezogene Methoden kontinuierlich einzuüben, zu reflektieren und ihr professionelles Handeln weiterzuentwickeln. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen. Als Teil der Prüfungsleistung ist die Teilnahme an einem verpflichtenden Online-Termin erforderlich."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsasud01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Soziale Ungleichheit und Diversität",
+      "source": {
+        "excerpt": "Der Kurs verbindet soziologische Kenntnisse über Ursachen und Strukturen sozial ungleich verteilter gesellschaftlicher Ressourcen (soziale Ungleichheit) mit (sozial-) pädagogischen und sozialpolitischen Interventionen für einen anerkennenden Umgang mit Vielfalt (Diversität). Soziale Ungleichheit im Sinne ungleichwertiger sozialer Positionierungen und Lebenschancen ist sozialstrukturell angelegt. Gerade in hoch entwickelten, reichen Industriegesellschaften wachsen Ungleichheiten weiter, da Institutionen wie das Bildungssystem diese begünstigen. Bei Adressat/ innen der Sozialen Arbeit handelt es sich häufig um Menschen, die von Ungleichheitsmerkmalen derart kategorisiert sind, dass sie in der Folge in hohem Maße Benachteiligungen in verschiedenen Lebenslagen erfahren. Die Menschenrechtsprofession der Sozialen Arbeit ist vor diesem Hintergrund in ihrer Aufgabe der Ausgestaltung sozialer Gerechtigkeit und der besonderen Wertschätzung von Diversität mit spezifischen Herausforderungen konfrontiert. Im Kurs werden Ursachen und Folgen sozialer Ungleichheit thematisiert, exkludierende Verhältnisse benannt sowie konkrete Lösungen im Sinne eines anerkennenden Umgangs mit Diversität diskutiert.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 134,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Soziale Ungleichheit und Diversität",
+        "courseFact": "sa.sem4.c1",
+        "description": "Der Kurs verbindet soziologische Kenntnisse über Ursachen und Strukturen sozial ungleich verteilter gesellschaftlicher Ressourcen (soziale Ungleichheit) mit (sozial-) pädagogischen und sozialpolitischen Interventionen für einen anerkennenden Umgang mit Vielfalt (Diversität). Soziale Ungleichheit im Sinne ungleichwertiger sozialer Positionierungen und Lebenschancen ist sozialstrukturell angelegt. Gerade in hoch entwickelten, reichen Industriegesellschaften wachsen Ungleichheiten weiter, da Institutionen wie das Bildungssystem diese begünstigen. Bei Adressat/ innen der Sozialen Arbeit handelt es sich häufig um Menschen, die von Ungleichheitsmerkmalen derart kategorisiert sind, dass sie in der Folge in hohem Maße Benachteiligungen in verschiedenen Lebenslagen erfahren. Die Menschenrechtsprofession der Sozialen Arbeit ist vor diesem Hintergrund in ihrer Aufgabe der Ausgestaltung sozialer Gerechtigkeit und der besonderen Wertschätzung von Diversität mit spezifischen Herausforderungen konfrontiert. Im Kurs werden Ursachen und Folgen sozialer Ungleichheit thematisiert, exkludierende Verhältnisse benannt sowie konkrete Lösungen im Sinne eines anerkennenden Umgangs mit Diversität diskutiert."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsaium01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Perspektiven auf die (Trans-)Migrationsgesellschaft",
+      "source": {
+        "excerpt": "Die Studierenden erlangen in diesem Kurs Kenntnisse, inwiefern Wanderungsbewegungen von Menschen, Sozialgruppen und Völkern aus historischer Perspektive als normal gelten können und Teil menschlicher Sozialgeschichte sind, lernen zwischen Vertreibung, Flucht und anderen Formen der Aus- und Einwanderung aus sozialen, religiösen, politischen oder ökonomischen etc. Gründen sowie deren Ursachen und Wirkungen zu unterscheiden. Im Kurs werden die dafür nötigen Begriffsklärungen vorgenommen und deren kontextabhängige Verwendung eingeübt sowie grundlegende Kenntnisse über Träger und Akteure im Blick auf Migration und Integration vor ihrem gesellschaftlichen, staatlichen und rechtlichen Hintergrund geschult. Abgerundet wird dieser Kurs mit konkreten Fällen, die Ansatzpunkte und Handlungsweisen zeitgemäßer sozialer Arbeit in drei Perspektiven (siehe Modulziel und Kursinhalt) deutlich machen.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 141,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Perspektiven auf die (Trans-)Migrationsgesellschaft",
+        "courseFact": "sa.sem4.c2",
+        "description": "Die Studierenden erlangen in diesem Kurs Kenntnisse, inwiefern Wanderungsbewegungen von Menschen, Sozialgruppen und Völkern aus historischer Perspektive als normal gelten können und Teil menschlicher Sozialgeschichte sind, lernen zwischen Vertreibung, Flucht und anderen Formen der Aus- und Einwanderung aus sozialen, religiösen, politischen oder ökonomischen etc. Gründen sowie deren Ursachen und Wirkungen zu unterscheiden. Im Kurs werden die dafür nötigen Begriffsklärungen vorgenommen und deren kontextabhängige Verwendung eingeübt sowie grundlegende Kenntnisse über Träger und Akteure im Blick auf Migration und Integration vor ihrem gesellschaftlichen, staatlichen und rechtlichen Hintergrund geschult. Abgerundet wird dieser Kurs mit konkreten Fällen, die Ansatzpunkte und Handlungsweisen zeitgemäßer sozialer Arbeit in drei Perspektiven (siehe Modulziel und Kursinhalt) deutlich machen."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsasor01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Sozialrecht",
+      "source": {
+        "excerpt": "Die Studierenden erlernen in diesem Kurs, inwieweit das Sozialrecht den Sozialsektor und seine Klienten- und Berufsgruppen bestimmt, welche Regelungen zu Strukturen, Finanzierung, Trägerverantwortung u. a. in welchem Gesetzbuch zu finden sind. Dabei stehen Themen, die durch Inhalte der Sozialgesetzbücher geregelt werden, im Mittelpunkt der Betrachtung. Darüber hinaus werden auch Themen und Fragestellungen vorgestellt, die sowohl durch Sozialgesetzbücher als auch durch das Bürgerliche Gesetzbuch u. a. bestimmt sind. Hinweis: Die in diesem Kurs vorgestellten Inhalte beziehen sich ausschließlich auf das deutsche Sozialrecht bzw. die deutsche Gesetzgebung. Es werden somit keine anderen länderspezifischen Rechtsgrundlagen (Vorgaben) aus bspw. Österreich und der Schweiz vermittelt.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 148,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Sozialrecht",
+        "courseFact": "sa.sem4.c3",
+        "description": "Die Studierenden erlernen in diesem Kurs, inwieweit das Sozialrecht den Sozialsektor und seine Klienten- und Berufsgruppen bestimmt, welche Regelungen zu Strukturen, Finanzierung, Trägerverantwortung u. a. in welchem Gesetzbuch zu finden sind. Dabei stehen Themen, die durch Inhalte der Sozialgesetzbücher geregelt werden, im Mittelpunkt der Betrachtung. Darüber hinaus werden auch Themen und Fragestellungen vorgestellt, die sowohl durch Sozialgesetzbücher als auch durch das Bürgerliche Gesetzbuch u. a. bestimmt sind. Hinweis: Die in diesem Kurs vorgestellten Inhalte beziehen sich ausschließlich auf das deutsche Sozialrecht bzw. die deutsche Gesetzgebung. Es werden somit keine anderen länderspezifischen Rechtsgrundlagen (Vorgaben) aus bspw. Österreich und der Schweiz vermittelt."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbpgqlfm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Qualitative Forschungsmethoden",
+      "source": {
+        "excerpt": "In dem Kurs \"Qualitative Forschungsmethoden\" werden die Studierenden zunächst in das Thema empirische Sozialforschung eingeführt, sodass sie eine Unterscheidung zwischen den Verfahren der qualitativen und quantitativen Forschung treffen können. Schwerpunkte des Kurses sind die Datenerhebungsmethoden und die Datenauswertungsmethoden der qualitativen Forschung. Hier lernen die Studenten die unterschiedlichen Möglichkeiten kennen und anzuwenden. Die Studierenden führen Interviews, verschriftlichen und werten diese aus. Des Weiteren lernen die Studierenden das Durchführen eines Forschungsprojektes der qualitativen Forschung. Inhaltlich geht es dabei um die Kernmerkmale eines solchen Forschungsvorhabens (welche Fragestellung, welche Erhebungsmethoden ist für diese Frage geeignet, wie kann ein Zugang zum Feld aussehen, etc.?). Dies dient der Vorbereitung der Abschlussprüfung des Moduls.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 156,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Qualitative Forschungsmethoden",
+        "courseFact": "sa.sem4.c4",
+        "description": "In dem Kurs \"Qualitative Forschungsmethoden\" werden die Studierenden zunächst in das Thema empirische Sozialforschung eingeführt, sodass sie eine Unterscheidung zwischen den Verfahren der qualitativen und quantitativen Forschung treffen können. Schwerpunkte des Kurses sind die Datenerhebungsmethoden und die Datenauswertungsmethoden der qualitativen Forschung. Hier lernen die Studenten die unterschiedlichen Möglichkeiten kennen und anzuwenden. Die Studierenden führen Interviews, verschriftlichen und werten diese aus. Des Weiteren lernen die Studierenden das Durchführen eines Forschungsprojektes der qualitativen Forschung. Inhaltlich geht es dabei um die Kernmerkmale eines solchen Forschungsvorhabens (welche Fragestellung, welche Erhebungsmethoden ist für diese Frage geeignet, wie kann ein Zugang zum Feld aussehen, etc.?). Dies dient der Vorbereitung der Abschlussprüfung des Moduls."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsawkmv01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Kinderschutz bei Kindesmisshandlung und -vernachlässigung",
+      "source": {
+        "excerpt": "Mit der Einführung des § 8a SGB VIII wurde der Kinderschutz in Deutschland im Jahr 2005 gesetzlich neu normiert. Mit dem Bundeskinderschutzgesetz (2012) und dem Kinder- und Jugendstärkungsgesetz (2021) wurden weitere rechtliche Grundlagen geschaffen, um den Schutz von Kindern und Jugendlichen zu verbessern. Insbesondere im Handlungsfeld der Kinderund Jugendhilfe haben sich die Anforderungen und die Aufgabenstellungen von den frühen Hilfen als präventive Unterstützungsangebote bis hin zum Schutzauftrag beim Verdacht auf eine Kindeswohlgefährdung sowohl qualitativ als auch quantitativ stark erhöht. Die Arbeit im Kinderschutz erfordert ein kompetentes, sicheres und überlegtes Handeln in der Fallarbeit, darüber hinaus geeignete Strukturen und Verfahren innerhalb der Organisation und eine kooperative Gestaltung kommunaler Kinderschutzsysteme. In dem Kurs steht neben der Vermittlung umfangreichen Grundlagenwissens das konkrete Handlungswissen zur Ausgestaltung der sozialpädagogischen Einschätzungs-, Beratungs-, Hilfeund Unterstützungsprozesse im Fokus.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 163,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Kinderschutz bei Kindesmisshandlung und -vernachlässigung",
+        "courseFact": "sa.sem4.c5",
+        "description": "Mit der Einführung des § 8a SGB VIII wurde der Kinderschutz in Deutschland im Jahr 2005 gesetzlich neu normiert. Mit dem Bundeskinderschutzgesetz (2012) und dem Kinder- und Jugendstärkungsgesetz (2021) wurden weitere rechtliche Grundlagen geschaffen, um den Schutz von Kindern und Jugendlichen zu verbessern. Insbesondere im Handlungsfeld der Kinderund Jugendhilfe haben sich die Anforderungen und die Aufgabenstellungen von den frühen Hilfen als präventive Unterstützungsangebote bis hin zum Schutzauftrag beim Verdacht auf eine Kindeswohlgefährdung sowohl qualitativ als auch quantitativ stark erhöht. Die Arbeit im Kinderschutz erfordert ein kompetentes, sicheres und überlegtes Handeln in der Fallarbeit, darüber hinaus geeignete Strukturen und Verfahren innerhalb der Organisation und eine kooperative Gestaltung kommunaler Kinderschutzsysteme. In dem Kurs steht neben der Vermittlung umfangreichen Grundlagenwissens das konkrete Handlungswissen zur Ausgestaltung der sozialpädagogischen Einschätzungs-, Beratungs-, Hilfeund Unterstützungsprozesse im Fokus."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsasrsa01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Spezielle Rechtsbezüge der Sozialen Arbeit",
+      "source": {
+        "excerpt": "Der Kurs ermöglicht es den Studierenden, die Bedeutung rechtlicher Zusammenhänge im Kontext Sozialer Arbeit zu verstehen. Der Kurs vermittelt grundlegende Kenntnisse über die Rechtsordnung der Bundesrepublik Deutschland und ausgewählter Rechtsgebiete mit besonderer Bedeutung für die Soziale Arbeit (insbesondere aus dem Verfassungs- und Völkerrecht, Zivil- und Strafrecht). Der kursorische Überblick zielt vor allem darauf ab, dass die Studierenden grundlegende rechtliche Bezüge ihres eigenen beruflichen Handelns sowie im Handeln der Adressat/innen Sozialer Arbeit erkennen können.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 544,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Spezielle Rechtsbezüge der Sozialen Arbeit",
+        "courseFact": "sa.sem5.c3",
+        "description": "Der Kurs ermöglicht es den Studierenden, die Bedeutung rechtlicher Zusammenhänge im Kontext Sozialer Arbeit zu verstehen. Der Kurs vermittelt grundlegende Kenntnisse über die Rechtsordnung der Bundesrepublik Deutschland und ausgewählter Rechtsgebiete mit besonderer Bedeutung für die Soziale Arbeit (insbesondere aus dem Verfassungs- und Völkerrecht, Zivil- und Strafrecht). Der kursorische Überblick zielt vor allem darauf ab, dass die Studierenden grundlegende rechtliche Bezüge ihres eigenen beruflichen Handelns sowie im Handeln der Adressat/innen Sozialer Arbeit erkennen können."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbpgqnfm01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Quantitative Forschungsmethoden",
+      "source": {
+        "excerpt": "In diesem Kurs werden Schritte des quantitativen Forschungsprozesses ausgehend von der Betrachtung des historischen Kontextes beleuchtet. Hierbei stehen Ethikstandards, Merkmale und Gütekriterien quantitativer Forschung im Vordergrund. Vermittelt wird, wie ausgehend von einer spezifischen Idee ein konkretes Forschungsvorhaben unter Einbindung ausgewählter Methoden zu realisieren ist. Aufbauend auf diesem Wissen folgt eine Diskussion wichtiger Eckpunkte zur quantitativen Datenaufbereitung und Datenauswertung unter Nutzung von Statistiksoftware. Hierzu ist eine intensive Auseinandersetzung mit Grundlagen der deskriptiven Statistik und Inferenzstatistik notwendig, um schließlich selbstständig Hypothesentests durchführen zu können. Am Ende des Kurses werden Möglichkeiten zum fortführenden Ausbau der eigenen Methodenkompetenz aufgezeigt. Zudem wird ein Forschungsprojekt mithilfe der im Kurs vermittelten Kenntnisse exemplarisch geplant.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 551,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Quantitative Forschungsmethoden",
+        "courseFact": "sa.sem5.c4",
+        "description": "In diesem Kurs werden Schritte des quantitativen Forschungsprozesses ausgehend von der Betrachtung des historischen Kontextes beleuchtet. Hierbei stehen Ethikstandards, Merkmale und Gütekriterien quantitativer Forschung im Vordergrund. Vermittelt wird, wie ausgehend von einer spezifischen Idee ein konkretes Forschungsvorhaben unter Einbindung ausgewählter Methoden zu realisieren ist. Aufbauend auf diesem Wissen folgt eine Diskussion wichtiger Eckpunkte zur quantitativen Datenaufbereitung und Datenauswertung unter Nutzung von Statistiksoftware. Hierzu ist eine intensive Auseinandersetzung mit Grundlagen der deskriptiven Statistik und Inferenzstatistik notwendig, um schließlich selbstständig Hypothesentests durchführen zu können. Am Ende des Kurses werden Möglichkeiten zum fortführenden Ausbau der eigenen Methodenkompetenz aufgezeigt. Zudem wird ein Forschungsprojekt mithilfe der im Kurs vermittelten Kenntnisse exemplarisch geplant."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsagsa01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Gesundheitsorientierte Soziale Arbeit",
+      "source": {
+        "excerpt": "Im Kurs steht die zentrale Bedeutung von Gesundheitsthemen in der Sozialen Arbeit im Fokus. Die Studierenden lernen historische Zusammenhänge von Sozialer Arbeit und Gesundheit sowie grundlegende Strukturen des Gesundheitssystems Deutschlands kennen. Sie setzen sich mit verschiedenen Gesundheitsbegriffen und -debatten auseinander und lernen, wie soziale Ungleichheit die Gesundheitschancen beeinflusst. Im Kurs werden die Spezifika der Sozialen Arbeit als allgemeine, spezifische Gesundheitsarbeit bzw. Klinische Sozialarbeit in verschiedenen Settings und Handlungsfeldern untersucht und in Relation zu denen anderer Disziplinen, wie Medizin, Psychologie und Pflege gestellt. Dies umfasst sowohl gesundheitsbezogene Aufgaben in eigenständig sozialarbeiterischen Handlungsfeldern als auch sozialarbeiterische Tätigkeiten im Gesundheitswesen sowie Themen von übergreifender Bedeutung wie beispielsweise Abhängigkeit/Sucht oder Gewalt. Dabei sollen aktuelle Kontroversen um den Begriff \"Gesundheit\" (etwa anlässlich der Ottawa-Charta der WHO) und gesellschaftliche Entwicklungen (z.B. Zunahme von psychiatrischen Diagnosen) in ihren Konsequenzen für die Soziale Arbeit kritisch beleuchtet werden. Zudem werden spezifische Aufgaben, Kompetenzanforderungen und Handlungskonzepte der gesundheitsorientierten Sozialen Arbeit vorgestellt und diskutiert. Ferner werden Determinanten der Gesundheit und deren intersektionale Bezüge mit hoher Praxisrelevanz vermittelt (z.B. Flucht und Migration, Gender und Geschlecht, soziale Unterstützung, häusliche Gewalt und Vernachlässigung, Behinderung, soziale Ungleichheit und intersektionale Perspektiven).",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 1003,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Gesundheitsorientierte Soziale Arbeit",
+        "courseFact": "sa.sem6.c2",
+        "description": "Im Kurs steht die zentrale Bedeutung von Gesundheitsthemen in der Sozialen Arbeit im Fokus. Die Studierenden lernen historische Zusammenhänge von Sozialer Arbeit und Gesundheit sowie grundlegende Strukturen des Gesundheitssystems Deutschlands kennen. Sie setzen sich mit verschiedenen Gesundheitsbegriffen und -debatten auseinander und lernen, wie soziale Ungleichheit die Gesundheitschancen beeinflusst. Im Kurs werden die Spezifika der Sozialen Arbeit als allgemeine, spezifische Gesundheitsarbeit bzw. Klinische Sozialarbeit in verschiedenen Settings und Handlungsfeldern untersucht und in Relation zu denen anderer Disziplinen, wie Medizin, Psychologie und Pflege gestellt. Dies umfasst sowohl gesundheitsbezogene Aufgaben in eigenständig sozialarbeiterischen Handlungsfeldern als auch sozialarbeiterische Tätigkeiten im Gesundheitswesen sowie Themen von übergreifender Bedeutung wie beispielsweise Abhängigkeit/Sucht oder Gewalt. Dabei sollen aktuelle Kontroversen um den Begriff \"Gesundheit\" (etwa anlässlich der Ottawa-Charta der WHO) und gesellschaftliche Entwicklungen (z.B. Zunahme von psychiatrischen Diagnosen) in ihren Konsequenzen für die Soziale Arbeit kritisch beleuchtet werden. Zudem werden spezifische Aufgaben, Kompetenzanforderungen und Handlungskonzepte der gesundheitsorientierten Sozialen Arbeit vorgestellt und diskutiert. Ferner werden Determinanten der Gesundheit und deren intersektionale Bezüge mit hoher Praxisrelevanz vermittelt (z.B. Flucht und Migration, Gender und Geschlecht, soziale Unterstützung, häusliche Gewalt und Vernachlässigung, Behinderung, soziale Ungleichheit und intersektionale Perspektiven)."
+      }
+    },
+    {
+      "id": "sa.mhb.dlbsapmso01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Management sozialer Organisationen",
+      "source": {
+        "excerpt": "Der Kurs bietet eine Einführung in das Management sozialer Organisationen und soll Studierende darauf vorbereiten, Leitungs- und Managementhandeln nachzuvollziehen und kritisch zu reflektieren. Beginnend mit einem historischen Abriss, der die Transformation vom Wohlfahrtsstaat zur modernen Sozialwirtschaft nachzeichnet, werden die Studierenden in theoretische Grundlagen und aktuelle Trends der Sozialwirtschaft eingeführt. Organisationstheoretische Perspektiven bieten ein grundlegendes Verständnis der Strukturen und Dynamiken sozialer Organisationen, während praxisorientierte Management- und Führungsansätze die Studierenden auf die Herausforderungen des Sozialmanagements im Organisationsalltag vorbereiten. Im Zuge dessen lernen sie, wie gesetzliche Regelungen zu Strukturen, Finanzierung und Trägerverantwortung in der Praxis umgesetzt werden und wie das betriebswirtschaftliche Management sozialer Organisationen in Grundzügen funktioniert. Die Studierenden werden anhand von Praxisbeispielen in Grundlagen der strategischen Planung und Steuerung, des Qualitätsmanagements, des Projektmanagements, der Öffentlichkeitsarbeit sowie der modernen Führung und des Personalmanagements eingeführt. Der Kurs zielt darauf ab, die Studierenden mit den notwendigen Kenntnissen und Fähigkeiten auszustatten, um in der komplexen und sich ständig wandelnden Landschaft der Sozialwirtschaft erfolgreich zu agieren. Mit Blick auf die Zukunft wird besonderer Wert auf die Auseinandersetzung mit aktuellen Entwicklungen sowie den Umgang sozialer Organisationen hiermit im Zuge der Organisationsentwicklung gelegt.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 1010,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Projekt: Management sozialer Organisationen",
+        "courseFact": "sa.sem6.c3",
+        "description": "Der Kurs bietet eine Einführung in das Management sozialer Organisationen und soll Studierende darauf vorbereiten, Leitungs- und Managementhandeln nachzuvollziehen und kritisch zu reflektieren. Beginnend mit einem historischen Abriss, der die Transformation vom Wohlfahrtsstaat zur modernen Sozialwirtschaft nachzeichnet, werden die Studierenden in theoretische Grundlagen und aktuelle Trends der Sozialwirtschaft eingeführt. Organisationstheoretische Perspektiven bieten ein grundlegendes Verständnis der Strukturen und Dynamiken sozialer Organisationen, während praxisorientierte Management- und Führungsansätze die Studierenden auf die Herausforderungen des Sozialmanagements im Organisationsalltag vorbereiten. Im Zuge dessen lernen sie, wie gesetzliche Regelungen zu Strukturen, Finanzierung und Trägerverantwortung in der Praxis umgesetzt werden und wie das betriebswirtschaftliche Management sozialer Organisationen in Grundzügen funktioniert. Die Studierenden werden anhand von Praxisbeispielen in Grundlagen der strategischen Planung und Steuerung, des Qualitätsmanagements, des Projektmanagements, der Öffentlichkeitsarbeit sowie der modernen Führung und des Personalmanagements eingeführt. Der Kurs zielt darauf ab, die Studierenden mit den notwendigen Kenntnissen und Fähigkeiten auszustatten, um in der komplexen und sich ständig wandelnden Landschaft der Sozialwirtschaft erfolgreich zu agieren. Mit Blick auf die Zukunft wird besonderer Wert auf die Auseinandersetzung mit aktuellen Entwicklungen sowie den Umgang sozialer Organisationen hiermit im Zuge der Organisationsentwicklung gelegt."
+      }
+    },
+    {
+      "id": "sa.mhb.bbak01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Bachelorarbeit",
+      "source": {
+        "excerpt": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten.",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 1052,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "course": "Bachelorarbeit",
+        "courseFact": "sa.sem6.c4",
+        "description": "Ziel und Zweck der Bachelorarbeit ist es, die im Verlauf des Studiums erworbenen fachlichen und methodischen Kompetenzen in Form einer akademischen Abschlussarbeit mit thematischem Bezug zum Studienschwerpunkt erfolgreich anzuwenden. Inhalt der Bachelorarbeit kann eine praktisch-empirische oder aber theoretisch-wissenschaftliche Problemstellung sein. Studierende sollen unter Beweis stellen, dass sie eigenständig unter fachlich-methodischer Anleitung eines akademischen Betreuers eine ausgewählte Problemstellung mit wissenschaftlichen Methoden analysieren, kritisch bewerten und Lösungsvorschläge erarbeiten können. Das von dem Studierenden zu wählende Thema aus dem jeweiligen Studienschwerpunkt soll nicht nur die erworbenen wissenschaftlichen Kompetenzen unter Beweis stellen, sondern auch das akademische Wissen des Studierenden vertiefen und abrunden, um seine Berufsfähigkeiten und -fertigkeiten optimal auf die Bedürfnissen des zukünftigen Tätigkeitsfeldes auszurichten."
+      }
+    },
+    {
+      "id": "sa.mhb.workload",
+      "kind": "structured",
+      "label": "Arbeitsaufwand je Modul laut Modulhandbuch",
+      "source": {
+        "excerpt": "ECTS- Credits 5 Zeitaufwand Studierende 150 h",
+        "fetchedAt": "2026-12-14T18:02:25.477Z",
+        "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+        "page": 18,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+      },
+      "value": {
+        "ects": 5,
+        "hours": 150
+      }
+    }
+  ],
+  "programme": "soziale-arbeit"
+}

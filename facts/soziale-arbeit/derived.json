@@ -1,0 +1,63 @@
+{
+  "conflicts": [],
+  "facts": [
+    {
+      "derivedFrom": [
+        "sa.fee.36",
+        "sa.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "sa.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    {
+      "derivedFrom": [
+        "sa.fee.48",
+        "sa.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "sa.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    {
+      "derivedFrom": [
+        "sa.fee.72",
+        "sa.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "sa.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    {
+      "derivedFrom": [
+        "sa.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "sa.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    }
+  ],
+  "programme": "soziale-arbeit"
+}

@@ -1,0 +1,47 @@
+{
+  "block": "was-du-lernst",
+  "briefHash": "c478c8d17fd79ba3",
+  "sentences": [
+    {
+      "text": "Du lernst psychologische Grundlagen, Statistik, Diagnostik und empirische Forschung kennen; im Mittelpunkt stehen wissenschaftliches Arbeiten und Forschen, denn Psychologie ist eine empirische Wissenschaft.",
+      "facts": [
+        "psy.txt.faq-inhalte",
+        "psy.txt.empirische-wissenschaft"
+      ]
+    },
+    {
+      "text": "Du kannst an psychologischen Experimenten teilnehmen und selbst welche durchführen.",
+      "facts": [
+        "psy.txt.experimente"
+      ]
+    },
+    {
+      "text": "Im fünften Semester findet das Seminar »Experimentelle Forschung« teilweise als Präsenzveranstaltung in einer PC-Labor-Umgebung statt.",
+      "facts": [
+        "psy.txt.praesenzseminar"
+      ]
+    },
+    {
+      "text": "Außerdem absolvierst Du ein Praxisprojekt im Umfang von 300 Stunden; starten kannst Du es, wenn Du das Modul »Einführung in die sozialwissenschaftliche Statistik« abgeschlossen hast.",
+      "facts": [
+        "psy.txt.praxisprojekt",
+        "psy.txt.praxisprojekt-voraussetzung"
+      ]
+    },
+    {
+      "text": "In den Wahlpflichtbereichen A, B und C wählst Du jeweils Module im Umfang von 10 ECTS-Punkten und kannst so Dein Profil schärfen.",
+      "facts": [
+        "psy.wpf.a",
+        "psy.wpf.b",
+        "psy.wpf.c",
+        "psy.txt.faq-inhalte"
+      ]
+    },
+    {
+      "text": "Spezialisieren kannst Du Dich zum Beispiel in Personalentwicklung und KI, Kriminalpsychologie, Kinder- und Jugendpsychologie oder Sportpsychologie.",
+      "facts": [
+        "psy.txt.spezialisierungen"
+      ]
+    }
+  ]
+}

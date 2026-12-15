@@ -1,0 +1,9 @@
+{
+  "block": "flexibilitaet",
+  "verdicts": [
+    { "sentenceHash": "50d9d70684a60fa3", "factsHash": "5ace651679305756", "verdict": "supported", "reason": "Vollzeit 36 Monate/ca. 40 h, Teilzeit I 48/ca. 30 h, Teilzeit II 72/ca. 20 h – alle Zahlen stimmen mit den Zeitmodell-Fakten." },
+    { "sentenceHash": "7fb688139049b8a4", "factsHash": "2927616fa52afb22", "verdict": "supported", "reason": "Wechsel zwischen den drei Zeitmodellen steht wörtlich in gl.txt.zeitmodelle-wechseln." },
+    { "sentenceHash": "adde6113e5ccc7f3", "factsHash": "4eaee753b4191825", "verdict": "supported", "reason": "Interaktive Online-Lehrveranstaltungen und Prüfungen online oder am nächsten Prüfungszentrum – in gm.txt.studienformat." },
+    { "sentenceHash": "83d3e694acca4006", "factsHash": "159d44b189d1319a", "verdict": "supported", "reason": "Kostenlose Verlängerung um bis zu 12 Monate und keine Gebühren im Urlaubssemester – beide Fakten decken den Satz." }
+  ]
+}

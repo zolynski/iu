@@ -1,0 +1,6 @@
+{ "block": "flexibilitaet", "verdicts": [
+  { "sentenceHash": "56483b123170ec90", "factsHash": "bd6e6c7c13dd0b55", "verdict": "supported", "reason": "Alle drei Modelle mit Dauer (36/48/72) und Lernaufwand (ca. 40/30/20 Std.) stimmen mit den Fakten überein." },
+  { "sentenceHash": "7fb688139049b8a4", "factsHash": "2927616fa52afb22", "verdict": "supported", "reason": "Wörtlich gedeckt: Wechsel zwischen den drei Zeitmodellen möglich." },
+  { "sentenceHash": "1d359175738f709b", "factsHash": "c156e04a99d0f4da", "verdict": "supported", "reason": "Paraphrase: Prüfungen je nach Modul online oder am Prüfungszentrum." },
+  { "sentenceHash": "5d24958c1f2c7435", "factsHash": "77bb12916e2c9178", "verdict": "supported", "reason": "Kostenlose Verlängerung bis 12 Monate oder Urlaubssemester ohne Gebühren gedeckt; Einschränkung ab 2. Semester nur weggelassen, nicht widersprochen." }
+] }

@@ -1,0 +1,82 @@
+{
+  "sources/soziale-arbeit/images/career.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:28.708Z",
+    "file": "sources/soziale-arbeit/images/career.jpg",
+    "sha256Received": "de7b531c90c47485075fd4929df13e3b8a145aed88d434b961fc6bb4c2c49001",
+    "sha256Stored": "de7b531c90c47485075fd4929df13e3b8a145aed88d434b961fc6bb4c2c49001",
+    "url": "https://res.cloudinary.com/iubh/image/upload/v1623069495/04%20-%20Karriere/Bachelor/Soziale%20Arbeit/2106_ba_soziale_arbeit_karriere_jugendsozialarbeit.jpg"
+  },
+  "sources/soziale-arbeit/images/hero.webp": {
+    "contentType": "image/webp",
+    "fetchedAt": "2026-12-14T18:02:27.109Z",
+    "file": "sources/soziale-arbeit/images/hero.webp",
+    "sha256Received": "4c0dad514060224473c9232cd94a635a47ff264f6bc3f903d22171549f715acf",
+    "sha256Stored": "4c0dad514060224473c9232cd94a635a47ff264f6bc3f903d22171549f715acf",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1770911412/2601-Web-Medium-Hero-Bachelor-Soziale-Arbeit_tuxal3.webp"
+  },
+  "sources/soziale-arbeit/pages/duales-mystudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:24.807Z",
+    "file": "sources/soziale-arbeit/pages/duales-mystudium.html",
+    "sha256Received": "1b3160f5f146658ec9f2fdfc0b9a9b4ff017342551569ec004008503046d1158",
+    "sha256Stored": "9a57e07bad8bdcf206c273d53b60c056e9615a7a99a06b629758d3c34591ee68",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/dms/"
+  },
+  "sources/soziale-arbeit/pages/duales-mystudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:24.807Z",
+    "file": "sources/soziale-arbeit/pages/duales-mystudium.json",
+    "sha256Received": "1b3160f5f146658ec9f2fdfc0b9a9b4ff017342551569ec004008503046d1158",
+    "sha256Stored": "1ec853e0c039a4e153180c36e0e61e4cef0874fd472a18858e243184c4d709af",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/dms/"
+  },
+  "sources/soziale-arbeit/pages/duales-studium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:24.552Z",
+    "file": "sources/soziale-arbeit/pages/duales-studium.html",
+    "sha256Received": "b1512ee1aa5777e87b64f758fb1ee6cc4ee8d3499a5f2e254153e77b118f39f6",
+    "sha256Stored": "9213be072a6349168bb4b1b735832bb19b08f7007263dec3da0eb98a117970e0",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/ds/"
+  },
+  "sources/soziale-arbeit/pages/duales-studium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:24.552Z",
+    "file": "sources/soziale-arbeit/pages/duales-studium.json",
+    "sha256Received": "b1512ee1aa5777e87b64f758fb1ee6cc4ee8d3499a5f2e254153e77b118f39f6",
+    "sha256Stored": "a53c6d8ce06a1d14a44d333f51e8499bbf43a9147f801893917aa3f89e1c4ddb",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/duales-studium/ds/"
+  },
+  "sources/soziale-arbeit/pages/fernstudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:24.281Z",
+    "file": "sources/soziale-arbeit/pages/fernstudium.html",
+    "sha256Received": "525c09fa5e97180cfe4a984ac6525c12e045d826ec201576255d32dead1c8766",
+    "sha256Stored": "af30de136c16a5f7774d4f3b4c28091e109835f75a3add8669e196d29fd00b1d",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+  },
+  "sources/soziale-arbeit/pages/fernstudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:24.281Z",
+    "file": "sources/soziale-arbeit/pages/fernstudium.json",
+    "sha256Received": "525c09fa5e97180cfe4a984ac6525c12e045d826ec201576255d32dead1c8766",
+    "sha256Stored": "d36ce31c573b9820e10a01c5897035635430cc410fd23577387fe483831357a8",
+    "url": "https://www.iu.de/bachelor/soziale-arbeit/fernstudium/"
+  },
+  "sources/soziale-arbeit/pdfs/modulhandbuch.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:25.477Z",
+    "file": "sources/soziale-arbeit/pdfs/modulhandbuch.pdf",
+    "sha256Received": "c19085c9fcdea3447f04df7b0750cabac6969f05c782175fd9400e396136e9a9",
+    "sha256Stored": "c19085c9fcdea3447f04df7b0750cabac6969f05c782175fd9400e396136e9a9",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1759219081/ba_soziale-arbeit_fs-basa-03_de_oqq2oa.pdf"
+  },
+  "sources/soziale-arbeit/pdfs/studienablaufplan.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:24.891Z",
+    "file": "sources/soziale-arbeit/pdfs/studienablaufplan.pdf",
+    "sha256Received": "f3a4928847a89a006e6a51a8ed7af5ba313d47020d6b2db585dc7bf169f82b5f",
+    "sha256Stored": "f3a4928847a89a006e6a51a8ed7af5ba313d47020d6b2db585dc7bf169f82b5f",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1762346051/sap_ba_soziale-arbeit_180_FS-BASA-03_de_fs_dc1mi4.pdf"
+  }
+}

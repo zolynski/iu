@@ -1,0 +1,11 @@
+{
+  "block": "start",
+  "verdicts": [
+    {
+      "sentenceHash": "81da5927d76a231b",
+      "factsHash": "fcf5c5e1179a9270",
+      "verdict": "supported",
+      "reason": "Fakt: heute starten oder Starttermin flexibel wählen."
+    }
+  ]
+}

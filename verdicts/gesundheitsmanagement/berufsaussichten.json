@@ -1,0 +1,9 @@
+{
+  "block": "berufsaussichten",
+  "verdicts": [
+    { "sentenceHash": "b68a09d97027b6e5", "factsHash": "7b7a62b63f8cf36e", "verdict": "supported", "reason": "Fact lists vielfältige Berufsfelder from Verwaltung via Beratung to Qualitätsmanagement." },
+    { "sentenceHash": "e31a60fb92184281", "factsHash": "df5bdfc36b031e72", "verdict": "supported", "reason": "Collect Kennzahlen, derive recommendations, help steer hospital management; matches the fact (sentence is softer than \"maßgeblich\")." },
+    { "sentenceHash": "5716462a3d42a437", "factsHash": "733ee9b47313cc4a", "verdict": "supported", "reason": "Role title includes Ärzte-/Pflegekammern and Sozial-/Gesundheitsämter; new ideas and implementing legal changes are stated." },
+    { "sentenceHash": "e61b5ac4f688482c", "factsHash": "992d466b90d24877", "verdict": "supported", "reason": "Ambulante/stationäre Pflege, gesetzliche Expertise and organisatorisches Geschick for smooth processes, as stated." }
+  ]
+}

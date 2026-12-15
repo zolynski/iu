@@ -1,0 +1,10 @@
+{
+  "block": "zulassung",
+  "verdicts": [
+    { "sentenceHash": "c93ee80eab85cbb2", "factsHash": "bbb8754b88f9a242", "verdict": "supported", "reason": "Direkter Einstieg mit allgemeiner/fachgebundener Hochschulreife oder Fachhochschulreife steht als Grundregel im Fakt; Sonderfälle sind weggelassen, nicht widersprochen." },
+    { "sentenceHash": "bed28a929e0eb446", "factsHash": "f76ef326a39f8712", "verdict": "supported", "reason": "Die drei Wege ohne Abitur inkl. 2 Jahre Ausbildung und 3 Jahre Vollzeit-Berufserfahrung stimmen mit dem Fakt überein." },
+    { "sentenceHash": "13d6ee89bbfed099", "factsHash": "8eb9c46e676fba3e", "verdict": "supported", "reason": "Fakt sagt 'ohne NC'." },
+    { "sentenceHash": "e17952b07fcfeaa3", "factsHash": "f6218e5b0a915c54", "verdict": "supported", "reason": "Unverbindliche Online-Prüfung vor der Bewerbung für die genannten Vorleistungen steht im Fakt." },
+    { "sentenceHash": "db291b56f6e3342c", "factsHash": "5bd588e2f11f0efe", "verdict": "supported", "reason": "30 Euro je ECTS-Punkt und keine Kostenreduktion nach Ende des Probemonats stehen in den Fakten." }
+  ]
+}

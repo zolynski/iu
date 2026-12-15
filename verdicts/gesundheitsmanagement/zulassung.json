@@ -1,0 +1,10 @@
+{
+  "block": "zulassung",
+  "verdicts": [
+    { "sentenceHash": "f7a3141fe6a3d47f", "factsHash": "9264103f24e3b920", "verdict": "supported", "reason": "Fact: with allgemeine/fachgebundene Hochschulreife or Fachhochschulreife you can enter directly; special cases are omitted, not contradicted." },
+    { "sentenceHash": "9ba373b285e0ceb7", "factsHash": "5767bd1683e0a223", "verdict": "supported", "reason": "Meisterbrief, Aufstiegsfortbildung, or min. 2-year recognised German training plus min. 3 years full-time experience, as listed." },
+    { "sentenceHash": "1df34656da06915b", "factsHash": "42282b0e85fe7543", "verdict": "supported", "reason": "Fact: \"ganz ohne NC\"." },
+    { "sentenceHash": "ce11288ddddff914", "factsHash": "14c9ba2d60a685ab", "verdict": "supported", "reason": "74 ECTS with Abitur / 64 without for Kaufmann:frau im Gesundheitswesen (IHK); other trainings can also be credited per the second fact." },
+    { "sentenceHash": "d1ec35027bb9b7c5", "factsHash": "b5190ac039c6af47", "verdict": "supported", "reason": "Application is unverbindlich and online, best submitted before the end of the Probemonat." }
+  ]
+}

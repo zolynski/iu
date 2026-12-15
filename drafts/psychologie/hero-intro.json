@@ -1,0 +1,26 @@
+{
+  "block": "hero-intro",
+  "briefHash": "ab8381510d0c027e",
+  "sentences": [
+    {
+      "text": "Im Fernstudium Psychologie bekommst Du wissenschaftlich fundierte Einblicke in die menschliche Psyche und ihre Bedeutung für nahezu alle Lebensbereiche.",
+      "facts": [
+        "psy.txt.einblick-psyche"
+      ]
+    },
+    {
+      "text": "Du schließt mit dem Bachelor of Science (B.Sc.) ab und sammelst in 6 Semestern 180 ECTS-Punkte.",
+      "facts": [
+        "psy.degree",
+        "psy.semesters",
+        "psy.ects"
+      ]
+    },
+    {
+      "text": "Der Studiengang orientiert sich an den Richtlinien der Deutschen Gesellschaft für Psychologie (DGPs) und ist vom Berufsverband Deutscher Psychologinnen und Psychologen (BDP) anerkannt.",
+      "facts": [
+        "psy.txt.dgps-bdp"
+      ]
+    }
+  ]
+}

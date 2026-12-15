@@ -1,0 +1,18 @@
+{
+  "block": "faq-2",
+  "briefHash": "974d1e9ed7027af6",
+  "sentences": [
+    {
+      "text": "Du arbeitest mit digitalen Lernmaterialien, psychologischen Experimenten, empirischen Aufgaben und einem verpflichtenden Praxisprojekt.",
+      "facts": [
+        "psy.txt.faq-arbeitsweise"
+      ]
+    },
+    {
+      "text": "Deine Lernzeiten planst Du flexibel und passend zu Deinem Alltag.",
+      "facts": [
+        "psy.txt.faq-lernzeiten"
+      ]
+    }
+  ]
+}

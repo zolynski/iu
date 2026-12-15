@@ -1,0 +1,33 @@
+{
+  "block": "berufsaussichten",
+  "briefHash": "647e57d94072be1d",
+  "sentences": [
+    {
+      "text": "Nach Deinem Abschluss kannst Du je nach Spezialisierung in allen Branchen und in Unternehmen jeder Größe in unterschiedlichsten Positionen arbeiten.",
+      "facts": [
+        "bwl.txt.vielseitig-einsetzbar"
+      ]
+    },
+    {
+      "text": "Als Assistenz der Geschäftsleitung unterstützt Du die Geschäftsführung bei strategischen Fragen und erstellst Analysen und Entscheidungsvorlagen.",
+      "facts": [
+        "bwl.career.1",
+        "bwl.txt.assistenz-gl"
+      ]
+    },
+    {
+      "text": "Als Unternehmensgründer:in setzt Du Deine eigene Geschäftsidee um und trägst die Verantwortung für alle Prozesse und Entscheidungen.",
+      "facts": [
+        "bwl.career.2",
+        "bwl.txt.gruender"
+      ]
+    },
+    {
+      "text": "Als Projektmitarbeiter:in behältst Du Kosten, Termine und Ziele Deines Projekts im Blick und steuerst die Projektaktivitäten.",
+      "facts": [
+        "bwl.career.3",
+        "bwl.txt.projektmitarbeit"
+      ]
+    }
+  ]
+}

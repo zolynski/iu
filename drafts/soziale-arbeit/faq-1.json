@@ -1,0 +1,18 @@
+{
+  "block": "faq-1",
+  "briefHash": "d369bf9905d6b672",
+  "sentences": [
+    {
+      "text": "Ja, Du studierst online und greifst über den Online-Campus auf Lernmaterialien, Lehrveranstaltungen und digitale Services zu.",
+      "facts": [
+        "sa.txt.faq-online"
+      ]
+    },
+    {
+      "text": "Prüfungen legst Du je nach Modul online oder an einem Prüfungszentrum ab.",
+      "facts": [
+        "sa.txt.faq-pruefungsorte"
+      ]
+    }
+  ]
+}

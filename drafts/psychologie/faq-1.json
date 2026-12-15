@@ -1,0 +1,24 @@
+{
+  "block": "faq-1",
+  "briefHash": "f54a93b8fb489627",
+  "sentences": [
+    {
+      "text": "Ja, Du studierst online und greifst über den Online-Campus auf Lernmaterialien, Lehrveranstaltungen und digitale Services zu.",
+      "facts": [
+        "psy.txt.faq-online"
+      ]
+    },
+    {
+      "text": "Prüfungen legst Du je nach Modul online oder an einem Prüfungszentrum ab.",
+      "facts": [
+        "psy.txt.faq-pruefungsorte"
+      ]
+    },
+    {
+      "text": "Verpflichtend sind ein Praxisprojekt und ein Seminar mit Präsenzanteilen.",
+      "facts": [
+        "psy.txt.faq-praesenzanteile"
+      ]
+    }
+  ]
+}

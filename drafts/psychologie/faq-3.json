@@ -1,0 +1,12 @@
+{
+  "block": "faq-3",
+  "briefHash": "a0871acfe575c2bd",
+  "sentences": [
+    {
+      "text": "Du lernst psychologische Grundlagen, Statistik, Diagnostik und empirische Forschung kennen und schärfst Dein Profil mit Wahlpflichtmodulen.",
+      "facts": [
+        "psy.txt.faq-inhalte"
+      ]
+    }
+  ]
+}

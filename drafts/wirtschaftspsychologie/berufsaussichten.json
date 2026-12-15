@@ -1,0 +1,33 @@
+{
+  "block": "berufsaussichten",
+  "briefHash": "760a37fce2fd8b33",
+  "sentences": [
+    {
+      "text": "Nach Deinem Abschluss warten vielfältige Aufgaben an der Schnittstelle zwischen Mensch und Unternehmen auf Dich.",
+      "facts": [
+        "wipsy.txt.aufgaben"
+      ]
+    },
+    {
+      "text": "Als Personalberater:in unterstützt Du Unternehmen bei der Suche und Auswahl neuer Mitarbeitender und prüfst mit eignungsdiagnostischen Verfahren, ob Kandidat:innen und Unternehmen zueinander passen.",
+      "facts": [
+        "wipsy.career.1",
+        "wipsy.txt.personalberatung"
+      ]
+    },
+    {
+      "text": "Als Junior Consultant Organisationsentwicklung hilfst Du Unternehmen, Arbeitsprozesse, Zusammenarbeit und Mitarbeiterzufriedenheit zu verbessern, und begleitest Veränderungsprozesse.",
+      "facts": [
+        "wipsy.career.2",
+        "wipsy.txt.organisationsentwicklung"
+      ]
+    },
+    {
+      "text": "Als People & Culture Manager:in förderst Du eine positive Arbeitskultur und entwickelst Mitarbeitende gezielt weiter.",
+      "facts": [
+        "wipsy.career.3",
+        "wipsy.txt.people-culture"
+      ]
+    }
+  ]
+}

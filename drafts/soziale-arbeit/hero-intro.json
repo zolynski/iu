@@ -1,0 +1,20 @@
+{
+  "block": "hero-intro",
+  "briefHash": "ad595f0c738b65d8",
+  "sentences": [
+    {
+      "text": "Im Fernstudium Soziale Arbeit lernst Du Theorien, Konzepte und Methoden der Sozialen Arbeit kennen, dazu ihre Bezugswissenschaften Pädagogik, Psychologie, Soziologie und Recht.",
+      "facts": [
+        "sa.txt.fachwissen"
+      ]
+    },
+    {
+      "text": "Du schließt mit dem Bachelor of Arts (B.A.) ab und sammelst in 6 Semestern 180 ECTS-Punkte.",
+      "facts": [
+        "sa.degree",
+        "sa.semesters",
+        "sa.ects"
+      ]
+    }
+  ]
+}

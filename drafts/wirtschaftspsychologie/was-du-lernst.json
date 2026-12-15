@@ -1,0 +1,42 @@
+{
+  "block": "was-du-lernst",
+  "briefHash": "e15ef7353f06eff1",
+  "sentences": [
+    {
+      "text": "Du startest mit Grundlagen aus Psychologie und Wirtschaft; danach geht es um Wirtschaftspsychologie mit Themen wie Personalwesen, psychologischer Diagnostik und Konfliktmanagement.",
+      "facts": [
+        "wipsy.txt.aufbau"
+      ]
+    },
+    {
+      "text": "In praxisnahen Projekten beschäftigst Du Dich zum Beispiel mit dem Zusammenspiel von KI und Psychologie oder der Erhebung und Analyse quantitativer Daten.",
+      "facts": [
+        "wipsy.txt.projekte"
+      ]
+    },
+    {
+      "text": "Du lernst, psychologische Erkenntnisse in der unternehmerischen Praxis anzuwenden.",
+      "facts": [
+        "wipsy.txt.anwenden"
+      ]
+    },
+    {
+      "text": "Vertiefen kannst Du Dich zum Beispiel in Führung und Karriereplanung, Psychologie der Personalauswahl und -analyse, Organisationsentwicklung und Digitaler Wandel, Psychologie der Kaufentscheidung sowie Coaching und Personalentwicklung.",
+      "facts": [
+        "wipsy.txt.vertiefungen"
+      ]
+    },
+    {
+      "text": "In den Wahlpflichtbereichen A und B wählst Du jeweils zwei Wahlpflichtmodule.",
+      "facts": [
+        "wipsy.txt.wahlpflicht-ab"
+      ]
+    },
+    {
+      "text": "Im ersten Semester entscheidest Du Dich zwischen einem integrierten Praktikum und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "facts": [
+        "wipsy.txt.praktikum-30-ects"
+      ]
+    }
+  ]
+}

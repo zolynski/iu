@@ -1,0 +1,11 @@
+{
+  "block": "was-du-lernst",
+  "verdicts": [
+    { "sentenceHash": "4af4a88517636509", "factsHash": "3d5e6e90d6b3af9d", "verdict": "supported", "reason": "Topics come from psy.txt.faq-inhalte; 'im Mittelpunkt' paraphrases 'im Vordergrund' with the same empirical-science reason." },
+    { "sentenceHash": "78a0e96278a412f3", "factsHash": "eec1c7737734f692", "verdict": "supported", "reason": "Matches the fact." },
+    { "sentenceHash": "3b24fd00f58fe38f", "factsHash": "229a11d8127eddf7", "verdict": "supported", "reason": "Semester, seminar name, partial in-person format and PC lab all stated." },
+    { "sentenceHash": "6fee5fbd1e559613", "factsHash": "6e66bff31b848e35", "verdict": "supported", "reason": "300 h Praxisprojekt and the statistics-module start condition are both stated." },
+    { "sentenceHash": "eda895907e6d80e7", "factsHash": "56c390bc7051c8d6", "verdict": "supported", "reason": "Each of A, B, C requires 10 ECTS to be chosen; profile sharpening via Wahlpflichtmodule is stated in psy.txt.faq-inhalte." },
+    { "sentenceHash": "3de62d9dc7ce50f0", "factsHash": "514fa9a702b2df8e", "verdict": "supported", "reason": "Same four example specialisations as the fact, without tying them to a Wahlpflichtbereich." }
+  ]
+}

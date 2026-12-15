@@ -1,0 +1,14 @@
+{
+  "block": "teilzeit-hero",
+  "briefHash": "b02b5606c091e411",
+  "sentences": [
+    {
+      "text": "Du kannst Betriebswirtschaftslehre auch in Teilzeit studieren, in 48 oder 72 Monaten, mit Online-Prüfungen, die 24/7 möglich sind.",
+      "facts": [
+        "bwl.timemodel.48",
+        "bwl.timemodel.72",
+        "bwl.txt.zeit-ortsunabhaengig"
+      ]
+    }
+  ]
+}

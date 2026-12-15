@@ -1,0 +1,38 @@
+{
+  "block": "berufsaussichten",
+  "briefHash": "2e504c13131b5b88",
+  "sentences": [
+    {
+      "text": "Mit dem Bachelor eröffnen sich Dir Möglichkeiten zum Beispiel in der Arbeits- und Organisationspsychologie, der testpsychologischen Diagnostik oder der Forschung.",
+      "facts": [
+        "psy.txt.karriere-bereiche"
+      ]
+    },
+    {
+      "text": "Du kannst etwa als Junior Organisationsberater:in Unternehmen bei Veränderungs- und Organisationsprojekten unterstützen, als psychosoziale:r Berater:in Menschen in sozialen Einrichtungen beraten oder als Personalentwickler:in an Trainings und digitalen Lernangeboten mitwirken.",
+      "facts": [
+        "psy.career.1",
+        "psy.career.2",
+        "psy.career.3",
+        "psy.txt.organisationsberatung",
+        "psy.txt.psychosoziale-beratung",
+        "psy.txt.personalentwicklung"
+      ]
+    },
+    {
+      "text": "Wichtig: Der Bachelor führt nicht zur Approbation als Psychotherapeut:in, auch nicht mit einem entsprechenden Master danach.",
+      "facts": [
+        "psy.txt.faq-keine-approbation",
+        "psy.txt.faq-keine-approbation-master"
+      ]
+    },
+    {
+      "text": "Die geschützte Berufsbezeichnung Psycholog:in kannst Du nach dem Bachelor mit einem entsprechend ausgerichteten, konsekutiven Master erwerben; einen solchen Master bietet die IU bisher nicht an.",
+      "facts": [
+        "psy.txt.faq-berufsbezeichnung",
+        "psy.txt.psychologe-weg",
+        "psy.txt.kein-iu-master"
+      ]
+    }
+  ]
+}

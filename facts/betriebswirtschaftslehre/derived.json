@@ -1,0 +1,71 @@
+{
+  "conflicts": [
+    {
+      "detail": "\"Projekt: Megatrends im Unternehmenskontext\" (5 ECTS) is on the page but not found verbatim in the Studienablaufplan.",
+      "facts": [
+        "bwl.sem6.c1"
+      ],
+      "topic": "curriculum"
+    }
+  ],
+  "facts": [
+    {
+      "derivedFrom": [
+        "bwl.fee.36",
+        "bwl.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "bwl.fee.total.36",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Vollzeit",
+      "value": {
+        "amount": 15063,
+        "currency": "EUR",
+        "months": 36
+      }
+    },
+    {
+      "derivedFrom": [
+        "bwl.fee.48",
+        "bwl.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "bwl.fee.total.48",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit I",
+      "value": {
+        "amount": 17211,
+        "currency": "EUR",
+        "months": 48
+      }
+    },
+    {
+      "derivedFrom": [
+        "bwl.fee.72",
+        "bwl.fee.graduation"
+      ],
+      "formula": "monthlyRate × months + graduationFee",
+      "id": "bwl.fee.total.72",
+      "kind": "derived",
+      "label": "Gesamtkosten Zeitmodell Teilzeit II",
+      "value": {
+        "amount": 19347,
+        "currency": "EUR",
+        "months": 72
+      }
+    },
+    {
+      "derivedFrom": [
+        "bwl.mhb.workload"
+      ],
+      "formula": "hours / ects",
+      "id": "bwl.ects.hours",
+      "kind": "derived",
+      "label": "Arbeitsstunden je ECTS-Punkt",
+      "value": {
+        "hoursPerEcts": 30
+      }
+    }
+  ],
+  "programme": "betriebswirtschaftslehre"
+}

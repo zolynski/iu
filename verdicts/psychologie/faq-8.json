@@ -1,0 +1,8 @@
+{
+  "block": "faq-8",
+  "verdicts": [
+    { "sentenceHash": "296206f31c9e22f7", "factsHash": "2ad8a4320ffdcb52", "verdict": "supported", "reason": "Staatlich anerkannt und akkreditiert is stated." },
+    { "sentenceHash": "3cd9580163a3de75", "factsHash": "c37eb3f8eaa48f75", "verdict": "supported", "reason": "DGPs guidelines and BDP recognition are stated." },
+    { "sentenceHash": "3299e5687428925a", "factsHash": "49ead042dd2d2b1a", "verdict": "supported", "reason": "No Approbation even with a subsequent Master is stated." }
+  ]
+}

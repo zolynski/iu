@@ -1,0 +1,496 @@
+{
+  "programme": "betriebswirtschaftslehre",
+  "briefs": {
+    "s00-das-umfeld-in-dem-unternehmen-agieren-wi": {
+      "briefHash": "2373df51cff98ae4"
+    },
+    "s02-zeit-und-ortsunabhaengig-mit-24-7-online": {
+      "briefHash": "d8e5ca343bfbfcda"
+    },
+    "s03-zusammenfassung": {
+      "briefHash": "2c4f415aba4645c1"
+    },
+    "s04-bewirb-dich-jetzt-und-starte-heute-oder-": {
+      "briefHash": "b08aee94574c1bb7"
+    },
+    "s05-bei-der-entwicklung-unserer-studieninhal": {
+      "briefHash": "cfc0fe143db2722e",
+      "skipped": "module availability note; general and not a decision factor"
+    },
+    "s06-inhalte": {
+      "briefHash": "7ae18f53e030a1d9"
+    },
+    "s07-bachelor-betriebswirtschaftslehre-und-fu": {
+      "briefHash": "08fc185f307a01bc"
+    },
+    "s08-spezialisierungstracks": {
+      "briefHash": "1c5538febe5e6972"
+    },
+    "s09-wahlpflichtmodul-salesforce-platform-man": {
+      "briefHash": "ae5608936161c051"
+    },
+    "s10-syntea-ist-die-lern-ki-der-iu-von-uns-en": {
+      "briefHash": "be7a64b99a3c0150"
+    },
+    "s11-lerne-deine-studiengangsleitung-kennen": {
+      "briefHash": "1f135cd163a9f443",
+      "skipped": "only a headline introducing the programme lead"
+    },
+    "s13-nach-deinem-bwl-fernstudium-bist-du-ein-": {
+      "briefHash": "b80eb779e2789b93"
+    },
+    "s14-alle-unsere-studiengaenge-umfassen-folge": {
+      "briefHash": "eba1e8e7ad281628",
+      "skipped": "only a headline"
+    },
+    "s17-du-hast-fragen-zum-fernstudium-unsere-st": {
+      "briefHash": "b994a800aa814b68"
+    },
+    "s18-anerkennung": {
+      "briefHash": "7daa2b36a8eae3ee"
+    },
+    "s19-zulassung": {
+      "briefHash": "0191d351841e6c67"
+    },
+    "s23-diese-studiengaenge-koennten-dich-auch-i": {
+      "briefHash": "7977e7bfe532f2d6",
+      "skipped": "navigation to other programmes"
+    }
+  },
+  "facts": [
+    {
+      "id": "bwl.txt.ueberblick",
+      "kind": "agent",
+      "brief": "s00-das-umfeld-in-dem-unternehmen-agieren-wi",
+      "topic": "intro",
+      "label": "Worum es geht",
+      "value": "Der Bachelor Betriebswirtschaftslehre gibt einen zeitgemäßen Überblick über wirtschaftswissenschaftliche Zusammenhänge; man spezialisiert sich praxisnah auf einen Fachbereich nach Wahl.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Im Bachelor Betriebswirtschaftslehre erhältst Du einen zeitgemäßen Überblick über wirtschaftswissenschaftliche Zusammenhänge und spezialisierst Dich praxisnah auf einen Fachbereich Deiner Wahl."
+      }
+    },
+    {
+      "id": "bwl.txt.grundlagen-praxis",
+      "kind": "agent",
+      "brief": "s00-das-umfeld-in-dem-unternehmen-agieren-wi",
+      "topic": "content",
+      "label": "Grundlagen und Praxisbezug",
+      "value": "Das Studium verbindet eine fundierte BWL-Grundlagenausbildung mit hohem Praxisbezug und Spezialisierungen, die branchenübergreifend qualifizieren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du verbindest eine fundierte BWL-Grundlagenausbildung mit einem hohen Praxisbezug und modernen Spezialisierungen, die Dein Profil schärfen und Dich branchenübergreifend qualifizieren."
+      }
+    },
+    {
+      "id": "bwl.txt.aktuelle-themen",
+      "kind": "agent",
+      "brief": "s00-das-umfeld-in-dem-unternehmen-agieren-wi",
+      "topic": "content",
+      "label": "Aktuelle Themen",
+      "value": "Im Studium geht es auch um aktuelle Themen wie Nachhaltigkeit, Digitalisierung und Künstliche Intelligenz.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du eignest Dir ein tiefes Bewusstsein für aktuelle Themen wie Nachhaltigkeit, Digitalisierung und Künstliche Intelligenz an"
+      }
+    },
+    {
+      "id": "bwl.txt.vielseitig-einsetzbar",
+      "kind": "agent",
+      "brief": "s00-das-umfeld-in-dem-unternehmen-agieren-wi",
+      "topic": "career",
+      "label": "Vielseitig einsetzbar",
+      "value": "Nach dem Abschluss kann man je nach Präferenz und Spezialisierung in allen Branchen und in Unternehmen jeder Größe in unterschiedlichsten Positionen arbeiten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Nach Deinem Abschluss bist Du vielseitig einsetzbar und kannst - je nach persönlicher Präferenz und Spezialisierung - in allen Branchen und Unternehmen jeder Größe in den unterschiedlichsten Positionen arbeiten."
+      }
+    },
+    {
+      "id": "bwl.txt.ausbildung-50-ects",
+      "kind": "agent",
+      "brief": "s00-das-umfeld-in-dem-unternehmen-agieren-wi",
+      "topic": "recognition",
+      "label": "Kaufmännische Ausbildung",
+      "value": "Mit einer abgeschlossenen Ausbildung als Industriekaufmann:frau, Bankkaufmann:frau oder Kaufmann:frau für Büromanagement spart man mindestens 50 ECTS-Punkte.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Industriekaufmann:frau, Bankkaufmann:frau oder Kaufmann:frau für Büromanagement profitierst Du zeitlich und finanziell im Studium: Du sparst Dir mindestens 50 ECTS-Punkte."
+      }
+    },
+    {
+      "id": "bwl.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "brief": "s02-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "flexibility",
+      "label": "Zeit- und ortsunabhängig",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/0/description",
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit."
+      }
+    },
+    {
+      "id": "bwl.txt.digitaler-campus",
+      "kind": "agent",
+      "brief": "s02-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "content",
+      "label": "Digitaler Campus",
+      "value": "Gelernt wird auf einem digitalen Campus mit einer eigenen Lern-KI und multimedialen Tools.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/1/description",
+        "excerpt": "auf Deinem digitalen Campus mit Deiner eigenen Lern-KI und multimedialen Tools."
+      }
+    },
+    {
+      "id": "bwl.txt.akkreditierter-abschluss",
+      "kind": "agent",
+      "brief": "s02-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "state-recognition",
+      "label": "Akkreditierter Abschluss",
+      "value": "Der Abschluss ist akkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/2/description",
+        "excerpt": "Profitiere von einem akkreditierten Abschluss"
+      }
+    },
+    {
+      "id": "bwl.txt.studienformat",
+      "kind": "agent",
+      "brief": "s03-zusammenfassung",
+      "topic": "flexibility",
+      "label": "Studium kurz und knapp",
+      "value": "Das Studium umfasst interaktive Online-Lehrveranstaltungen, den Online-Campus und die Lern-KI Syntea; Prüfungen gibt es online oder am nächsten Prüfungszentrum.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/b18b75fb-b9e7-47d7-a710-1e26d3481f16/content/content/1/content/3/content/0/content",
+        "excerpt": "Zeit- & ortsunabhängiges Studium, Interaktive Online-Lehrveranstaltungen, Online-Campus, Lern-KI Syntea, Prüfungen online oder am nächsten Prüfungszentrum"
+      }
+    },
+    {
+      "id": "bwl.txt.start-heute",
+      "kind": "agent",
+      "brief": "s04-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "start",
+      "label": "Start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin."
+      }
+    },
+    {
+      "id": "bwl.txt.probemonat",
+      "kind": "agent",
+      "brief": "s04-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "costs",
+      "label": "Probemonat",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst."
+      }
+    },
+    {
+      "id": "bwl.txt.wissensbasis",
+      "kind": "agent",
+      "brief": "s06-inhalte",
+      "topic": "content",
+      "label": "Breite Wissensbasis",
+      "value": "Man erwirbt eine breite wirtschaftswissenschaftliche Wissensbasis und kann sich je nach Interesse praxisnah auf ein Fachgebiet fokussieren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "In Deinem Studium eignest Du Dir eine breite Wissensbasis im wirtschaftswissenschaftlichen Bereich an und hast zugleich die Chance, Dich je nach persönlichem Interesse praxisnah auf ein Fachgebiet Deiner Wahl zu fokussieren."
+      }
+    },
+    {
+      "id": "bwl.txt.zehn-spezialisierungen",
+      "kind": "agent",
+      "brief": "s06-inhalte",
+      "topic": "content",
+      "label": "10 Spezialisierungen",
+      "value": "Der Wahlpflichtbereich bietet insgesamt 10 Spezialisierungen, zum Beispiel Accounting und Controlling, Handels- und Nachhaltigkeitsmanagement, Digital Business oder Unternehmensführung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "Der umfangreiche Wahlpflichtbereich hält insgesamt 10 Spezialisierungen für Dich bereit, wie beispielsweise Accounting und Controlling, Handels- und Nachhaltigkeitsmanagement, Digital Business oder Unternehmensführung."
+      }
+    },
+    {
+      "id": "bwl.txt.modular",
+      "kind": "agent",
+      "brief": "s06-inhalte",
+      "topic": "content",
+      "label": "Modularer Aufbau",
+      "value": "Das Bachelorstudium ist modular aufgebaut: Man studiert Themengebiete, die in Module eingeteilt sind.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "Unser Bachelorstudium ist modular aufgebaut, d.h., Du studierst anhand von Themengebieten, die in sogenannte Module eingeteilt sind."
+      }
+    },
+    {
+      "id": "bwl.txt.wahlpflicht-abc",
+      "kind": "agent",
+      "brief": "s06-inhalte",
+      "topic": "content",
+      "label": "Wahlpflichtbereiche A bis C",
+      "value": "In den Wahlpflichtbereichen A, B und C wählt man jeweils zwei Wahlpflichtmodule.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "In Wahlpflichtbereich A, B und C wählst Du jeweils zwei Wahlpflichtmodule."
+      }
+    },
+    {
+      "id": "bwl.txt.wahlpflicht-d",
+      "kind": "agent",
+      "brief": "s06-inhalte",
+      "topic": "practice",
+      "label": "Praktikum oder Wahlpflichtbereich D",
+      "value": "Zu Beginn entscheidet man sich zwischen einem Praktikum bei einem Unternehmen, das mit einer Praxisreflexion abschließt, und allen Modulen des Wahlpflichtbereichs D; Mischformen sind nicht möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/0/description",
+        "excerpt": "Wahlpflichtbereich D: Entscheide Dich zu Beginn zwischen einem Praktikum bei einem Unternehmen oder Modulen des Wahlpflichtbereichs D. Das Praktikum schließt Du mit einer Praxisreflexion ab. Entscheidest Du Dich für die Module aus Wahlpflichtbereich D, müssen alle Module aus diesem Bereich absolviert werden. Mischformen zwischen Praktikum und Wahlpflichtbereich D sind nicht möglich."
+      }
+    },
+    {
+      "id": "bwl.txt.praktikum-30-ects",
+      "kind": "agent",
+      "brief": "s07-bachelor-betriebswirtschaftslehre-und-fu",
+      "topic": "practice",
+      "label": "Praktikum oder Praxismodule",
+      "value": "Im ersten Semester entscheidet man sich zwischen einem integrierten Praktikum im Handlungsfeld des Studiengangs und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/2/content/1/content/1/content",
+        "excerpt": "Bei uns hast Du die Möglichkeit, Dein Wissen in einem integrierten Praktikum im Handlungsfeld Deines Studiengangs (30 ECTS-Punkte) zu vertiefen. Alternativ kannst Du Deine Expertise in praxisnahen Modulen (30 ECTS-Punkte) ausbauen. Entscheide Dich einfach im ersten Semester für die Art von Praxisbezug, die zu Dir und Deinen Zielen passt."
+      }
+    },
+    {
+      "id": "bwl.txt.spezialisierungstracks",
+      "kind": "agent",
+      "brief": "s08-spezialisierungstracks",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/8/content/1/content/0/content/1/content",
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich."
+      }
+    },
+    {
+      "id": "bwl.txt.salesforce",
+      "kind": "agent",
+      "brief": "s09-wahlpflichtmodul-salesforce-platform-man",
+      "topic": "content",
+      "label": "Wahlpflichtmodul Salesforce",
+      "value": "Das Wahlpflichtmodul Salesforce Platform Management findet in Kooperation mit Salesforce statt und bereitet auf Zertifizierungen vor.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/9/content/1/content/1/content/1/content",
+        "excerpt": "Da das Wahlpflichtmodul in Kooperation mit Salesforce erfolgt, wirst Du im Rahmen des Moduls auch gleich auf Zertifizierungen vorbereitet."
+      }
+    },
+    {
+      "id": "bwl.txt.syntea",
+      "kind": "agent",
+      "brief": "s10-syntea-ist-die-lern-ki-der-iu-von-uns-en",
+      "topic": "content",
+      "label": "Lern-KI Syntea",
+      "value": "Syntea ist die von der IU entwickelte Lern-KI, die den Kurs, die Materialien und den Lernstand kennt und 24/7 verfügbar ist.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c0c8b0d4-65cf-4cb0-9eb1-966ba5f57cc8/content/content/0/content/0/content/0/description",
+        "excerpt": "Syntea ist die Lern-KI der IU - von uns entwickelt, auf Dein Studium abgestimmt. Sie kennt Deinen Kurs, Deine Materialien und Deinen Lernstand. Andere KI-Tools antworten. Syntea denkt mit. 58 % LERNEN MIT SYNTEA • 24/7 FÜR DICH DA"
+      }
+    },
+    {
+      "id": "bwl.txt.allround",
+      "kind": "agent",
+      "brief": "s13-nach-deinem-bwl-fernstudium-bist-du-ein-",
+      "topic": "career",
+      "label": "Einsatzbereiche",
+      "value": "Nach dem Studium kann man in allen Branchen sowie Unternehmen jeder Größe in unterschiedlichsten Positionen tätig werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/13/content/0/description",
+        "excerpt": "kannst mit Deinem fundierten Know-how in allen Branchen sowie Unternehmen jeder Größe in den unterschiedlichsten Positionen tätig werden."
+      }
+    },
+    {
+      "id": "bwl.txt.assistenz-gl",
+      "kind": "agent",
+      "brief": "s13-nach-deinem-bwl-fernstudium-bist-du-ein-",
+      "topic": "career",
+      "label": "Assistenz der Geschäftsleitung",
+      "value": "Als Assistenz der Geschäftsleitung unterstützt man die Geschäftsführung bei strategischen Fragen und erstellt Analysen und Entscheidungsvorlagen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/13/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Du unterstützt die Geschäftsführung bei strategischen Fragen und kümmerst Dich um die Vor- und Nachbereitung von Meetings und Tagungen. Zudem bist Du verantwortlich für die Erstellung von Analysen und Entscheidungsvorlagen."
+      }
+    },
+    {
+      "id": "bwl.txt.gruender",
+      "kind": "agent",
+      "brief": "s13-nach-deinem-bwl-fernstudium-bist-du-ein-",
+      "topic": "career",
+      "label": "Unternehmensgründer:in",
+      "value": "Als Unternehmensgründer:in setzt man eine eigene Geschäftsidee um, gründet ein Unternehmen und trägt die Verantwortung für alle Prozesse und Entscheidungen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/13/content/1/content/0/items/1/content/0/content",
+        "excerpt": "Als Unternehmensgründer:in hast Du es Dir zur Aufgabe gemacht, Deine Geschäftsidee in die Realität umzusetzen und ein neues Unternehmen zu gründen. Du trägst die Verantwortung für alle Prozesse und Entscheidungen"
+      }
+    },
+    {
+      "id": "bwl.txt.projektmitarbeit",
+      "kind": "agent",
+      "brief": "s13-nach-deinem-bwl-fernstudium-bist-du-ein-",
+      "topic": "career",
+      "label": "Projektmitarbeiter:in",
+      "value": "Als Projektmitarbeiter:in verantwortet man Kostenüberwachung, Termineinhaltung und Sachzielerreichung im Projekt und steuert die Projektaktivitäten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/13/content/1/content/0/items/2/content/0/content",
+        "excerpt": "Als Projektmitarbeiter:in bist Du verantwortlich für die Kostenüberwachung, Termineinhaltung und Sachzielerreichung im Rahmen Deines Projekts. Du trägst die fachliche Verantwortung für das Projektteam und steuerst die Projektaktivitäten."
+      }
+    },
+    {
+      "id": "bwl.txt.studienberatung",
+      "kind": "agent",
+      "brief": "s17-du-hast-fragen-zum-fernstudium-unsere-st",
+      "topic": "advice",
+      "label": "Studienberatung",
+      "value": "Die Studienberatung hilft bei Fragen zum Fernstudium kostenlos, individuell und persönlich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c839e3d3-9f8b-4ea5-a6ff-249f32542659/content/content/0/description",
+        "excerpt": "Unsere Studienberatung hilft Dir sehr gerne kostenlos weiter - individuell und persönlich."
+      }
+    },
+    {
+      "id": "bwl.txt.anerkennung-50-90",
+      "kind": "agent",
+      "brief": "s18-anerkennung",
+      "topic": "recognition",
+      "label": "Anerkennung der Ausbildung",
+      "value": "Mit einer Ausbildung als Industriekaufmann:frau (IHK), Bankkaufmann:frau (IHK) oder Kaufmann:frau für Büromanagement spart man durch Anerkennung zwischen 50 und 90 ECTS-Punkte; auch andere Ausbildungen können angerechnet werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/ccf8c665-0bed-422c-b370-62c624f0ea00/content/content/0/description",
+        "excerpt": "Im Bachelor Betriebswirtschaftslehre profitierst Du besonders von der Ausbildung als Industriekaufmann:frau (IHK), Bankkaufmann:frau (IHK) oder Kaufmann:frau für Büromanagement - und sparst Dir durch die Anerkennung zwischen 50 und 90 ECTS-Punkten. Du kannst auch von anderen Ausbildungen profitieren."
+      }
+    },
+    {
+      "id": "bwl.txt.anerkennung-industrie",
+      "kind": "agent",
+      "brief": "s18-anerkennung",
+      "topic": "recognition",
+      "label": "Industriekaufleute IHK",
+      "value": "Mit einer Ausbildung als Industriekaufmann:frau (IHK) spart man 88 ECTS-Punkte mit Abitur oder 78 ECTS-Punkte ohne Abitur.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/ccf8c665-0bed-422c-b370-62c624f0ea00/content/content/1/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Industriekaufmann:frau (IHK) sparst Du im Bachelor Betriebswirtschaftslehre 88 ECTS-Punkte mit Abitur oder 78 ECTS-Punkte ohne Abitur."
+      }
+    },
+    {
+      "id": "bwl.txt.anerkennung-bank",
+      "kind": "agent",
+      "brief": "s18-anerkennung",
+      "topic": "recognition",
+      "label": "Bankkaufleute IHK",
+      "value": "Mit einer Ausbildung als Bankkaufmann:frau (IHK) spart man 72 ECTS-Punkte mit Abitur oder 62 ECTS-Punkte ohne Abitur.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/ccf8c665-0bed-422c-b370-62c624f0ea00/content/content/1/content/1/content/0/items/1/content/0/content",
+        "excerpt": "Mit einer abgeschlossenen Ausbildung als Bankkaufmann:frau (IHK) sparst Du im Bachelor Betriebswirtschaftslehre 72 ECTS-Punkte mit Abitur oder 62 ECTS-Punkte ohne Abitur."
+      }
+    },
+    {
+      "id": "bwl.txt.anerkennung-buero",
+      "kind": "agent",
+      "brief": "s18-anerkennung",
+      "topic": "recognition",
+      "label": "Kaufleute für Büromanagement",
+      "value": "Mit einer Ausbildung als Kaufmann:frau für Büromanagement spart man 65 ECTS-Punkte mit Abitur oder 55 ECTS-Punkte ohne Abitur.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/ccf8c665-0bed-422c-b370-62c624f0ea00/content/content/1/content/1/content/0/items/2/content/0/content",
+        "excerpt": "sparst Du im Bachelor Betriebswirtschaftslehre 65 ECTS-Punkte mit Abitur oder 55 ECTS-Punkte ohne Abitur."
+      }
+    },
+    {
+      "id": "bwl.txt.anerkennung-frist",
+      "kind": "agent",
+      "brief": "s18-anerkennung",
+      "topic": "recognition",
+      "label": "Antrag vor Ende des Probemonats",
+      "value": "Der Anerkennungsantrag ist unverbindlich und online; um alle Vorteile zu sichern, sollte er vor Ende des Probemonats eingereicht werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/ccf8c665-0bed-422c-b370-62c624f0ea00/content/content/1/content/1/content/0/items/3/content/0/content",
+        "excerpt": "füllst Du einfach unseren Anerkennungsantrag aus - unverbindlich und 100% online. Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du den Antrag unbedingt vor Ende des Probemonats einreichen."
+      }
+    },
+    {
+      "id": "bwl.txt.ohne-nc",
+      "kind": "agent",
+      "brief": "s19-zulassung",
+      "topic": "admission",
+      "label": "Ohne NC",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/",
+        "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!"
+      }
+    }
+  ]
+}

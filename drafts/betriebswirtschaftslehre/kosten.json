@@ -1,0 +1,32 @@
+{
+  "block": "kosten",
+  "briefHash": "4cc235ab278ec462",
+  "sentences": [
+    {
+      "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr von 699 Euro enthalten, die am Ende des Studiums anfällt.",
+      "facts": [
+        "bwl.cost.4",
+        "bwl.fee.graduation"
+      ]
+    },
+    {
+      "text": "Den ersten Monat kannst Du kostenlos testen; Gebühren zahlst Du nur, wenn Du weitermachst.",
+      "facts": [
+        "bwl.txt.probemonat"
+      ]
+    },
+    {
+      "text": "Für die cloudbasierten Open-Source-Tools im Studium brauchst Du einen Desktop-PC oder Laptop; er ist nicht im Leistungsumfang enthalten.",
+      "facts": [
+        "bwl.cost.8"
+      ]
+    },
+    {
+      "text": "Ein Abschluss an der IU erfüllt die Voraussetzungen für viele Förderungen, etwa Deutschlandstipendium oder BAföG, sofern die Vorgaben erfüllt sind; dazu kommen eigene Stipendien wie das IU Stipendium.",
+      "facts": [
+        "gl.txt.foerderung",
+        "gl.txt.iu-stipendium"
+      ]
+    }
+  ]
+}

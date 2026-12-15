@@ -1,0 +1,17 @@
+{
+  "block": "hero-intro",
+  "verdicts": [
+    {
+      "sentenceHash": "f896eb8f50b57025",
+      "factsHash": "a87e3b8fc30aeb2f",
+      "verdict": "supported",
+      "reason": "Fact states the programme is aimed at those who want to shape healthcare without giving up current career or personal commitments."
+    },
+    {
+      "sentenceHash": "c9ae57cfad03eedc",
+      "factsHash": "68c0d9209be5dbad",
+      "verdict": "supported",
+      "reason": "Facts give Bachelor of Arts (B.A.), 6 semesters standard duration, 180 ECTS."
+    }
+  ]
+}

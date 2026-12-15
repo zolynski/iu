@@ -1,0 +1,18 @@
+{
+  "block": "faq-2",
+  "briefHash": "6ad7efeffce95e7b",
+  "sentences": [
+    {
+      "text": "Du arbeitest mit digitalen Lernmaterialien, Fallanalysen, reflexiven Aufgaben und praxisbezogenen Projekten.",
+      "facts": [
+        "sa.txt.faq-arbeitsweise"
+      ]
+    },
+    {
+      "text": "Deine Lernzeiten planst Du flexibel und passend zu Deinem Alltag.",
+      "facts": [
+        "sa.txt.faq-lernzeiten"
+      ]
+    }
+  ]
+}

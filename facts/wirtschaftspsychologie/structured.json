@@ -1,0 +1,2377 @@
+{
+  "facts": [
+    {
+      "id": "wipsy.name",
+      "kind": "structured",
+      "label": "Studiengang",
+      "source": {
+        "excerpt": "Wirtschaftspsychologie",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wirtschaftspsychologie"
+    },
+    {
+      "id": "wipsy.degree",
+      "kind": "structured",
+      "label": "Abschluss",
+      "source": {
+        "excerpt": "{\"abbreviation\":\"B.Sc.\",\"name\":\"Bachelor of Science\",\"type\":\"bachelor\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/degree",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "abbreviation": "B.Sc.",
+        "name": "Bachelor of Science",
+        "type": "bachelor"
+      }
+    },
+    {
+      "id": "wipsy.ects",
+      "kind": "structured",
+      "label": "ECTS-Punkte",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": 180
+    },
+    {
+      "id": "wipsy.semesters",
+      "kind": "structured",
+      "label": "Regelstudienzeit in Semestern",
+      "source": {
+        "excerpt": "6",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/semesters",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": 6
+    },
+    {
+      "id": "wipsy.timemodels",
+      "kind": "structured",
+      "label": "Zeitmodelle in Monaten",
+      "source": {
+        "excerpt": "36, 48, 72",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/timeModelsInMonths",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": [
+        36,
+        48,
+        72
+      ]
+    },
+    {
+      "id": "wipsy.zfu",
+      "kind": "structured",
+      "label": "ZFU-Zulassungsnummer",
+      "source": {
+        "excerpt": "174318",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/zfu",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "174318"
+    },
+    {
+      "id": "wipsy.accreditation",
+      "kind": "structured",
+      "label": "Akkreditierung und Zulassung",
+      "source": {
+        "excerpt": "180 ECTS - DE: AR-Siegel, ZFU: 174318",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/accreditedProducts",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "180 ECTS - DE: AR-Siegel, ZFU: 174318"
+    },
+    {
+      "id": "wipsy.locations",
+      "kind": "structured",
+      "label": "Studienort",
+      "source": {
+        "excerpt": "Online",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/locations",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Online"
+    },
+    {
+      "id": "wipsy.sem1.c1",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Psychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem1.c2",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit"
+      }
+    },
+    {
+      "id": "wipsy.sem1.c3",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Sozialpsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Sozialpsychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem1.c4",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Betriebswirtschaftslehre\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Betriebswirtschaftslehre"
+      }
+    },
+    {
+      "id": "wipsy.sem1.c5",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Psychologie und KI im Zusammenspiel\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Projekt: Psychologie und KI im Zusammenspiel"
+      }
+    },
+    {
+      "id": "wipsy.sem1.c6",
+      "kind": "structured",
+      "label": "1. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/0/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 1,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c1",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wirtschaftspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Wirtschaftspsychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c2",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Forschungsmethodik und Datenanalyse\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Forschungsmethodik und Datenanalyse"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c3",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Statistik\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Statistik"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c4",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Interkulturelle Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Interkulturelle Psychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c5",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Wirtschaftspsychologie in der Praxis \"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Projekt: Wirtschaftspsychologie in der Praxis"
+      }
+    },
+    {
+      "id": "wipsy.sem2.c6",
+      "kind": "structured",
+      "label": "2. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/1/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 2,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c1",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Grundlagen der Arbeits- und Organisationspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Grundlagen der Arbeits- und Organisationspsychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c2",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Konsumentenverhalten\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Konsumentenverhalten"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c3",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Managerial Economics\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Managerial Economics"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c4",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c5",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Praktische Anwendung qualitativer Erhebungsmethoden\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Projekt: Praktische Anwendung qualitativer Erhebungsmethoden"
+      }
+    },
+    {
+      "id": "wipsy.sem3.c6",
+      "kind": "structured",
+      "label": "3. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/2/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 3,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c1",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Persönlichkeitspsychologie & Differentielle Psychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Persönlichkeitspsychologie & Differentielle Psychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c2",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Psychologische Diagnostik\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Psychologische Diagnostik"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c3",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Konfliktmanagement und Mediation\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Konfliktmanagement und Mediation"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c4",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Aktuelle Themen in der Wirtschaftspsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Seminar: Aktuelle Themen in der Wirtschaftspsychologie"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c5",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Erhebung und Analyse quantitativer Daten in der Praxis\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Projekt: Erhebung und Analyse quantitativer Daten in der Praxis"
+      }
+    },
+    {
+      "id": "wipsy.sem4.c6",
+      "kind": "structured",
+      "label": "4. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/3/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 4,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem5.c1",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul A\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul A"
+      }
+    },
+    {
+      "id": "wipsy.sem5.c2",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Wahlpflichtmodul B\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 5,
+        "title": "Wahlpflichtmodul B"
+      }
+    },
+    {
+      "id": "wipsy.sem5.c3",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: KI im Personalmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Projekt: KI im Personalmanagement"
+      }
+    },
+    {
+      "id": "wipsy.sem5.c4",
+      "kind": "structured",
+      "label": "5. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/4/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 5,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem6.c1",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Arbeitsrecht I: Begründung des Arbeitsverhältnisses\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Arbeitsrecht I: Begründung des Arbeitsverhältnisses"
+      }
+    },
+    {
+      "id": "wipsy.sem6.c2",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalwesen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Personalwesen"
+      }
+    },
+    {
+      "id": "wipsy.sem6.c3",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Nachhaltiges Personalmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Projekt: Nachhaltiges Personalmanagement"
+      }
+    },
+    {
+      "id": "wipsy.sem6.c4",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Wahlpflichtmodul C\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "semester": 6,
+        "title": "Wahlpflichtmodul C"
+      }
+    },
+    {
+      "id": "wipsy.sem6.c5",
+      "kind": "structured",
+      "label": "6. Semester: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":10,\"title\":\"Bachelorarbeit\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/5/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 10,
+        "semester": 6,
+        "title": "Bachelorarbeit"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich A",
+      "source": {
+        "excerpt": "Wahlpflichtmodul A (es sind 10 CP zu wählen) ",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul A (es sind 10 CP zu wählen)"
+    },
+    {
+      "id": "wipsy.wpf.a.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalpsychologie \"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Personalpsychologie"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personalauswahl und berufliche Eignungsdiagnostik\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Personalauswahl und berufliche Eignungsdiagnostik"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Change Management\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Change Management"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Organisationsentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Organisationsentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Leadership 4.0\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Leadership 4.0"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Positive Leadership\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Positive Leadership"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Psychologie der Überzeugung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/6",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Psychologie der Überzeugung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digitale Konsumentenpsychologie \"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/7",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Digitale Konsumentenpsychologie"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Supervision, Intervision, Coaching\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/8",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Supervision, Intervision, Coaching"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Diversity Management\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/9",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Diversity Management"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensgründung und Innovationsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/10",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Unternehmensgründung und Innovationsmanagement"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensführung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/11",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Unternehmensführung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Business-Modelle\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/12",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Projekt: Digitale Business-Modelle"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interkulturelles Management\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/13",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Interkulturelles Management"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/14",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Marketing"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Werbepsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/15",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Werbepsychologie"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digitale Marktforschungsmethoden \"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/16",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Digitale Marktforschungsmethoden"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Marktforschungsmethoden\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/17",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Projekt: Digitale Marktforschungsmethoden"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Organisationsentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/18",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Projekt: Organisationsentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.a.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht A: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Kommunikation zur praktischen Problemlösung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/0/courses/19",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "A",
+        "title": "Projekt: Kommunikation zur praktischen Problemlösung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich B",
+      "source": {
+        "excerpt": "Wahlpflichtmodul B (es sind 10 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul B (es sind 10 CP zu wählen)"
+    },
+    {
+      "id": "wipsy.wpf.b.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digital HR\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Digital HR"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Personalauswahl\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Personalauswahl"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Globale Unternehmen und Globalisierung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Globale Unternehmen und Globalisierung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Agile Transformation in Organisationen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Agile Transformation in Organisationen"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Persönlicher Karriereplan\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Persönlicher Karriereplan"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Persönlicher Elevator Pitch\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Persönlicher Elevator Pitch"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Social-Media-Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/6",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Social-Media-Marketing"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c8",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Projekt: Nachhaltigkeit aus Konsumentenperspektive\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/7",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Nachhaltigkeit aus Konsumentenperspektive"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c9",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Angewandte Personalentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/8",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Angewandte Personalentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c10",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Seminar: Systemische Personalentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/9",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Seminar: Systemische Personalentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c11",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensgründung und Innovationsmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/10",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Unternehmensgründung und Innovationsmanagement"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c12",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Unternehmensführung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/11",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Unternehmensführung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c13",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Business-Modelle\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/12",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Digitale Business-Modelle"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c14",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interkulturelles Management\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/13",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Interkulturelles Management"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c15",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Marketing\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/14",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Marketing"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c16",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Werbepsychologie\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/15",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Werbepsychologie"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c17",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Digitale Marktforschungsmethoden \"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/16",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Digitale Marktforschungsmethoden"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c18",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Digitale Marktforschungsmethoden\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/17",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Digitale Marktforschungsmethoden"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c19",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Organisationsentwicklung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/18",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Organisationsentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c20",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Kommunikation zur praktischen Problemlösung\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/19",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Projekt: Kommunikation zur praktischen Problemlösung"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c21",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Studium Generale I\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/20",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Studium Generale I"
+      }
+    },
+    {
+      "id": "wipsy.wpf.b.c22",
+      "kind": "structured",
+      "label": "Wahlpflicht B: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Studium Generale II\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/1/courses/21",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "B",
+        "title": "Studium Generale II"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c",
+      "kind": "structured",
+      "label": "Wahlpflichtbereich C",
+      "source": {
+        "excerpt": "Wahlpflichtmodul C (Semester 1-6) (es sind 30 CP zu wählen)",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": "Wahlpflichtmodul C (Semester 1-6) (es sind 30 CP zu wählen)"
+    },
+    {
+      "id": "wipsy.wpf.c.c1",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":30,\"title\":\" Praktikum: Psychologische Anwendungsbereiche\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 30,
+        "group": "C",
+        "title": "Praktikum: Psychologische Anwendungsbereiche"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c2",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interaktion und Kommunikation in Organisationen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Interaktion und Kommunikation in Organisationen"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c3",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Interkulturelle und ethische Handlungskompetenzen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Interkulturelle und ethische Handlungskompetenzen"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c4",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Personal Skills\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/3",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Personal Skills"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c5",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\" Kollaboratives Arbeiten\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/4",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Kollaboratives Arbeiten"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c6",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Public Speaking\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/5",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Public Speaking"
+      }
+    },
+    {
+      "id": "wipsy.wpf.c.c7",
+      "kind": "structured",
+      "label": "Wahlpflicht C: Kurs",
+      "source": {
+        "excerpt": "{\"countries\":[],\"ects\":5,\"title\":\"Projekt: Agiles Projektmanagement\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/semesters/6/modules/2/courses/6",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "ects": 5,
+        "group": "C",
+        "title": "Projekt: Agiles Projektmanagement"
+      }
+    },
+    {
+      "id": "wipsy.fee.36",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":378.31,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 399,
+        "months": 36,
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "wipsy.timemodel.36",
+      "kind": "structured",
+      "label": "Zeitmodell Vollzeit",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Schnell zum Abschluss.</p></li><li><p>Für alle, die sich voll auf ihr Studium konzentrieren wollen.</p></li><li><p>Ca. 40 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"36\",\"id\":42,\"monthlyRate\":399,\"monthlyRateDiscounted\":378.31,\"timeModelDescription\":\"<p>Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.</p>\",\"timeModelSubtitle\":\"Höheres Lerntempo – Vollgas\",\"timeModelTitle\":\"Vollzeit\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Schnell zum Abschluss.",
+          "Für alle, die sich voll auf ihr Studium konzentrieren wollen.",
+          "Ca. 40 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Perfekt für alle, die voll durchstarten und durch ein höheres Lerntempo die Studienzeit verkürzen möchten.",
+        "months": 36,
+        "subtitle": "Höheres Lerntempo – Vollgas",
+        "timeModel": "Vollzeit"
+      }
+    },
+    {
+      "id": "wipsy.fee.48",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":328.48,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 344,
+        "months": 48,
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "wipsy.timemodel.48",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit I",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Unsere Empfehlung und beliebt bei IU-Studis.</p></li><li><p>Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.</p></li><li><p>Ca. 30 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"48\",\"id\":67,\"monthlyRate\":344,\"monthlyRateDiscounted\":328.48,\"timeModelDescription\":\"<p>Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.</p>\",\"timeModelSubtitle\":\"Mittleres Lerntempo …",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Unsere Empfehlung und beliebt bei IU-Studis.",
+          "Flexibel neben Job oder Familie studieren und Studienzeit moderat verlängern.",
+          "Ca. 30 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Super für Allround-Talente, die neben dem Job im Studium Vollgas geben und gleichzeitig monatliche Studienkosten reduzieren wollen.",
+        "months": 48,
+        "subtitle": "Mittleres Lerntempo – Gleichmäßigkeit",
+        "timeModel": "Teilzeit I"
+      }
+    },
+    {
+      "id": "wipsy.fee.72",
+      "kind": "structured",
+      "label": "Gebühr Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":248.65,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "currency": "EUR",
+        "monthlyRate": 259,
+        "months": 72,
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "wipsy.timemodel.72",
+      "kind": "structured",
+      "label": "Zeitmodell Teilzeit II",
+      "source": {
+        "excerpt": "{\"bulletPoints\":\"<ul><li><p>Besonders entspannt Lernen mit wenig Wochenpensum.</p></li><li><p>Ideal bei vielen anderen Verpflichtungen.</p></li><li><p>Ca. 20 Stunden Lernaufwand in der Woche.</p></li></ul>\",\"currency\":\"EUR\",\"discounts\":[{\"key\":\"voucherDiscount\",\"type\":\"fixed\",\"value\":1444}],\"duration\":\"72\",\"id\":79,\"monthlyRate\":259,\"monthlyRateDiscounted\":248.65,\"timeModelDescription\":\"<p>Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.</p>\",\"timeModelSubtitle\":\"Niedriges Lerntempo – Flexibilität\",\"timeModelTitle…",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/pricing/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "bullets": [
+          "Besonders entspannt Lernen mit wenig Wochenpensum.",
+          "Ideal bei vielen anderen Verpflichtungen.",
+          "Ca. 20 Stunden Lernaufwand in der Woche."
+        ],
+        "description": "Ideal für diejenigen, die ihr Studium neben Alltagstrubel und Job in Ruhe absolvieren und monatliche Studienkosten senken möchten.",
+        "months": 72,
+        "subtitle": "Niedriges Lerntempo – Flexibilität",
+        "timeModel": "Teilzeit II"
+      }
+    },
+    {
+      "id": "wipsy.cost.4",
+      "kind": "structured",
+      "label": "Zusatzkosten: Graduierungsgebühren",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.",
+        "title": "Graduierungsgebühren"
+      }
+    },
+    {
+      "id": "wipsy.fee.graduation",
+      "kind": "structured",
+      "label": "Graduierungsgebühr",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Im Gesamtpreis ist eine einmalige Graduierungsgebühr in Höhe von 699 Euro enthalten. Diese Gebühr fällt am Ende des Studiums an.</p>\",\"id\":4,\"title\":\"Graduierungsgebühren\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "amount": 699,
+        "currency": "EUR"
+      }
+    },
+    {
+      "id": "wipsy.cost.1",
+      "kind": "structured",
+      "label": "Zusatzkosten: Optionale Zusatzkosten für internationalen Skriptversand",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. <br /><br /><em>*Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern</em></p>\",\"id\":1,\"title\":\"Optionale Zusatzkosten für internationalen Skriptversand\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Für den Versand der Studienskripte ins Ausland erheben wir zusätzliche Kosten. Diese betragen innerhalb Europas* 5€/Sendung und weltweit 10€/Sendung. *Folgende Länder gelten für den Europaversand: Belgien, Bulgarien, Dänemark, Estland, Finnland, Frankreich, Griechenland, Irland, Italien, Kroatien, Lettland, Litauen, Luxemburg, Malta, Niederlande, Österreich, Polen, Portugal, Rumänien, Schweden, Slowakei, Slowenien, Spanien, Tschechien, Ungarn, Vereinigtes Königreich, Zypern",
+        "title": "Optionale Zusatzkosten für internationalen Skriptversand"
+      }
+    },
+    {
+      "id": "wipsy.cost.8",
+      "kind": "structured",
+      "label": "Zusatzkosten: Zusatzinformationen",
+      "source": {
+        "excerpt": "{\"content\":\"<p>Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. <br /><br />Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.</p>\",\"id\":8,\"title\":\"Zusatzinformationen\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/additional_costs/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "text": "Karriere-Coaching: Dieses Angebot richtet sich an Bachelorstudierende (mit mind. 120 ECTS) und Masterstudierende. Cloudbasierte Open-Source-Tools: Um innerhalb Deines Studiums auch von cloudbasierten Open-Source-Tools Gebrauch machen zu können, benötigst Du einen Desktop-PC oder Laptop. Dieser ist im Leistungsumfang nicht inkludiert.",
+        "title": "Zusatzinformationen"
+      }
+    },
+    {
+      "id": "wipsy.admission.1",
+      "kind": "structured",
+      "label": "Zulassung: Mit (Fach-)Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. <br /><br />Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwor…",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Mit (Fach-)Abitur",
+        "text": "Mit einer allgemeinen oder fachgebundenen Hochschulreife (Abitur) bzw. Fachhochschulreife (Fachabitur: schulischer und praktischer Teil) kannst Du direkt in unser Bachelorstudium einsteigen*. Absolvierende von Waldorfschulen und des Berufskollegs Baden-Württemberg müssen ihre Fachhochschulreife von der zuständigen Behörde bestätigen lassen, um in einem anderen Bundesland studieren zu können. Dies gilt auch, wenn Du in einem anderen Bundesland als Thüringen studieren möchtest. Hierfür können zusätzliche Leistungen erforderlich sein. Unsere Studienberatung beantwortet Dir hierzu alle Deine Fragen. *Für Bewerber:innen mit internationalen Schulabschlüssen (z.B. IB-Diploma) oder im Ausland erworbenen Schulabschlüssen führt die Hochschule eine Gleichwertigkeitsprüfung (gemäß Anabin) durch."
+      }
+    },
+    {
+      "id": "wipsy.admission.2",
+      "kind": "structured",
+      "label": "Zulassung: Ohne Abitur",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur:</p><ul><li><p>Einen Meisterbrief oder </p></li><li><p>Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder </p></li><li><p>Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachw…",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Ohne Abitur",
+        "text": "Du kannst aber auch ohne (Fach-)Abitur an der IU Internationalen Hochschule studieren. Dazu brauchst Du einfach nur: • Einen Meisterbrief oder • Eine Aufstiegsfortbildung (z.B. als IHK-Fachwirt:in) oder • Eine mind. zweijährige anerkannte Berufsausbildung in Deutschland mit anschließend mind. 3 Jahren Berufserfahrung (in Vollzeit)*: Je nachdem, was Du studieren möchtest und worauf der Fokus Deiner Ausbildung und beruflichen Tätigkeit lag, kannst Du direkt mit einem Probestudium durchstarten oder Deine Studierfähigkeit anderweitig nachweisen. *Wenn Du Deine berufliche Ausbildung und Berufserfahrung innerhalb Europas, aber außerhalb von Deutschland, abgeschlossen hast, führt die Hochschule eine Gleichwertigkeitsprüfung durch. Ausbildungen aus der EU können dann als gleichwertig akzeptiert werden, wenn eine mit einer deutschen Berufsausbildung vergleichbare Berufsausbildung auf dem Niveau DQR 4 vorliegt."
+      }
+    },
+    {
+      "id": "wipsy.admission.3",
+      "kind": "structured",
+      "label": "Zulassung: Deutschkenntnisse",
+      "source": {
+        "excerpt": "{\"description\":\"<p>Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*:</p><ul><li><p>TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen)</p></li><li><p>DSH (DSH1)</p></li><li><p>Telc (Telc Deutsch B2)</p></li><li><p>ÖSD (ÖSD B2)</p></li></ul><p><strong>Beachte:</strong> Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein.<br />*Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für …",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/admission_requirements/2",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "headline": "Deutschkenntnisse",
+        "text": "Von ausländischen Studieninteressierten benötigen wir für das deutschsprachige Studienprogramm einen Nachweis Deiner Deutschkenntnisse. Diese kannst Du uns wie folgt nachweisen*: • TestDaF (TND3, mind. 3 Punkte in allen Teilbereichen) • DSH (DSH1) • Telc (Telc Deutsch B2) • ÖSD (ÖSD B2) Beachte: Der Nachweis muss vor Studienstart erfolgen und darf in der Regel nicht älter als fünf Jahre sein. *Es liegt im Ermessen der IU Internationalen Hochschule, ggf. auch andere Sprachzertifikate für Deutsch B2 (GER) zu akzeptieren."
+      }
+    },
+    {
+      "id": "wipsy.cta.infomaterial",
+      "kind": "structured",
+      "label": "Infomaterial anfordern (Formular auf der Programmseite)",
+      "source": {
+        "excerpt": "{\"_uid\":\"1f370b0e-d840-494b-a37a-47de811f9978\",\"component\":\"generic-relation\",\"content\":[{\"_uid\":\"b4a4991d-c767-45ae-a9b6-dff496937600\",\"alignment\":\"start\",\"component\":\"headline\",\"description\":{\"content\":[{\"type\":\"paragraph\"}],\"type\":\"doc\"},\"headline\":\"Jetzt Studienbroschüre anfordern - digital & interaktiv\",\"highlighted\":false,\"iconBefore\":\"\",\"semanticElement\":\"h2\",\"size\":\"h2\",\"subline\":\"\"},{\"_uid\":\"816a2cca-e8fa-452b-80ab-e39400772c0a\",\"component\":\"grid\",\"content\":[{\"_uid\":\"08c16125-5b02-460b-bc08-d1e983ce7b42\",\"backgroundColor\":\"\",\"colSpan\":\"8\",\"colStart\":\"\",\"component\":\"column\",\"content\":[…",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/1565dd3c-2893-4fed-96c8-5a4ab33bf86f/content",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Studienbroschüre anfordern",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "wipsy.cta.beratung",
+      "kind": "structured",
+      "label": "Studienberatung: Rückruf vereinbaren",
+      "source": {
+        "excerpt": "{\"_uid\":\"b033149e-baa4-4662-9573-5cfa0c2678ab\",\"callbackForm\":\"c8df615b-2273-4410-a71c-5ce28dced91b\",\"chatConversationTemplate\":\"\",\"component\":\"contact-option\",\"description\":\"\",\"headline\":\"Rückruf vereinbaren\",\"link\":\"\",\"type\":\"callback\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/contactBubbleGroup/options/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Rückruf vereinbaren",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "wipsy.cta.bewerben",
+      "kind": "structured",
+      "label": "Online bewerben",
+      "source": {
+        "excerpt": "{\"_uid\":\"eff78035-f031-4bc5-b421-ed9dc1f37ce0\",\"buttonType\":\"default\",\"checkHrefForExistence\":false,\"component\":\"button\",\"disabled\":false,\"href\":{\"cached_url\":\"obw/fs\",\"fieldtype\":\"multilink\",\"id\":\"d04c8cd5-b7bf-4eba-9841-05cc27ee4773\",\"linktype\":\"story\",\"url\":\"\"},\"iconAfter\":\"\",\"iconBefore\":\"\",\"isObw\":true,\"notExistingText\":\"\",\"passQueryParameter\":false,\"submit\":false,\"text\":\"Studienplatz sichern\",\"trackingEventname\":\"\",\"trackingLabel\":\"\",\"trackingPosition\":\"\",\"trackingType\":\"\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/sideContent/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "action": "Studienplatz sichern",
+        "url": "https://www.iu.de/obw/fs"
+      }
+    },
+    {
+      "id": "wipsy.career.1",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Personalberater:in",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/0/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/10/content/1/content/0/items/0",
+        "title": "Personalberater:in"
+      }
+    },
+    {
+      "id": "wipsy.career.2",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "Junior Consultant Organisationsentwicklung",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/1/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/10/content/1/content/0/items/1",
+        "title": "Junior Consultant Organisationsentwicklung"
+      }
+    },
+    {
+      "id": "wipsy.career.3",
+      "kind": "structured",
+      "label": "Berufsbild",
+      "source": {
+        "excerpt": "People & Culture Manager:in",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/2/title",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "itemPointer": "/props/page/content/body/10/content/1/content/0/items/2",
+        "title": "People & Culture Manager:in"
+      }
+    },
+    {
+      "id": "wipsy.image.hero",
+      "kind": "structured",
+      "label": "Titelbild",
+      "source": {
+        "excerpt": "{\"alt\":\"\",\"aspect_ratio\":1.4998125234345707,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iugroup/image/upload/v1683547085/2101-kv-wirtschaftspsychologie2_iz4s09_qv8ort.jpg\",\"focus\":\"\",\"height\":2667,\"id\":\"\",\"is_external_url\":false,\"meta_data\":\"\",\"name\":\"\",\"public_id\":\"2101-kv-wirtschaftspsychologie2_iz4s09_qv8ort\",\"source\":\"\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/header/0/characterImage",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "",
+        "file": "sources/wirtschaftspsychologie/images/hero.jpg"
+      }
+    },
+    {
+      "id": "wipsy.image.career",
+      "kind": "structured",
+      "label": "Bild Karriere",
+      "source": {
+        "excerpt": "{\"alt\":\"Frau hält Vortrag vor Team\",\"aspect_ratio\":1.5438054805094559,\"copyright\":\"\",\"fieldtype\":\"asset\",\"filename\":\"https://res.cloudinary.com/iubh/image/upload/v1649858222/04%20-%20Karriere/Bachelor/Wirtschaftspsychologie/2010-wirtschaftspsychologie-karriere-1_lj2dfi.jpg\",\"focus\":\"\",\"height\":2591,\"id\":\"\",\"is_external_url\":false,\"meta_data\":{\"real\":true},\"name\":\"\",\"public_id\":\"04 - Karriere/Bachelor/Wirtschaftspsychologie/2010-wirtschaftspsychologie-karriere-1_lj2dfi\",\"title\":\"\",\"width\":4000}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/image",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "aiGenerated": false,
+        "alt": "Frau hält Vortrag vor Team",
+        "file": "sources/wirtschaftspsychologie/images/career.jpg"
+      }
+    },
+    {
+      "id": "wipsy.pdf.studienablaufplan",
+      "kind": "structured",
+      "label": "Studienablaufplan",
+      "source": {
+        "excerpt": "{\"title\":\"Studienablaufplan \",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1773300050/sap_ba_wirtschaftspsychologie_180_FS-WIPSY-02_de_fs_tnwyvh.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/0",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "title": "Studienablaufplan",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1773300050/sap_ba_wirtschaftspsychologie_180_FS-WIPSY-02_de_fs_tnwyvh.pdf"
+      }
+    },
+    {
+      "id": "wipsy.pdf.modulhandbuch",
+      "kind": "structured",
+      "label": "Modulhandbuch",
+      "source": {
+        "excerpt": "{\"title\":\"Modulhandbuch\",\"url\":\"https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf\"}",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/productData/attachments/1",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "title": "Modulhandbuch",
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      }
+    },
+    {
+      "id": "wipsy.model.fernstudium",
+      "kind": "structured",
+      "label": "Studienmodell Fernstudium",
+      "source": {
+        "excerpt": "180",
+        "fetchedAt": "2026-12-14T18:02:52.583Z",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      },
+      "value": {
+        "degree": "B.Sc.",
+        "ects": 180,
+        "label": "Fernstudium",
+        "locations": "Online",
+        "semesters": 6,
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/"
+      }
+    },
+    {
+      "id": "wipsy.model.duales-mystudium",
+      "kind": "structured",
+      "label": "Studienmodell Duales myStudium",
+      "source": {
+        "excerpt": "210",
+        "fetchedAt": "2026-12-14T18:02:52.853Z",
+        "file": "sources/wirtschaftspsychologie/pages/duales-mystudium.json",
+        "pointer": "/props/ects",
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/duales-studium/dms/"
+      },
+      "value": {
+        "degree": "B.Sc.",
+        "ects": 210,
+        "label": "Duales myStudium",
+        "locations": "Virtueller Campus",
+        "semesters": 7,
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/duales-studium/dms/"
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbsapsy01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Psychologie",
+      "source": {
+        "excerpt": "Die Studierenden lernen die Grundlagen und Kerninhalte der Wissenschaftsdisziplin Psychologie und ihrer Diskurse. Es werden die bedeutsamsten Begriffe vorgestellt, in die Vielfalt forschender Ansätze und therapeutischer Schulen eingeführt und Kenntnis über psychologische Berufsbilder und Ausübungsformen erlangt. Damit bauen die Studierenden ein Grundlagenwissen auf, dass es ihnen ermöglicht, in späteren Studienabschnitten und im Beruf belastbare Einschätzungen aus psychologischer Perspektive vorzunehmen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 14,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Psychologie",
+        "courseFact": "wipsy.sem1.c1",
+        "description": "Die Studierenden lernen die Grundlagen und Kerninhalte der Wissenschaftsdisziplin Psychologie und ihrer Diskurse. Es werden die bedeutsamsten Begriffe vorgestellt, in die Vielfalt forschender Ansätze und therapeutischer Schulen eingeführt und Kenntnis über psychologische Berufsbilder und Ausübungsformen erlangt. Damit bauen die Studierenden ein Grundlagenwissen auf, dass es ihnen ermöglicht, in späteren Studienabschnitten und im Beruf belastbare Einschätzungen aus psychologischer Perspektive vorzunehmen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwirpsg01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+      "source": {
+        "excerpt": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 22,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Einführung in das wissenschaftliche Arbeiten für Psychologie und Gesundheit",
+        "courseFact": "wipsy.sem1.c2",
+        "description": "Der Kurs verfolgt das Ziel, Einblicke in die einzelnen Bestandteile und Abläufe des wissenschaftlichen Arbeitens zu geben. Die Studierenden sollen die einzelnen Schritte und Kompetenzen guter Wissenschaft kennenlernen. Dazu gehört sowohl das Finden und Verstehen wissenschaftlicher Arbeiten als auch die Entwicklung eigener Forschungsansätze. Es soll ein grundsätzliches Verständnis für verschiedene wissenschaftliche Methoden und Paradigmen entwickelt werden, um frühzeitig ein eigenes Forschungsinteresse und Forschungskompetenz zu entwickeln."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpsps01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Sozialpsychologie",
+      "source": {
+        "excerpt": "Vor dem Hintergrund, dass der soziale Austausch mit anderen den Alltag von Menschen im beruflichen und sozialen Umfeld bestimmt, stellt das Wissen um die grundlegenden Mechanismen, Prinzipien, Modellen und Theorien die Basis für jede Form von menschlicher Interaktion dar. Dies gewinnt insbesondere in Verbindung mit der aktuell zunehmenden Bedeutung von Konflikten im gesellschaftlichen und politischen Umfeld an Relevanz. Aber auch im Rahmen der stetig voranschreitenden Digitalisierung im Arbeitsumfeld gilt es, Arbeit in einem veränderten sozialen Miteinander neu zu organisieren. Die Studierenden lernen die maßgeblichen Theorien, Konzepte und Prinzipien im Rahmen des sozialen Miteinanders kennen. Methodische Zugänge zur Sozialpsychologie werden dabei ebenso vermittelt wie das Wissen um klassische Forschungsmethoden in diesem Kontext. Studierende sollen die vielfältigen Auswirkungen menschlichen Erlebens und Verhaltens im Kontext Dritter erkennen und praktisch nutzen können.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 29,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Sozialpsychologie",
+        "courseFact": "wipsy.sem1.c3",
+        "description": "Vor dem Hintergrund, dass der soziale Austausch mit anderen den Alltag von Menschen im beruflichen und sozialen Umfeld bestimmt, stellt das Wissen um die grundlegenden Mechanismen, Prinzipien, Modellen und Theorien die Basis für jede Form von menschlicher Interaktion dar. Dies gewinnt insbesondere in Verbindung mit der aktuell zunehmenden Bedeutung von Konflikten im gesellschaftlichen und politischen Umfeld an Relevanz. Aber auch im Rahmen der stetig voranschreitenden Digitalisierung im Arbeitsumfeld gilt es, Arbeit in einem veränderten sozialen Miteinander neu zu organisieren. Die Studierenden lernen die maßgeblichen Theorien, Konzepte und Prinzipien im Rahmen des sozialen Miteinanders kennen. Methodische Zugänge zur Sozialpsychologie werden dabei ebenso vermittelt wie das Wissen um klassische Forschungsmethoden in diesem Kontext. Studierende sollen die vielfältigen Auswirkungen menschlichen Erlebens und Verhaltens im Kontext Dritter erkennen und praktisch nutzen können."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpppkiz01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Psychologie und KI im Zusammenspiel",
+      "source": {
+        "excerpt": "Im Zeitalter der Digitalisierung gewinnt die Künstliche Intelligenz zunehmend an Bedeutung und beeinflusst zahlreiche Lebens- und Arbeitsbereiche. Innerhalb dieses Kurses setzen die Studierenden sich mit der Frage auseinander, wie KI die Psychologie sowohl als Wissenschaft als auch in der Praxis nachhaltig verändert. Die Studierenden werden die Rolle von KI in der Entscheidungsfindung untersuchen und analysieren, wie diese Technologien menschliche Urteile beeinflussen und in welchen Bereichen sie menschliche Entscheidungen beschleunigen, optimieren oder sogar ersetzen können. Anhand von Fallbeispielen und Use-Cases wird die praktische Anwendung von KI im psychologischen Kontext verdeutlicht. Ein besonderer Schwerpunkt liegt auf der ethischen Reflexion, die es den Studierenden ermöglicht, die moralischen Herausforderungen der KI-Nutzung zu erkennen und zu bewerten. Dieser Kurs bietet eine interdisziplinäre Plattform, um die Schnittstellen zwischen Psychologie und Technologie zu erforschen und innovative Ansätze für die Integration von KI in psychologische Prozesse zu entwickeln. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 52,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: Psychologie und KI im Zusammenspiel",
+        "courseFact": "wipsy.sem1.c5",
+        "description": "Im Zeitalter der Digitalisierung gewinnt die Künstliche Intelligenz zunehmend an Bedeutung und beeinflusst zahlreiche Lebens- und Arbeitsbereiche. Innerhalb dieses Kurses setzen die Studierenden sich mit der Frage auseinander, wie KI die Psychologie sowohl als Wissenschaft als auch in der Praxis nachhaltig verändert. Die Studierenden werden die Rolle von KI in der Entscheidungsfindung untersuchen und analysieren, wie diese Technologien menschliche Urteile beeinflussen und in welchen Bereichen sie menschliche Entscheidungen beschleunigen, optimieren oder sogar ersetzen können. Anhand von Fallbeispielen und Use-Cases wird die praktische Anwendung von KI im psychologischen Kontext verdeutlicht. Ein besonderer Schwerpunkt liegt auf der ethischen Reflexion, die es den Studierenden ermöglicht, die moralischen Herausforderungen der KI-Nutzung zu erkennen und zu bewerten. Dieser Kurs bietet eine interdisziplinäre Plattform, um die Schnittstellen zwischen Psychologie und Technologie zu erforschen und innovative Ansätze für die Integration von KI in psychologische Prozesse zu entwickeln. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbmps01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Wirtschaftspsychologie",
+      "source": {
+        "excerpt": "Entscheidungen in komplexen Situationen folgen nicht den Regeln der Logik, sondern sind von den Eigenheiten des Verhaltens der Marktteilnehmer bestimmt. Um dieses Verhalten besser zu verstehen und darauf aufbauend verlässliche Prognosen zu erstellen, muss die Ökonomie die Erkenntnisse der Psychologie berücksichtigen. Nach einer Einführung in die ökonomische Psychologie und deren Einflussfaktoren werden die Studierenden mit den verschiedenen Theorien zu den Themen Motivation, Kognition und Interaktion vertraut gemacht. Der Kurs geht dann auf die Wirtschaftspsychologie auf makround mikroökonomischer Ebene ein. Dabei lernen die Studierenden die psychologische Sicht auf die Entwicklung von Ländern und Gesellschaften genauso kennen wie die Psychologie von Organisationen und Gruppen. Darüber hinaus wird im Speziellen die Psychologie der Arbeit in Bezug auf das Personal und die Arbeitszufriedenheit beleuchtet. Die Studierenden lernen die Bedeutung des Wandels in Organisationen und das Prinzip der lernenden Organisation kennen und verstehen. Die Fähigkeit, schneller zu lernen als die Konkurrenz, gehört zu den wichtigsten Wettbewerbsfaktoren. Lernende Organisationen fördern gemeinsames und individuelles Lernen und somit die Motivation der Mitarbeiter.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 60,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Wirtschaftspsychologie",
+        "courseFact": "wipsy.sem2.c1",
+        "description": "Entscheidungen in komplexen Situationen folgen nicht den Regeln der Logik, sondern sind von den Eigenheiten des Verhaltens der Marktteilnehmer bestimmt. Um dieses Verhalten besser zu verstehen und darauf aufbauend verlässliche Prognosen zu erstellen, muss die Ökonomie die Erkenntnisse der Psychologie berücksichtigen. Nach einer Einführung in die ökonomische Psychologie und deren Einflussfaktoren werden die Studierenden mit den verschiedenen Theorien zu den Themen Motivation, Kognition und Interaktion vertraut gemacht. Der Kurs geht dann auf die Wirtschaftspsychologie auf makround mikroökonomischer Ebene ein. Dabei lernen die Studierenden die psychologische Sicht auf die Entwicklung von Ländern und Gesellschaften genauso kennen wie die Psychologie von Organisationen und Gruppen. Darüber hinaus wird im Speziellen die Psychologie der Arbeit in Bezug auf das Personal und die Arbeitszufriedenheit beleuchtet. Die Studierenden lernen die Bedeutung des Wandels in Organisationen und das Prinzip der lernenden Organisation kennen und verstehen. Die Fähigkeit, schneller zu lernen als die Konkurrenz, gehört zu den wichtigsten Wettbewerbsfaktoren. Lernende Organisationen fördern gemeinsames und individuelles Lernen und somit die Motivation der Mitarbeiter."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpfud01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Forschungsmethodik und Datenanalyse",
+      "source": {
+        "excerpt": "Die Inhalte des Kurses beziehen sich auf die Theorie und Anwendung verschiedener Forschungsmethoden, die im Zusammenhang mit der Planung, Durchführung, Auswertung und Interpretation von psychologischen Fragestellungen vorgestellt werden. Zunächst wird ein Überblick über fundamentale methodologische Grundbegriffe und Konzepte der Psychologie als empirische Wissenschaft vermittelt. Außerdem werden Grundlagen zur Abfassung eines wissenschaftlichen Berichts, ethische Aspekte des psychologischen Forschens und die Gestaltung von empirischen Untersuchungen behandelt. Anschließend werden die wichtigsten Verfahren zur Datenerhebung, beispielsweise Beobachtung oder psychologische Tests, dargestellt. Des Weiteren werden Methoden zur Aufbereitung qualitativer und quantitativer Daten zur Vorbereitung einer fundierten Datenanalyse erläutert. Anschließend werden die statistischen Basisqualifikationen im Zusammenhang mit Datenanalyse und Auswertung vertieft. Es werden ausgewählte Methoden aus den Bereichen Dimensionsreduktion, Inferenzstatistik, mathematische Modelle und Auswertung verbaler Daten behandelt.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 68,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Forschungsmethodik und Datenanalyse",
+        "courseFact": "wipsy.sem2.c2",
+        "description": "Die Inhalte des Kurses beziehen sich auf die Theorie und Anwendung verschiedener Forschungsmethoden, die im Zusammenhang mit der Planung, Durchführung, Auswertung und Interpretation von psychologischen Fragestellungen vorgestellt werden. Zunächst wird ein Überblick über fundamentale methodologische Grundbegriffe und Konzepte der Psychologie als empirische Wissenschaft vermittelt. Außerdem werden Grundlagen zur Abfassung eines wissenschaftlichen Berichts, ethische Aspekte des psychologischen Forschens und die Gestaltung von empirischen Untersuchungen behandelt. Anschließend werden die wichtigsten Verfahren zur Datenerhebung, beispielsweise Beobachtung oder psychologische Tests, dargestellt. Des Weiteren werden Methoden zur Aufbereitung qualitativer und quantitativer Daten zur Vorbereitung einer fundierten Datenanalyse erläutert. Anschließend werden die statistischen Basisqualifikationen im Zusammenhang mit Datenanalyse und Auswertung vertieft. Es werden ausgewählte Methoden aus den Bereichen Dimensionsreduktion, Inferenzstatistik, mathematische Modelle und Auswertung verbaler Daten behandelt."
+      }
+    },
+    {
+      "id": "wipsy.mhb.bsta01-02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Statistik",
+      "source": {
+        "excerpt": "Der Begriff \"Statistik\" beschreibt i.d.R. zwei Phänomene: (i) die tabellarische und/oder grafische Aufbereitung von Daten und (ii) statistische Methoden, die verwendet werden, um Daten zu erheben, aufzubereiten und daraus Schlüsse zu ziehen. Daraus geht unmittelbar hervor, dass die Konfrontation mit Statistik allgegenwärtig ist - ob im Studium, in dem z.B. statistische Methoden in verwandten Kursen oder in Bachelor-Arbeiten Anwendung finden, oder im beruflichen Alltag, in dem z.B. Manager täglich mit statistischen Auswertungen konfrontiert sind, die sie verstehen und interpretieren müssen. Ziel des Kurses ist es daher, die wesentlichsten Elemente statistischer Verfahren zu vermitteln. Methodisch umfasst der Kurs zwei Schritte. Erstens werden theoretische Grundlagen zu den einzelnen statistischen Verfahren dargelegt und diese anhand von kleineren Beispielen und (interaktiven) Illustrationen vertieft. Zweitens werden die erlernten Methoden anhand von Anwendungsfällen einstudiert. Inhaltlich gliedert sich der Kurs in drei Teile. Die beschreibende (oder deskriptive) Statistik befasst sich mit unterschiedlichen Darstellungsformen von Daten. Die Wahrscheinlichkeitsrechnung dient vor allem als Grundlage für die schließende Statistik (oder Inferenzstatistik), bei der der Versuch unternommen wird, aus einer sog. Stichprobe Rückschlüsse auf die Grundgesamtheit zu ziehen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 76,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Statistik",
+        "courseFact": "wipsy.sem2.c3",
+        "description": "Der Begriff \"Statistik\" beschreibt i.d.R. zwei Phänomene: (i) die tabellarische und/oder grafische Aufbereitung von Daten und (ii) statistische Methoden, die verwendet werden, um Daten zu erheben, aufzubereiten und daraus Schlüsse zu ziehen. Daraus geht unmittelbar hervor, dass die Konfrontation mit Statistik allgegenwärtig ist - ob im Studium, in dem z.B. statistische Methoden in verwandten Kursen oder in Bachelor-Arbeiten Anwendung finden, oder im beruflichen Alltag, in dem z.B. Manager täglich mit statistischen Auswertungen konfrontiert sind, die sie verstehen und interpretieren müssen. Ziel des Kurses ist es daher, die wesentlichsten Elemente statistischer Verfahren zu vermitteln. Methodisch umfasst der Kurs zwei Schritte. Erstens werden theoretische Grundlagen zu den einzelnen statistischen Verfahren dargelegt und diese anhand von kleineren Beispielen und (interaktiven) Illustrationen vertieft. Zweitens werden die erlernten Methoden anhand von Anwendungsfällen einstudiert. Inhaltlich gliedert sich der Kurs in drei Teile. Die beschreibende (oder deskriptive) Statistik befasst sich mit unterschiedlichen Darstellungsformen von Daten. Die Wahrscheinlichkeitsrechnung dient vor allem als Grundlage für die schließende Statistik (oder Inferenzstatistik), bei der der Versuch unternommen wird, aus einer sog. Stichprobe Rückschlüsse auf die Grundgesamtheit zu ziehen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpips01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Interkulturelle Psychologie",
+      "source": {
+        "excerpt": "In einer globalisierten und zunehmend sich polarisierenden Welt sind internationale Begegnungen, Kooperationen und Aktivitäten selbstverständlich geworden. Meist verlaufen diese Begegnungen kulturell unterschiedlicher Personen erfolgreich und für beide Seiten zufriedenstellend. Nicht selten kommt es jedoch auch zu kritischen Situationen, bei denen das Verhalten des anderen als bedrohlich, unangemessen oder nutzlos angesehen wird und nicht den eigenen Erwartungen entspricht. In diesem Kurs lernen die Studierenden, kulturell bedingte Unterschiede zu verstehen, angemessen darauf zu reagieren und damit in berufsrelevanten Situationen umzugehen. Es werden die Bereiche der interkulturellen Unterschiede, Besonderheiten und der Zusammenarbeit in interkulturellen Teams und Organisationen angesprochen sowie die Ausrichtung von Kommunikation in unterschiedlichen kulturellen Kontexten. Nach einer Definition und Konzeptualisierung von Kultur und ihren Dimensionen, deren Einordnung in den Forschungskontext werden praxisrelevante Themen wie Interkulturelles Management, Interkulturelles Marketing und Interkulturelles Training aufgegriffen. Ein besonderes Augenmerk wird auf die Bereiche des Diversity Managements und das Wertemanagement im unternehmerischen Umfeld gelegt.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 85,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Interkulturelle Psychologie",
+        "courseFact": "wipsy.sem2.c4",
+        "description": "In einer globalisierten und zunehmend sich polarisierenden Welt sind internationale Begegnungen, Kooperationen und Aktivitäten selbstverständlich geworden. Meist verlaufen diese Begegnungen kulturell unterschiedlicher Personen erfolgreich und für beide Seiten zufriedenstellend. Nicht selten kommt es jedoch auch zu kritischen Situationen, bei denen das Verhalten des anderen als bedrohlich, unangemessen oder nutzlos angesehen wird und nicht den eigenen Erwartungen entspricht. In diesem Kurs lernen die Studierenden, kulturell bedingte Unterschiede zu verstehen, angemessen darauf zu reagieren und damit in berufsrelevanten Situationen umzugehen. Es werden die Bereiche der interkulturellen Unterschiede, Besonderheiten und der Zusammenarbeit in interkulturellen Teams und Organisationen angesprochen sowie die Ausrichtung von Kommunikation in unterschiedlichen kulturellen Kontexten. Nach einer Definition und Konzeptualisierung von Kultur und ihren Dimensionen, deren Einordnung in den Forschungskontext werden praxisrelevante Themen wie Interkulturelles Management, Interkulturelles Marketing und Interkulturelles Training aufgegriffen. Ein besonderes Augenmerk wird auf die Bereiche des Diversity Managements und das Wertemanagement im unternehmerischen Umfeld gelegt."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwppwpp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Wirtschaftspsychologie in der Praxis",
+      "source": {
+        "excerpt": "Die Wirtschaftspsychologie umfasst ein breites Spektrum an betriebs- und volkswirtschaftlich relevanten Themen. Der Kurs bietet Studierenden dabei die Gelegenheit, sich mit einem praxisnahen Thema der Wirtschaftspsychologie wie zum Beispiel Arbeitsmotivation, Unternehmenskultur oder Steuerpsychologie aktiv auseinanderzusetzen, sich mit entsprechender wissenschaftlicher Literatur vertraut zu machen, praxisnah anzuwenden und darüber kritisch zu reflektieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 93,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: Wirtschaftspsychologie in der Praxis",
+        "courseFact": "wipsy.sem2.c5",
+        "description": "Die Wirtschaftspsychologie umfasst ein breites Spektrum an betriebs- und volkswirtschaftlich relevanten Themen. Der Kurs bietet Studierenden dabei die Gelegenheit, sich mit einem praxisnahen Thema der Wirtschaftspsychologie wie zum Beispiel Arbeitsmotivation, Unternehmenskultur oder Steuerpsychologie aktiv auseinanderzusetzen, sich mit entsprechender wissenschaftlicher Literatur vertraut zu machen, praxisnah anzuwenden und darüber kritisch zu reflektieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlpops02-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Grundlagen der Arbeits- und Organisationspsychologie",
+      "source": {
+        "excerpt": "Die Zusammenarbeit von Menschen in Organisationen wird ganz entscheidend von den formellen und informellen Prozessen der Interaktion und Kommunikation determiniert. Der Kurs befasst sich mit den theoretischen Grundlagen, Konzepten und Methoden der Arbeits- und Organisationsgestaltung und nimmt dabei die Auswirkungen auf das Erleben und Handeln der verschiedenen Organisationsmitglieder in den Blick.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 101,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Grundlagen der Arbeits- und Organisationspsychologie",
+        "courseFact": "wipsy.sem3.c1",
+        "description": "Die Zusammenarbeit von Menschen in Organisationen wird ganz entscheidend von den formellen und informellen Prozessen der Interaktion und Kommunikation determiniert. Der Kurs befasst sich mit den theoretischen Grundlagen, Konzepten und Methoden der Arbeits- und Organisationsgestaltung und nimmt dabei die Auswirkungen auf das Erleben und Handeln der verschiedenen Organisationsmitglieder in den Blick."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbmps02",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Konsumentenverhalten",
+      "source": {
+        "excerpt": "Unternehmen müssen ihre Kunden und deren Kauf- und Konsumverhalten kennen, um Trends frühzeitig wahrzunehmen und Chancen der Bedarfsdeckung zu nutzen. Deshalb ist es unerlässlich, zu analysieren, wie Kunden ihre Ressourcen (Zeit, Geld, Aufwand) einteilen und welche Faktoren zur Kaufentscheidung beitragen. Hierzu müssen beispielsweise die folgenden Fragen beantwortet werden: Was, warum, wann, wie, wie oft und wo kauft der Kunde? Wie beeinflussen die Merkmale von Produkten und Dienstleistungen den Kaufentscheidungsprozess? Und welche anderen Aspekte und Faktoren sind wichtig? Dieser Kurs macht die Studierenden mit wesentlichen psychologischen Erklärungsansätzen und Modellen des Konsumentenverhaltens vertraut. Er beleuchtet die Kaufentscheidungsprozesse von privaten Haushalten und beschaffenden Organisationen, untersucht die individuellen und sozialen Faktoren, die diese Prozesse jeweils beeinflussen und zeigt zentrale Konzepte zur Kundenbindung auf. Zudem vermittelt er die Besonderheiten der Vermarktung von Dienstleistungen und stellt Ansätze vor, wie Unternehmen diesen spezifischen Anforderungen wirksam begegnen können.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 109,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Konsumentenverhalten",
+        "courseFact": "wipsy.sem3.c2",
+        "description": "Unternehmen müssen ihre Kunden und deren Kauf- und Konsumverhalten kennen, um Trends frühzeitig wahrzunehmen und Chancen der Bedarfsdeckung zu nutzen. Deshalb ist es unerlässlich, zu analysieren, wie Kunden ihre Ressourcen (Zeit, Geld, Aufwand) einteilen und welche Faktoren zur Kaufentscheidung beitragen. Hierzu müssen beispielsweise die folgenden Fragen beantwortet werden: Was, warum, wann, wie, wie oft und wo kauft der Kunde? Wie beeinflussen die Merkmale von Produkten und Dienstleistungen den Kaufentscheidungsprozess? Und welche anderen Aspekte und Faktoren sind wichtig? Dieser Kurs macht die Studierenden mit wesentlichen psychologischen Erklärungsansätzen und Modellen des Konsumentenverhaltens vertraut. Er beleuchtet die Kaufentscheidungsprozesse von privaten Haushalten und beschaffenden Organisationen, untersucht die individuellen und sozialen Faktoren, die diese Prozesse jeweils beeinflussen und zeigt zentrale Konzepte zur Kundenbindung auf. Zudem vermittelt er die Besonderheiten der Vermarktung von Dienstleistungen und stellt Ansätze vor, wie Unternehmen diesen spezifischen Anforderungen wirksam begegnen können."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbbwme01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Managerial Economics",
+      "source": {
+        "excerpt": "Basis für (fast) alle ökonomischen Fragestellungen ist das Problem der Knappheit. Aufbauend auf dieser Erkenntnis befasst sich dieser Kurs mit drei zentralen Aspekten. Erstens wird das Zusammenspiel von Angebot und Nachfrage auf Märkten analysiert. Zweitens werden Erkenntnisse über das Verhalten von Konsumenten auf Märkten erarbeitet. Drittens stehen unternehmerische Entscheidungen im Mittelpunkt, die u.a. von der zur Verfügung stehenden Produktionstechnologie und den Wettbewerbsbedingungen auf Märkten abhängen. Diese drei Kernelemente werden aus einer anwendungsorientierten Perspektive vermittelt, in der jeweils der Bezug zu (aktuellen) Herausforderungen des Managements von Firmen hergestellt wird. Der Kurs beinhaltet daher sowohl die Auseinandersetzung mit ökonomischen Theorien als auch deren Anwendungen in der unternehmerischen Praxis.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 118,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Managerial Economics",
+        "courseFact": "wipsy.sem3.c3",
+        "description": "Basis für (fast) alle ökonomischen Fragestellungen ist das Problem der Knappheit. Aufbauend auf dieser Erkenntnis befasst sich dieser Kurs mit drei zentralen Aspekten. Erstens wird das Zusammenspiel von Angebot und Nachfrage auf Märkten analysiert. Zweitens werden Erkenntnisse über das Verhalten von Konsumenten auf Märkten erarbeitet. Drittens stehen unternehmerische Entscheidungen im Mittelpunkt, die u.a. von der zur Verfügung stehenden Produktionstechnologie und den Wettbewerbsbedingungen auf Märkten abhängen. Diese drei Kernelemente werden aus einer anwendungsorientierten Perspektive vermittelt, in der jeweils der Bezug zu (aktuellen) Herausforderungen des Managements von Firmen hergestellt wird. Der Kurs beinhaltet daher sowohl die Auseinandersetzung mit ökonomischen Theorien als auch deren Anwendungen in der unternehmerischen Praxis."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbpsapwgsdp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen",
+      "source": {
+        "excerpt": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Wahrnehmung, Gedächtnis, Sprache sowie Denken und Problemlösen aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen, wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 127,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Allgemeine Psychologie: Wahrnehmung, Gedächtnis, Sprache, Denken und Problemlösen",
+        "courseFact": "wipsy.sem3.c4",
+        "description": "Die Allgemeine Psychologie gehört zu den Grundlagenfächern der Psychologie und beschäftigt sich mit den allgemeinen Gesetzmäßigkeiten, die menschliches Erleben und Verhalten beschreiben, erklären und vorhersagen können. Allen Themenbereichen der Allgemeinen Psychologie ist neben ihren allgemeinen Gesetzmäßigkeiten gemeinsam, dass sie die Aufnahme, Verarbeitung, Speicherung und Abrufung von Informationen fokussieren. Die Allgemeine Psychologie wird deswegen auch oft als Kognitive Psychologie bezeichnet. Dieser Kurs beinhaltet die Themen Wahrnehmung, Gedächtnis, Sprache sowie Denken und Problemlösen aus diesem Grundlagenfach. Dabei wird der Fokus auf die jeweiligen psychologischen Aspekte der Informationsverarbeitung in den vier Inhaltsgebieten gelegt. Im Mittelpunkt stehen psychologische Theorien, Mechanismen oder Erklärungsansätze, die die Entwicklung in dem jeweiligen Themengebiet bis zum aktuellen, wissenschaftlichen Stand nachvollziehen. Jeder der vier Bereiche wird mit einem Anwendungsbeispiel abgeschlossen, um die praktische Bedeutsamkeit transparent zu machen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbmwpqfm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Praktische Anwendung qualitativer Erhebungsmethoden",
+      "source": {
+        "excerpt": "Qualitative Forschung ist eine Methode, die darauf abzielt, ein tiefes Verständnis von sozialen Phänomenen, individuellen Erfahrungen und Kontexten zu gewinnen. Im Gegensatz zur quantitativen Forschung, die sich auf numerische Daten und statistische Analysen konzentriert, verwendet qualitative Forschung narrative Beschreibungen, Beobachtungen und Interpretationen, um Erkenntnisse zu generieren. Der Kurs vermittelt fundiertes Wissen über die Konzipierung und Durchführung von qualitativen Forschungsprojekten mit dem Fokus auf die realistische Anwendbarkeit. Ein wesentlicher Bestandteil sind hands-on Erfahrungselemente, in denen Studierende die Möglichkeit bekommen, ein Forschungsprojekt zu entwerfen, ein geeignetes Sampling zu planen und auszuwählen, qualitative Erhebungsmethoden wie Leitfadeninterviews, Beobachtungen und Fokusgruppen durchzuführen und ihre Ergebnisse zusammenzufassen und zu präsentieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 135,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: Praktische Anwendung qualitativer Erhebungsmethoden",
+        "courseFact": "wipsy.sem3.c5",
+        "description": "Qualitative Forschung ist eine Methode, die darauf abzielt, ein tiefes Verständnis von sozialen Phänomenen, individuellen Erfahrungen und Kontexten zu gewinnen. Im Gegensatz zur quantitativen Forschung, die sich auf numerische Daten und statistische Analysen konzentriert, verwendet qualitative Forschung narrative Beschreibungen, Beobachtungen und Interpretationen, um Erkenntnisse zu generieren. Der Kurs vermittelt fundiertes Wissen über die Konzipierung und Durchführung von qualitativen Forschungsprojekten mit dem Fokus auf die realistische Anwendbarkeit. Ein wesentlicher Bestandteil sind hands-on Erfahrungselemente, in denen Studierende die Möglichkeit bekommen, ein Forschungsprojekt zu entwerfen, ein geeignetes Sampling zu planen und auszuwählen, qualitative Erhebungsmethoden wie Leitfadeninterviews, Beobachtungen und Fokusgruppen durchzuführen und ihre Ergebnisse zusammenzufassen und zu präsentieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwppdps01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Persönlichkeitspsychologie & Differentielle Psychologie",
+      "source": {
+        "excerpt": "Menschen nehmen das Verhalten anderer Menschen sowie eigenes Erleben und Verhalten durch die subjektive Brille des Alltags wahr. Sie haben Vorstellungen darüber, was die Persönlichkeit eines Menschen ausmacht, wie Persönlichkeit entsteht und suchen nach Erklärungen für auffälliges Verhalten und auffällige Persönlichkeiten. Dabei wollen Menschen verstehen, was Andere zu extremem Verhalten veranlasst. Der Kurs vermittelt den Zugang zum Konstrukt der Persönlichkeit sowie methodisch-theoretisches Wissen zu seiner Erfassung. Er beleuchtet die Faktoren zur Entwicklung von Persönlichkeit und geht auf Ursachen von Verhaltensauffälligkeiten und Möglichkeiten ihrer Behandlung ein.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 142,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Persönlichkeitspsychologie & Differentielle Psychologie",
+        "courseFact": "wipsy.sem4.c1",
+        "description": "Menschen nehmen das Verhalten anderer Menschen sowie eigenes Erleben und Verhalten durch die subjektive Brille des Alltags wahr. Sie haben Vorstellungen darüber, was die Persönlichkeit eines Menschen ausmacht, wie Persönlichkeit entsteht und suchen nach Erklärungen für auffälliges Verhalten und auffällige Persönlichkeiten. Dabei wollen Menschen verstehen, was Andere zu extremem Verhalten veranlasst. Der Kurs vermittelt den Zugang zum Konstrukt der Persönlichkeit sowie methodisch-theoretisches Wissen zu seiner Erfassung. Er beleuchtet die Faktoren zur Entwicklung von Persönlichkeit und geht auf Ursachen von Verhaltensauffälligkeiten und Möglichkeiten ihrer Behandlung ein."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwppdia01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Psychologische Diagnostik",
+      "source": {
+        "excerpt": "Vor dem Hintergrund des \"War of Talents\" ist es im wirtschaftlichen Umfeld von besonderer Bedeutung, Stellen richtig zu besetzen und Mitarbeiter gezielt auf die für sie passenden Positionen zu setzen. Hierfür bilden diagnostische Kenntnisse die Grundlage. Sie stellen eine zentrale Differenzierung des Studiengangs gegenüber anderen Disziplinen dar. Die Studierenden erwerben grundlegende Kenntnisse über die theoretischen und methodischen Grundlagen der Psychologischen Diagnostik und lernen deren Anwendungsfelder kennen. Studierende sind in der Lage, entsprechend der Fragestellung psychometrische Testverfahren auszuwählen, zu beurteilen, anzuwenden und auszuwerten. Sie erwerben zudem die Fertigkeit, einzelne Teilschritte des diagnostischen Prozesses selbst zu entwerfen und deren Güte zu beurteilen. Es werden ausgewählte Testverfahren in den Bereichen Persönlichkeit, Leistung und zur Messung spezifischer psychologischer Konstrukte dargestellt. Darüber hinaus wird den Studierenden Wissen zur Erstellung und Interpretation von psychologischen Gutachten vermittelt.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 150,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Psychologische Diagnostik",
+        "courseFact": "wipsy.sem4.c2",
+        "description": "Vor dem Hintergrund des \"War of Talents\" ist es im wirtschaftlichen Umfeld von besonderer Bedeutung, Stellen richtig zu besetzen und Mitarbeiter gezielt auf die für sie passenden Positionen zu setzen. Hierfür bilden diagnostische Kenntnisse die Grundlage. Sie stellen eine zentrale Differenzierung des Studiengangs gegenüber anderen Disziplinen dar. Die Studierenden erwerben grundlegende Kenntnisse über die theoretischen und methodischen Grundlagen der Psychologischen Diagnostik und lernen deren Anwendungsfelder kennen. Studierende sind in der Lage, entsprechend der Fragestellung psychometrische Testverfahren auszuwählen, zu beurteilen, anzuwenden und auszuwerten. Sie erwerben zudem die Fertigkeit, einzelne Teilschritte des diagnostischen Prozesses selbst zu entwerfen und deren Güte zu beurteilen. Es werden ausgewählte Testverfahren in den Bereichen Persönlichkeit, Leistung und zur Messung spezifischer psychologischer Konstrukte dargestellt. Darüber hinaus wird den Studierenden Wissen zur Erstellung und Interpretation von psychologischen Gutachten vermittelt."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpkum01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Konfliktmanagement und Mediation",
+      "source": {
+        "excerpt": "Im wirtschaftlichen Kontext treffen oftmals unterschiedliche Perspektiven von Verhandlungspartnern oder Parteien aufeinander. So entstehen oft Konflikte, weil die Beteiligten unterschiedliche Ziele verfolgen und Situationen unterschiedlich bewerten. Insbesondere vor dem Hintergrund der Transformations- und Restrukturierungsprozesse in den Unternehmen sind Konflikte aufgrund unterschiedlicher Interessen oftmals vorprogrammiert. Damit die verschiedenen Sichtweisen der beteiligten Parteien nicht in einem Eskalations- und Vernichtungsszenario enden, sind Kenntnisse um das Wesen und die Struktur von Konflikten, Techniken zu deren Bewältigung sowie grundlegendes Wissen hinsichtlich der Möglichkeiten erfolgreicher Kommunikation auf verbaler und non-verbaler Ebene essentiell. Dieses Verständnis gilt es, den Studierenden im Rahmen des Kurses zu präsentieren und ihnen das notwendige Handwerkszeug zum Erkennen von Konflikten, zu deren Lösung sowie zur Führung von Verhandlungen zu vermitteln. In diesem Zusammenhang wird die Mediation als zunehmend gebräuchliches Verfahren der Konfliktlösung herausgestellt.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 158,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Konfliktmanagement und Mediation",
+        "courseFact": "wipsy.sem4.c3",
+        "description": "Im wirtschaftlichen Kontext treffen oftmals unterschiedliche Perspektiven von Verhandlungspartnern oder Parteien aufeinander. So entstehen oft Konflikte, weil die Beteiligten unterschiedliche Ziele verfolgen und Situationen unterschiedlich bewerten. Insbesondere vor dem Hintergrund der Transformations- und Restrukturierungsprozesse in den Unternehmen sind Konflikte aufgrund unterschiedlicher Interessen oftmals vorprogrammiert. Damit die verschiedenen Sichtweisen der beteiligten Parteien nicht in einem Eskalations- und Vernichtungsszenario enden, sind Kenntnisse um das Wesen und die Struktur von Konflikten, Techniken zu deren Bewältigung sowie grundlegendes Wissen hinsichtlich der Möglichkeiten erfolgreicher Kommunikation auf verbaler und non-verbaler Ebene essentiell. Dieses Verständnis gilt es, den Studierenden im Rahmen des Kurses zu präsentieren und ihnen das notwendige Handwerkszeug zum Erkennen von Konflikten, zu deren Lösung sowie zur Führung von Verhandlungen zu vermitteln. In diesem Zusammenhang wird die Mediation als zunehmend gebräuchliches Verfahren der Konfliktlösung herausgestellt."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwpatwp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Seminar: Aktuelle Themen in der Wirtschaftspsychologie",
+      "source": {
+        "excerpt": "Ziel dieses Kurses ist, die neusten Trends und Entwicklungen zu vermitteln sowie Einblicke in spezielle Bereiche und Themen der Wirtschaftspsychologie zu geben. Dabei werden jedoch nicht nur Themen und Ansätze aufgegriffen, die aus Sicht der bisherigen Lehre gänzlich neu sind, sondern das Modul bietet den Studierenden auch die Chance, sich in Bezug auf alle bisher unterrichteten Themen auf den neusten Stand der Dinge zu bringen. Es wird die Möglichkeit eröffnet, das im Studium Erlernte in Bezug auf ein spezielles Thema noch einmal vor dem Hintergrund der aktuellen Entwicklungen in der Wirtschaftspsychologie zu reflektieren und eigene Ideen hierzu zu entwickeln. Die inhaltlichen Schwerpunkte hängen damit sowohl von den aktuellen Entwicklungen in der Wirtschaftspsychologie als auch dem Verlauf des Studiums und den gemeinsamen Entscheidungen von Studierenden und Dozenten ab. Beispiele für Inhalte können dabei die Kompetenzentwicklung von Mitarbeitern im Rahmen des mobilen Arbeitens sein. Auch Megatrends und -themen gehören auf die Agenda (aktuell z. B. die Bedeutung und Rolle von Social Media für Recruiting und Employer Branding und Konzepte der Zusammenarbeit von \"Silver Agers\" und \"Digital Natives\" im Zuge des Fachkräftemangels etc.). Ebenso können globale Entwicklungen wie Arbeitswelten im Umbruch und die neue Generation von globalen Kandidaten vertiefend betrachtet und diskutiert werden.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 166,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Seminar: Aktuelle Themen in der Wirtschaftspsychologie",
+        "courseFact": "wipsy.sem4.c4",
+        "description": "Ziel dieses Kurses ist, die neusten Trends und Entwicklungen zu vermitteln sowie Einblicke in spezielle Bereiche und Themen der Wirtschaftspsychologie zu geben. Dabei werden jedoch nicht nur Themen und Ansätze aufgegriffen, die aus Sicht der bisherigen Lehre gänzlich neu sind, sondern das Modul bietet den Studierenden auch die Chance, sich in Bezug auf alle bisher unterrichteten Themen auf den neusten Stand der Dinge zu bringen. Es wird die Möglichkeit eröffnet, das im Studium Erlernte in Bezug auf ein spezielles Thema noch einmal vor dem Hintergrund der aktuellen Entwicklungen in der Wirtschaftspsychologie zu reflektieren und eigene Ideen hierzu zu entwickeln. Die inhaltlichen Schwerpunkte hängen damit sowohl von den aktuellen Entwicklungen in der Wirtschaftspsychologie als auch dem Verlauf des Studiums und den gemeinsamen Entscheidungen von Studierenden und Dozenten ab. Beispiele für Inhalte können dabei die Kompetenzentwicklung von Mitarbeitern im Rahmen des mobilen Arbeitens sein. Auch Megatrends und -themen gehören auf die Agenda (aktuell z. B. die Bedeutung und Rolle von Social Media für Recruiting und Employer Branding und Konzepte der Zusammenarbeit von \"Silver Agers\" und \"Digital Natives\" im Zuge des Fachkräftemangels etc.). Ebenso können globale Entwicklungen wie Arbeitswelten im Umbruch und die neue Generation von globalen Kandidaten vertiefend betrachtet und diskutiert werden."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbgppqnfm01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Erhebung und Analyse quantitativer Daten in der Praxis",
+      "source": {
+        "excerpt": "Quantitative Forschung ist eine systematische Untersuchungsmethode, die darauf abzielt, Daten in numerischer Form zu sammeln, zu analysieren und zu interpretieren, um Muster, Beziehungen und Trends zu identifizieren. Im Gegensatz zur qualitativen Forschung, die sich auf narrative Beschreibungen und subjektive Interpretationen konzentriert, verwendet quantitative Forschung statistische Analysen, um objektive Schlussfolgerungen zu ziehen. Der Kurs bietet detailliertes Wissen über die Konzipierung und Durchführung von quantitativen Forschungsprojekten mit dem Schwerpunkt auf der praktischen Anwendbarkeit. Ein wesentlicher Bestandteil sind hands-on Erfahrungselemente, in denen Studierende die Möglichkeit bekommen, ein Forschungsprojekt zu entwerfen, eine geeignete Stichprobengröße zu planen und auszuwählen, quantitative Methoden wie Umfragen und statistische Tests durchzuführen und ihre Ergebnisse aufzubereiten und zu präsentieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 174,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: Erhebung und Analyse quantitativer Daten in der Praxis",
+        "courseFact": "wipsy.sem4.c5",
+        "description": "Quantitative Forschung ist eine systematische Untersuchungsmethode, die darauf abzielt, Daten in numerischer Form zu sammeln, zu analysieren und zu interpretieren, um Muster, Beziehungen und Trends zu identifizieren. Im Gegensatz zur qualitativen Forschung, die sich auf narrative Beschreibungen und subjektive Interpretationen konzentriert, verwendet quantitative Forschung statistische Analysen, um objektive Schlussfolgerungen zu ziehen. Der Kurs bietet detailliertes Wissen über die Konzipierung und Durchführung von quantitativen Forschungsprojekten mit dem Schwerpunkt auf der praktischen Anwendbarkeit. Ein wesentlicher Bestandteil sind hands-on Erfahrungselemente, in denen Studierende die Möglichkeit bekommen, ein Forschungsprojekt zu entwerfen, eine geeignete Stichprobengröße zu planen und auszuwählen, quantitative Methoden wie Umfragen und statistische Tests durchzuführen und ihre Ergebnisse aufzubereiten und zu präsentieren. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbaibepaihr01-d",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: KI im Personalmanagement",
+      "source": {
+        "excerpt": "Wenn wir KI im Personalwesen anwenden, sind ethische Überlegungen unabdingbar. Unternehmen müssen sicherstellen, dass der Einsatz von KI in der Personalarbeit verantwortungsvoll und fair ist und mit ihren Werten und Grundsätzen im Einklang steht. Darüber hinaus müssen Wege gefunden werden, wie KI dabei helfen kann, Voreingenommenheit und Vorurteile in HR-Prozessen zu erkennen und abzuschwächen, Vielfalt und Inklusion zu fördern und die Effektivität von KI-gesteuerten Tools bei der Erstellung inklusiverer Stellenbeschreibungen und Arbeitsplatzrichtlinien zu bewerten. Nur dann werden die Mitarbeitenden die neuen Prozesse akzeptieren und ihnen vertrauen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 506,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: KI im Personalmanagement",
+        "courseFact": "wipsy.sem5.c3",
+        "description": "Wenn wir KI im Personalwesen anwenden, sind ethische Überlegungen unabdingbar. Unternehmen müssen sicherstellen, dass der Einsatz von KI in der Personalarbeit verantwortungsvoll und fair ist und mit ihren Werten und Grundsätzen im Einklang steht. Darüber hinaus müssen Wege gefunden werden, wie KI dabei helfen kann, Voreingenommenheit und Vorurteile in HR-Prozessen zu erkennen und abzuschwächen, Vielfalt und Inklusion zu fördern und die Effektivität von KI-gesteuerten Tools bei der Erstellung inklusiverer Stellenbeschreibungen und Arbeitsplatzrichtlinien zu bewerten. Nur dann werden die Mitarbeitenden die neuen Prozesse akzeptieren und ihnen vertrauen. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlrabr01-01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Arbeitsrecht I: Begründung des Arbeitsverhältnisses",
+      "source": {
+        "excerpt": "Den Studierenden soll vermittelt werden, dass die Arbeitnehmer wegen ihrer persönlichen Abhängigkeit gegenüber dem Arbeitgeber durch die arbeitsrechtlichen Vorschriften besonders geschützt werden sollen. Im Mittelpunkt des Kurses stehen der Begriff des Arbeitnehmers, die Gesetze, Vorschriften und Vereinbarungen, also die Quellen des Arbeitsrechts und deren Rangfolge. Die Begründung des Arbeitsverhältnisses, durch Ausschreibung, das Vorstellungsgespräch und das Fragerecht des Arbeitgebers wird auf der Ebene der Vertragsanbahnung dargestellt. Die Studierenden werden lernen, dass auch bei Abschluss des Arbeitsvertrages der Grundsatz der Vertragsfreiheit gilt, dieser aber wiederum zum Schutz des Arbeitnehmers zahlreiche Einschränkungen erfahren hat. Die einzelnen Rechte und Pflichten aus dem Arbeitsverhältnis, z. B. die Arbeitspflicht, der Beschäftigungsanspruch, die Lohnzahlungspflicht, der Anspruch auf Erholungsurlaub und die Entgeltfortzahlung im Krankheitsfall, werden dann den Studierenden ausführlich vermittelt. Am Ende des Kurses lernen Sie das befristete Arbeitsverhältnis, das Probearbeitsverhältnis und das Leiharbeitsverhältnis kennen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 514,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Arbeitsrecht I: Begründung des Arbeitsverhältnisses",
+        "courseFact": "wipsy.sem6.c1",
+        "description": "Den Studierenden soll vermittelt werden, dass die Arbeitnehmer wegen ihrer persönlichen Abhängigkeit gegenüber dem Arbeitgeber durch die arbeitsrechtlichen Vorschriften besonders geschützt werden sollen. Im Mittelpunkt des Kurses stehen der Begriff des Arbeitnehmers, die Gesetze, Vorschriften und Vereinbarungen, also die Quellen des Arbeitsrechts und deren Rangfolge. Die Begründung des Arbeitsverhältnisses, durch Ausschreibung, das Vorstellungsgespräch und das Fragerecht des Arbeitgebers wird auf der Ebene der Vertragsanbahnung dargestellt. Die Studierenden werden lernen, dass auch bei Abschluss des Arbeitsvertrages der Grundsatz der Vertragsfreiheit gilt, dieser aber wiederum zum Schutz des Arbeitnehmers zahlreiche Einschränkungen erfahren hat. Die einzelnen Rechte und Pflichten aus dem Arbeitsverhältnis, z. B. die Arbeitspflicht, der Beschäftigungsanspruch, die Lohnzahlungspflicht, der Anspruch auf Erholungsurlaub und die Entgeltfortzahlung im Krankheitsfall, werden dann den Studierenden ausführlich vermittelt. Am Ende des Kurses lernen Sie das befristete Arbeitsverhältnis, das Probearbeitsverhältnis und das Leiharbeitsverhältnis kennen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.dlbwppnp01",
+      "kind": "structured",
+      "label": "Kursbeschreibung: Projekt: Nachhaltiges Personalmanagement",
+      "source": {
+        "excerpt": "In diesem Kurs werden die Studierenden in die Grundlagen des Personalmanagements eingeführt, wobei ein besonderer Schwerpunkt auf der Rolle der Nachhaltigkeit liegt. Sie lernen, wie eine nachhaltige Ausrichtung des Personalmanagements dazu beitragen kann, sowohl die Unternehmensziele als auch gesellschaftliche Verantwortung zu erfüllen. Dabei werden sie sich mit Themen wie u.a. Diversity, Green HRM, Gesundheitsförderung und Sustainable Leadership auseinandersetzen. Darüber hinaus werden sie sich mit verschiedenen Ansätzen zur Förderung nachhaltigkeitsorientierten Handelns von Beschäftigten, wie Nudging und Anreizsystemen, beschäftigen. Durch die Analyse von Best-Practice-Beispielen erhalten die Studierenden Einblicke in erfolgreiche Strategien und Maßnahmen im Bereich Nachhaltiges Personalmanagement. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen.",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 534,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "course": "Projekt: Nachhaltiges Personalmanagement",
+        "courseFact": "wipsy.sem6.c3",
+        "description": "In diesem Kurs werden die Studierenden in die Grundlagen des Personalmanagements eingeführt, wobei ein besonderer Schwerpunkt auf der Rolle der Nachhaltigkeit liegt. Sie lernen, wie eine nachhaltige Ausrichtung des Personalmanagements dazu beitragen kann, sowohl die Unternehmensziele als auch gesellschaftliche Verantwortung zu erfüllen. Dabei werden sie sich mit Themen wie u.a. Diversity, Green HRM, Gesundheitsförderung und Sustainable Leadership auseinandersetzen. Darüber hinaus werden sie sich mit verschiedenen Ansätzen zur Förderung nachhaltigkeitsorientierten Handelns von Beschäftigten, wie Nudging und Anreizsystemen, beschäftigen. Durch die Analyse von Best-Practice-Beispielen erhalten die Studierenden Einblicke in erfolgreiche Strategien und Maßnahmen im Bereich Nachhaltiges Personalmanagement. Speziell im dualen Fernstudium: Im dualen Fernstudium ist der Theorie-Praxis-Transfer anhand eines realen Projekts, das im Praxisbetrieb umgesetzt werden soll, zu leisten. Im Rahmen des Praxisprojektes bearbeiten die Studierenden eine praxisrelevante Fragestellung ihres Praxisbetriebs unter Betreuung einer:s Lehrenden. Eine Betreuung seitens Praxispartner kann auf Wunsch erfolgen."
+      }
+    },
+    {
+      "id": "wipsy.mhb.workload",
+      "kind": "structured",
+      "label": "Arbeitsaufwand je Modul laut Modulhandbuch",
+      "source": {
+        "excerpt": "ECTS- Credits 5 Zeitaufwand Studierende 150 h",
+        "fetchedAt": "2026-12-14T18:02:53.558Z",
+        "file": "sources/wirtschaftspsychologie/pdfs/modulhandbuch.pdf",
+        "page": 12,
+        "url": "https://res.cloudinary.com/iugroup/image/upload/v1796112711/ba_wirtschaftspsychologie_fs-wipsy-02_de_iedyvd.pdf"
+      },
+      "value": {
+        "ects": 5,
+        "hours": 150
+      }
+    }
+  ],
+  "programme": "wirtschaftspsychologie"
+}

@@ -1,0 +1,11 @@
+{
+  "block": "was-du-lernst",
+  "verdicts": [
+    { "sentenceHash": "16764186f1aedac9", "factsHash": "6a573278f7c37228", "verdict": "supported", "reason": "Aufbau (Grundlagen, dann Wirtschaftspsychologie mit den genannten Themen) entspricht dem Fakt." },
+    { "sentenceHash": "2ea0551d131439cd", "factsHash": "999f46794a8d4385", "verdict": "supported", "reason": "Projektthemen KI und Psychologie sowie quantitative Daten stehen im Fakt." },
+    { "sentenceHash": "a14da224ee851e55", "factsHash": "8bf74d0f2882457b", "verdict": "supported", "reason": "Wörtlich im Fakt enthalten." },
+    { "sentenceHash": "02b757fec2c8aa17", "factsHash": "e4871e1b926bd926", "verdict": "supported", "reason": "Die Vertiefungsbeispiele sind vollständig und korrekt übernommen." },
+    { "sentenceHash": "ea0514d677f20349", "factsHash": "4e7dd83916efd491", "verdict": "supported", "reason": "Jeweils zwei Wahlpflichtmodule in A und B steht so im Fakt." },
+    { "sentenceHash": "7e1ad526655c09b7", "factsHash": "976a4055cbed550c", "verdict": "supported", "reason": "Entscheidung im ersten Semester zwischen Praktikum und Praxismodulen, je 30 ECTS, steht im Fakt." }
+  ]
+}

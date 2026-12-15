@@ -1,0 +1,33 @@
+{
+  "block": "flexibilitaet",
+  "briefHash": "cb9338ecd724c25a",
+  "sentences": [
+    {
+      "text": "Du wählst zwischen Vollzeit mit 36 Monaten und ca. 40 Stunden Lernaufwand pro Woche, Teilzeit I mit 48 Monaten und ca. 30 Stunden sowie Teilzeit II mit 72 Monaten und ca. 20 Stunden.",
+      "facts": [
+        "bwl.timemodel.36",
+        "bwl.timemodel.48",
+        "bwl.timemodel.72"
+      ]
+    },
+    {
+      "text": "Zwischen den drei Zeitmodellen kannst Du wechseln.",
+      "facts": [
+        "gl.txt.zeitmodelle-wechseln"
+      ]
+    },
+    {
+      "text": "Du studierst mit interaktiven Online-Lehrveranstaltungen und legst Prüfungen online oder am nächsten Prüfungszentrum ab.",
+      "facts": [
+        "bwl.txt.studienformat"
+      ]
+    },
+    {
+      "text": "Die Regelstudienzeit lässt sich kostenlos um bis zu 12 Monate verlängern, und während eines Urlaubssemesters fallen keine Gebühren an.",
+      "facts": [
+        "gl.txt.verlaengerung",
+        "gl.txt.urlaubssemester"
+      ]
+    }
+  ]
+}

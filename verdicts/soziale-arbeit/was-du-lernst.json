@@ -1,0 +1,41 @@
+{
+  "block": "was-du-lernst",
+  "verdicts": [
+    {
+      "sentenceHash": "de7f9a9555e1b0cb",
+      "factsHash": "33bd23b9b9a5b67a",
+      "verdict": "supported",
+      "reason": "Theorien/Konzepte/Methoden, Bezugswissenschaften Psychologie, Methodenlehre, Soziologie sowie Sozialpolitik, Sozialrecht, Pädagogik sind belegt."
+    },
+    {
+      "sentenceHash": "de0dea301b0a2e56",
+      "factsHash": "c1fc8cb6cea73d47",
+      "verdict": "supported",
+      "reason": "Wörtlich durch den Fakt gedeckt."
+    },
+    {
+      "sentenceHash": "d3af451ae7b23037",
+      "factsHash": "6cb5a99f6d975cd0",
+      "verdict": "supported",
+      "reason": "Wörtlich durch den Fakt gedeckt."
+    },
+    {
+      "sentenceHash": "424f9cf0cc8ec5d4",
+      "factsHash": "a53046a88ddd732f",
+      "verdict": "supported",
+      "reason": "Wörtlich durch den Fakt gedeckt."
+    },
+    {
+      "sentenceHash": "cdd014990c4341a7",
+      "factsHash": "c860b63866b984fa",
+      "verdict": "supported",
+      "reason": "Schwerpunktwahl in den letzten Semestern mit genau diesen Beispielen ist belegt."
+    },
+    {
+      "sentenceHash": "7fd9a9b0a8502352",
+      "factsHash": "730a3734502e7d84",
+      "verdict": "supported",
+      "reason": "Wahl zu Beginn zwischen Praktikum mit Praxisreflexion und allen D-Modulen, keine Mischformen; nur 'bei einem Unternehmen' weggelassen."
+    }
+  ]
+}

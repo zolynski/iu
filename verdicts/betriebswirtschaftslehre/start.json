@@ -1,0 +1,6 @@
+{
+  "block": "start",
+  "verdicts": [
+    { "sentenceHash": "9e7f1d0115359f69", "factsHash": "9e2c4e2500fa5d38", "verdict": "supported", "reason": "Fakt: sofort starten oder Starttermin frei wählen; Satz ist eine knappe Paraphrase." }
+  ]
+}

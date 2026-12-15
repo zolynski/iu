@@ -1,0 +1,403 @@
+{
+  "programme": "wirtschaftspsychologie",
+  "briefs": {
+    "s00-was-bewegt-menschen-dazu-ein-bestimmtes-": {
+      "briefHash": "4a236848bc2cc376"
+    },
+    "s01-zeit-und-ortsunabhaengig-mit-24-7-online": {
+      "briefHash": "d8e5ca343bfbfcda"
+    },
+    "s03-bewirb-dich-jetzt-und-starte-heute-oder-": {
+      "briefHash": "b08aee94574c1bb7"
+    },
+    "s04-bei-der-entwicklung-unserer-studieninhal": {
+      "briefHash": "cfc0fe143db2722e",
+      "skipped": "module availability note; general and not a decision factor"
+    },
+    "s05-inhalte": {
+      "briefHash": "0877444bf26bc19f"
+    },
+    "s06-spezialisierungstracks": {
+      "briefHash": "3527ae0a0532a8af"
+    },
+    "s07-karriere-boost-dein-praktikum-im-fernstu": {
+      "briefHash": "898e7979994c0ab4"
+    },
+    "s08-lerne-deine-studiengangsleitung-kennen": {
+      "briefHash": "2a9c21e10bc9882a",
+      "skipped": "only a headline introducing the programme lead"
+    },
+    "s10-auf-absolvierende-des-studiengangs-wirts": {
+      "briefHash": "85b06e337b32855b"
+    },
+    "s11-alle-unsere-studiengaenge-umfassen-folge": {
+      "briefHash": "eba1e8e7ad281628",
+      "skipped": "only a headline"
+    },
+    "s14-du-hast-fragen-zum-fernstudium-unsere-st": {
+      "briefHash": "b994a800aa814b68"
+    },
+    "s15-anerkennung": {
+      "briefHash": "53c1b3ae13d9a3d4"
+    },
+    "s16-zulassung": {
+      "briefHash": "0191d351841e6c67"
+    },
+    "s20-diese-studiengaenge-koennten-dich-auch-i": {
+      "briefHash": "807989def1db556d",
+      "skipped": "navigation to other programmes"
+    }
+  },
+  "facts": [
+    {
+      "id": "wipsy.txt.worum-es-geht",
+      "kind": "agent",
+      "brief": "s00-was-bewegt-menschen-dazu-ein-bestimmtes-",
+      "topic": "intro",
+      "label": "Worum es geht",
+      "value": "Wirtschaft und Psychologie sind eng verknüpft; im Studium lernt man, wie man das nutzen kann, zum Beispiel um zu verstehen, warum Menschen Produkte kaufen oder Marken treu bleiben und wie Mitarbeitende motiviert werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Was bewegt Menschen dazu, ein bestimmtes Produkt zu kaufen, und warum bleiben sie bestimmten Marken langfristig treu? Und wie können Mitarbeitende optimal motiviert werden, um so den Unternehmenserfolg langfristig zu sichern? Wirtschaft und Psychologie sind eng verknüpft. Und Du lernst, wie Du das nutzen kannst."
+      }
+    },
+    {
+      "id": "wipsy.txt.grundwissen-ki",
+      "kind": "agent",
+      "brief": "s00-was-bewegt-menschen-dazu-ein-bestimmtes-",
+      "topic": "content",
+      "label": "Psychologisches Grundwissen",
+      "value": "Man erwirbt psychologisches Grundwissen, um Wirtschaftsakteur:innen zu verstehen, und beschäftigt sich mit Themen wie dem Zusammenspiel von KI und Psychologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du bekommst das psychologische Grundwissen an die Hand, um Wirtschaftsakteur:innen zu verstehen, damit Unternehmen zum Erfolg zu führen und beschäftigst Dich mit spannenden Themen wie dem Zusammenspiel von KI und Psychologie."
+      }
+    },
+    {
+      "id": "wipsy.txt.vertiefungen",
+      "kind": "agent",
+      "brief": "s00-was-bewegt-menschen-dazu-ein-bestimmtes-",
+      "topic": "content",
+      "label": "Vertiefungen",
+      "value": "Das Wissen lässt sich individuell vertiefen, zum Beispiel in Führung und Karriereplanung, Psychologie der Personalauswahl und -analyse, Organisationsentwicklung und Digitaler Wandel, Psychologie der Kaufentscheidung sowie Coaching und Personalentwicklung.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "Du hast die Chance, Dein Wissen individuell zu vertiefen z. B. in Führung und Karriereplanung, Psychologie der Personalauswahl und -analyse, Organisationsentwicklung und Digitaler Wandel, Psychologie der Kaufentscheidung sowie Coaching und Personalentwicklung."
+      }
+    },
+    {
+      "id": "wipsy.txt.schnittstelle",
+      "kind": "agent",
+      "brief": "s00-was-bewegt-menschen-dazu-ein-bestimmtes-",
+      "topic": "career",
+      "label": "Schnittstelle Wirtschaft und Psychologie",
+      "value": "Nach dem Abschluss ist man fit für eine Vielfalt an Aufgaben an der Schnittstelle zwischen Wirtschaft und Psychologie.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/0/content/0/description",
+        "excerpt": "bist Du fit für eine Vielfalt an Aufgaben - immer an der Schnittstelle zwischen Wirtschaft und Psychologie."
+      }
+    },
+    {
+      "id": "wipsy.txt.zeit-ortsunabhaengig",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "flexibility",
+      "label": "Zeit- und ortsunabhängig",
+      "value": "Das Studium ist zeit- und ortsunabhängig, in Voll- oder Teilzeit, mit Online-Prüfungen 24/7.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/0/description",
+        "excerpt": "zeit- und ortsunabhängig mit 24/7 Online-Prüfungen in Voll- oder Teilzeit."
+      }
+    },
+    {
+      "id": "wipsy.txt.digitaler-campus",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "content",
+      "label": "Digitaler Campus",
+      "value": "Gelernt wird auf einem digitalen Campus mit einer eigenen Lern-KI und multimedialen Tools.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/1/description",
+        "excerpt": "auf Deinem digitalen Campus mit Deiner eigenen Lern-KI und multimedialen Tools."
+      }
+    },
+    {
+      "id": "wipsy.txt.akkreditierter-abschluss",
+      "kind": "agent",
+      "brief": "s01-zeit-und-ortsunabhaengig-mit-24-7-online",
+      "topic": "state-recognition",
+      "label": "Akkreditierter Abschluss",
+      "value": "Der Abschluss ist akkreditiert.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/f1f85ee9-c810-40d6-abb6-6fd7e4519bb3/content/content/0/items/2/description",
+        "excerpt": "Profitiere von einem akkreditierten Abschluss"
+      }
+    },
+    {
+      "id": "wipsy.txt.start-heute",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "start",
+      "label": "Start",
+      "value": "Man kann sofort starten oder einen Starttermin frei wählen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "starte heute - oder wähle flexibel Deinen Starttermin."
+      }
+    },
+    {
+      "id": "wipsy.txt.probemonat",
+      "kind": "agent",
+      "brief": "s03-bewirb-dich-jetzt-und-starte-heute-oder-",
+      "topic": "costs",
+      "label": "Probemonat",
+      "value": "Das Studium lässt sich 1 Monat kostenlos testen; Gebühren für diesen Monat fallen nur an, wenn man weitermacht.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c81baf02-47e8-4bb3-a606-c04d71e34a9a/content/content/0/headline/0/description",
+        "excerpt": "Du kannst uns dann 1 Monat kostenlos testen. Gebühren dafür zahlst Du nur, wenn Du weitermachst."
+      }
+    },
+    {
+      "id": "wipsy.txt.aufbau",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Aufbau des Studiums",
+      "value": "Das Studium beginnt mit Grundlagen aus Psychologie und Wirtschaft; danach geht es um Wirtschaftspsychologie mit Themen wie Personalwesen, psychologischer Diagnostik und Konfliktmanagement.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Dein Studium startest Du mit grundlegendem Wissen aus den Bereichen Psychologie und Wirtschaft bevor es dann spezifischer um das Themenfeld Wirtschaftspsychologie geht. Hierzu gehören unter anderem Themen wie Personalwesen, psychologische Diagnostik und Konfliktmanagement"
+      }
+    },
+    {
+      "id": "wipsy.txt.projekte",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Praxisnahe Projekte",
+      "value": "Praxisnahe Projekte behandeln Themen wie das Zusammenspiel von KI und Psychologie oder die Erhebung und Analyse quantitativer Daten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "aber auch praxisnahe Projekte zu Themen wie dem Zusammenspiel von KI und Psychologie oder der Erhebung und Analyse quantitativer Daten."
+      }
+    },
+    {
+      "id": "wipsy.txt.anwenden",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Psychologie in der Praxis",
+      "value": "Man lernt, psychologische Erkenntnisse in der unternehmerischen Praxis anzuwenden, und kann danach diagnostische und arbeitsrechtliche Kenntnisse einsetzen und mit Managementkompetenzen verknüpfen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Im Studiengang Wirtschaftspsychologie lernst Du, psychologische Erkenntnisse in der unternehmerischen Praxis anzuwenden. Nach Deinem Studium bist Du in der Lage, diagnostische und arbeitsrechtliche Kenntnisse einzusetzen und Deine Arbeit mit Managementkompetenzen zu verknüpfen."
+      }
+    },
+    {
+      "id": "wipsy.txt.wahlpflicht-ab",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "content",
+      "label": "Wahlpflichtbereiche A und B",
+      "value": "In den Wahlpflichtbereichen A und B wählt man jeweils zwei Wahlpflichtmodule.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "In Wahlpflichtbereich A und B wählst Du jeweils zwei Wahlpflichtmodule."
+      }
+    },
+    {
+      "id": "wipsy.txt.wahlpflicht-c",
+      "kind": "agent",
+      "brief": "s05-inhalte",
+      "topic": "practice",
+      "label": "Praktikum oder Wahlpflichtbereich C",
+      "value": "Zu Beginn entscheidet man sich zwischen einem Praktikum bei einem Unternehmen, das mit einer Praxisreflexion abschließt, und allen Modulen des Wahlpflichtbereichs C; Mischformen sind nicht möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/5/content/0/description",
+        "excerpt": "Wahlpflichtbereich C: Entscheide Dich zu Beginn zwischen einem Praktikum bei einem Unternehmen oder Modulen des Wahlpflichtbereichs C. Das Praktikum schließt Du mit einer Praxisreflexion ab. Entscheidest Du Dich für die Module aus Wahlpflichtbereich C, müssen alle Module aus diesem Bereich absolviert werden. Mischformen zwischen Praktikum und Wahlpflichtbereich C sind nicht möglich."
+      }
+    },
+    {
+      "id": "wipsy.txt.spezialisierungstracks",
+      "kind": "agent",
+      "brief": "s06-spezialisierungstracks",
+      "topic": "content",
+      "label": "Spezialisierungstracks",
+      "value": "Spezialisierungstracks geben bei der Modulwahl eine Richtung vor; die Module lassen sich aber auch völlig frei zusammenstellen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/6/content/1/content/1/content/1/content",
+        "excerpt": "Um Dir bei der Auswahl Deiner Module eine Richtung zu geben, haben wir einige mögliche Spezialisierungstracks zusammengestellt, an denen Du Dich orientieren kannst. Wenn Du Dir Deine Module völlig frei zusammenstellen willst, ist das aber auch möglich."
+      }
+    },
+    {
+      "id": "wipsy.txt.praktikum-30-ects",
+      "kind": "agent",
+      "brief": "s07-karriere-boost-dein-praktikum-im-fernstu",
+      "topic": "practice",
+      "label": "Praktikum oder Praxismodule",
+      "value": "Im ersten Semester entscheidet man sich zwischen einem integrierten Praktikum im Handlungsfeld des Studiengangs und praxisnahen Modulen, jeweils im Umfang von 30 ECTS-Punkten.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/7/content/1/content/0/content/1/content",
+        "excerpt": "Bei uns hast Du die Möglichkeit, Dein Wissen in einem integrierten Praktikum im Handlungsfeld Deines Studiengangs (30 ECTS-Punkte) zu vertiefen. Alternativ kannst Du Deine Expertise in praxisnahen Modulen (30 ECTS-Punkte) ausbauen. Entscheide Dich einfach im ersten Semester für die Art von Praxisbezug, die zu Dir und Deinen Zielen passt."
+      }
+    },
+    {
+      "id": "wipsy.txt.aufgaben",
+      "kind": "agent",
+      "brief": "s10-auf-absolvierende-des-studiengangs-wirts",
+      "topic": "career",
+      "label": "Berufliche Zukunft",
+      "value": "Auf Absolvierende warten vielfältige Aufgaben an der Schnittstelle zwischen Mensch und Unternehmen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/0/description",
+        "excerpt": "Auf Absolvierende des Studiengangs Wirtschaftspsychologie warten vielfältige Aufgaben an der Schnittstelle zwischen Mensch und Unternehmen."
+      }
+    },
+    {
+      "id": "wipsy.txt.personalberatung",
+      "kind": "agent",
+      "brief": "s10-auf-absolvierende-des-studiengangs-wirts",
+      "topic": "career",
+      "label": "Personalberater:in",
+      "value": "Als Personalberater:in unterstützt man Unternehmen bei der Suche und Auswahl neuer Mitarbeitender und analysiert mit eignungsdiagnostischen Verfahren die Passung von Kandidat:innen und Unternehmen.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/0/content/0/content",
+        "excerpt": "Als Personalberater:in unterstützt Du Unternehmen bei der Suche und Auswahl neuer Mitarbeitender. Du führst Bewerbungsgespräche, koordinierst Recruiting-Prozesse und analysierst mithilfe eignungsdiagnostischer Verfahren die Passung von Kandidat:innen und Unternehmen."
+      }
+    },
+    {
+      "id": "wipsy.txt.organisationsentwicklung",
+      "kind": "agent",
+      "brief": "s10-auf-absolvierende-des-studiengangs-wirts",
+      "topic": "career",
+      "label": "Junior Consultant Organisationsentwicklung",
+      "value": "Als Junior Consultant Organisationsentwicklung unterstützt man Unternehmen dabei, Arbeitsprozesse, Zusammenarbeit und Mitarbeiterzufriedenheit zu verbessern, und begleitet Veränderungsprozesse.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/1/content/0/content",
+        "excerpt": "Als Junior Consultant Organisationsentwicklung unterstützt Du Unternehmen dabei, Arbeitsprozesse, Zusammenarbeit und Mitarbeiterzufriedenheit zu verbessern. Dafür analysierst Du Strukturen, begleitest Veränderungsprozesse und entwickelst Maßnahmen zur Förderung moderner Arbeitswelten."
+      }
+    },
+    {
+      "id": "wipsy.txt.people-culture",
+      "kind": "agent",
+      "brief": "s10-auf-absolvierende-des-studiengangs-wirts",
+      "topic": "career",
+      "label": "People & Culture Manager:in",
+      "value": "Als People & Culture Manager:in fördert man eine positive Arbeitskultur und entwickelt Mitarbeitende gezielt weiter.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/page/content/body/10/content/1/content/0/items/2/content/0/content",
+        "excerpt": "Als People & Culture Manager:in unterstützt Du Unternehmen dabei, eine positive Arbeitskultur zu fördern und Mitarbeitende gezielt weiterzuentwickeln."
+      }
+    },
+    {
+      "id": "wipsy.txt.studienberatung",
+      "kind": "agent",
+      "brief": "s14-du-hast-fragen-zum-fernstudium-unsere-st",
+      "topic": "advice",
+      "label": "Studienberatung",
+      "value": "Die Studienberatung hilft bei Fragen zum Fernstudium kostenlos, individuell und persönlich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c839e3d3-9f8b-4ea5-a6ff-249f32542659/content/content/0/description",
+        "excerpt": "Unsere Studienberatung hilft Dir sehr gerne kostenlos weiter - individuell und persönlich."
+      }
+    },
+    {
+      "id": "wipsy.txt.anerkennung-vorleistungen",
+      "kind": "agent",
+      "brief": "s15-anerkennung",
+      "topic": "recognition",
+      "label": "Anerkennung von Vorleistungen",
+      "value": "Aus- oder Weiterbildung, Berufserfahrung oder ein früheres Studium können schon vor der Bewerbung unverbindlich und online auf Anrechnung geprüft werden.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Du hast eine Aus- oder Weiterbildung, Berufserfahrung oder bereits studiert? Gerne prüfen wir schon vor Deiner Bewerbung fürs Fernstudium, ob und in welchem Umfang wir Deine Vorleistungen berücksichtigen können: unverbindlich und 100% online."
+      }
+    },
+    {
+      "id": "wipsy.txt.anerkennung-30-euro",
+      "kind": "agent",
+      "brief": "s15-anerkennung",
+      "topic": "recognition",
+      "label": "Ersparnis je ECTS-Punkt",
+      "value": "Durch Anerkennung lassen sich einzelne Module oder ganze Semester überspringen; für jeden anerkannten ECTS-Punkt spart man 30 Euro Studiengebühren.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/0/description",
+        "excerpt": "Verkürzung Deiner Studienzeit: Überspringe einzelne Module oder ganze Semester! • Studiengebühren sparen: Für jeden anerkannten ECTS-Punkt sparst Du 30 Euro."
+      }
+    },
+    {
+      "id": "wipsy.txt.anerkennung-frist",
+      "kind": "agent",
+      "brief": "s15-anerkennung",
+      "topic": "recognition",
+      "label": "Antrag vor Ende des Probemonats",
+      "value": "Um alle Vorteile zu sichern, sollte der Antrag vor Ende des Probemonats eingereicht werden; zur Verkürzung der Studienzeit geht er jederzeit, eine Kostenreduktion gibt es nach dem Probemonat aber nicht mehr.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/c32d09b5-b4ed-42e0-b244-b772ab9cdf10/content/content/2/content",
+        "excerpt": "Wenn Du Dir alle Vorteile unserer Anerkennung sichern willst, solltest Du nur darauf achten, dass Du Deinen Antrag noch vor Ende des Probemonats einreichst. Um Deine Studienzeit zu verkürzen, kannst Du Deinen Antrag zur Anerkennung von Vorleistungen jederzeit stellen - auch während Deines Studiums. Eine Kostenreduktion können wir Dir nach Ende des Probemonats allerdings nicht mehr gewähren."
+      }
+    },
+    {
+      "id": "wipsy.txt.ohne-nc",
+      "kind": "agent",
+      "brief": "s16-zulassung",
+      "topic": "admission",
+      "label": "Ohne NC",
+      "value": "Das Studium ist ohne NC und mit oder ohne allgemeines Abitur möglich.",
+      "source": {
+        "url": "https://www.iu.de/bachelor/wirtschaftspsychologie/fernstudium/180-ects-de/",
+        "file": "sources/wirtschaftspsychologie/pages/fernstudium.json",
+        "pointer": "/props/storiesByUuid/3260af7b-7d7a-4e3d-9567-c9643fecd117/content/content/0/description",
+        "excerpt": "ganz ohne NC, staatlich anerkannt, mit oder ohne allgemeines Abitur!"
+      }
+    }
+  ]
+}

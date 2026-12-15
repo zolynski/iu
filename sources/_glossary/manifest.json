@@ -1,0 +1,34 @@
+{
+  "sources/_glossary/pages/akkreditierung.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:58.309Z",
+    "file": "sources/_glossary/pages/akkreditierung.html",
+    "sha256Received": "52d657a62b535a86928677e12e1def2a1c6f550e9522fa1cbd26134ba95e30fb",
+    "sha256Stored": "d5e44cbb712eb23c7a3b3c76b0e67c3895ce37ce4f11e258d84f03c8dbca7b22",
+    "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/"
+  },
+  "sources/_glossary/pages/akkreditierung.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:58.309Z",
+    "file": "sources/_glossary/pages/akkreditierung.json",
+    "sha256Received": "52d657a62b535a86928677e12e1def2a1c6f550e9522fa1cbd26134ba95e30fb",
+    "sha256Stored": "2c2b82123b1d014867980101848d40a861c0b2b093d211c8abe4b9448bcbebee",
+    "url": "https://www.iu.de/hochschule/qualitaet/akkreditierung/"
+  },
+  "sources/_glossary/pages/fernstudium-faq.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:57.204Z",
+    "file": "sources/_glossary/pages/fernstudium-faq.html",
+    "sha256Received": "058bc4c59e03d039765fce473784e69446785813893d5512f827e3d1d0adc1ce",
+    "sha256Stored": "bc9004b62988da247fe311bb5134e7d0fa2e9b05dbeadf5bf6d5628ee0cdf9ab",
+    "url": "https://www.iu.de/fernstudium/faq/"
+  },
+  "sources/_glossary/pages/fernstudium-faq.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:57.204Z",
+    "file": "sources/_glossary/pages/fernstudium-faq.json",
+    "sha256Received": "058bc4c59e03d039765fce473784e69446785813893d5512f827e3d1d0adc1ce",
+    "sha256Stored": "172eab12646f2de250017ad1617c845d039e96786ddd1475e59f6ca7056f632c",
+    "url": "https://www.iu.de/fernstudium/faq/"
+  }
+}

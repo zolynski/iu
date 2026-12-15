@@ -1,0 +1,17 @@
+{
+  "block": "faq-1",
+  "verdicts": [
+    {
+      "sentenceHash": "6c3775e24d1e614a",
+      "factsHash": "ce5112ec31a1cfa6",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-online."
+    },
+    {
+      "sentenceHash": "22b1e7d158c5e46c",
+      "factsHash": "aa676c3ce09b0a90",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-pruefungsorte."
+    }
+  ]
+}

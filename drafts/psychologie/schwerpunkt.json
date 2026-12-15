@@ -1,0 +1,13 @@
+{
+  "block": "schwerpunkt",
+  "briefHash": "2e253ead96e73540",
+  "sentences": [
+    {
+      "text": "Du lernst psychologische Grundlagen, Statistik, Diagnostik und empirische Forschung; wissenschaftliches Arbeiten steht dabei im Vordergrund.",
+      "facts": [
+        "psy.txt.faq-inhalte",
+        "psy.txt.empirische-wissenschaft"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "block": "flexibilitaet",
+  "verdicts": [
+    {
+      "sentenceHash": "b5dac8ead168690c",
+      "factsHash": "8b4a44c80a5ed351",
+      "verdict": "supported",
+      "reason": "Alle drei Modelle mit Monaten (36/48/72) und Lernaufwand (ca. 40/30/20 Std.) korrekt aus den Zeitmodell-Fakten."
+    },
+    {
+      "sentenceHash": "7fb688139049b8a4",
+      "factsHash": "2927616fa52afb22",
+      "verdict": "supported",
+      "reason": "Entspricht gl.txt.zeitmodelle-wechseln."
+    },
+    {
+      "sentenceHash": "22b1e7d158c5e46c",
+      "factsHash": "aa676c3ce09b0a90",
+      "verdict": "supported",
+      "reason": "Entspricht sa.txt.faq-pruefungsorte."
+    },
+    {
+      "sentenceHash": "3526032a7af01c70",
+      "factsHash": "78f9bde17393193c",
+      "verdict": "supported",
+      "reason": "Kostenlose Verlängerung bis 12 Monate und Urlaubssemester aus sa.txt.faq-verlaengerung; keine Gebühren aus gl.txt.urlaubssemester."
+    }
+  ]
+}

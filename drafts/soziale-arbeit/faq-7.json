@@ -1,0 +1,24 @@
+{
+  "block": "faq-7",
+  "briefHash": "f512feb6021a5d32",
+  "sentences": [
+    {
+      "text": "Viele, die Soziale Arbeit studieren, haben ein ausgeprägtes Gespür für Gerechtigkeit.",
+      "facts": [
+        "sa.txt.faq-beweggruende"
+      ]
+    },
+    {
+      "text": "Hilfreich sind Kontaktfreudigkeit, Durchsetzungsstärke und Frustrationstoleranz.",
+      "facts": [
+        "sa.txt.faq-beweggruende"
+      ]
+    },
+    {
+      "text": "Ob Du mit dem Studium Deine Ziele verwirklichen kannst, kannst Du mit der Studienberatung besprechen.",
+      "facts": [
+        "sa.txt.faq-beratung-ziele"
+      ]
+    }
+  ]
+}

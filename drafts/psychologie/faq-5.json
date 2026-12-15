@@ -1,0 +1,18 @@
+{
+  "block": "faq-5",
+  "briefHash": "b5cdfca7dbcdbaf6",
+  "sentences": [
+    {
+      "text": "Nach dem Bachelor darfst Du Dich B.Sc. Psychologie nennen.",
+      "facts": [
+        "psy.txt.faq-berufsbezeichnung"
+      ]
+    },
+    {
+      "text": "Für die geschützte Berufsbezeichnung Psychologe oder Psychologin brauchst Du anschließend einen entsprechend ausgerichteten, konsekutiven Master.",
+      "facts": [
+        "psy.txt.faq-berufsbezeichnung"
+      ]
+    }
+  ]
+}

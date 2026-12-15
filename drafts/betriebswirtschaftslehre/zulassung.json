@@ -1,0 +1,36 @@
+{
+  "block": "zulassung",
+  "briefHash": "1c6ec7047d583b2d",
+  "sentences": [
+    {
+      "text": "Mit allgemeiner oder fachgebundener Hochschulreife oder mit Fachhochschulreife steigst Du direkt ein.",
+      "facts": [
+        "bwl.admission.1"
+      ]
+    },
+    {
+      "text": "Ohne Abitur geht es mit einem Meisterbrief, einer Aufstiegsfortbildung oder einer mindestens zweijährigen anerkannten Berufsausbildung in Deutschland mit anschließend mindestens 3 Jahren Berufserfahrung in Vollzeit.",
+      "facts": [
+        "bwl.admission.2"
+      ]
+    },
+    {
+      "text": "Einen NC gibt es nicht.",
+      "facts": [
+        "bwl.txt.ohne-nc"
+      ]
+    },
+    {
+      "text": "Mit einer Ausbildung als Industriekaufmann:frau (IHK), Bankkaufmann:frau (IHK) oder Kaufmann:frau für Büromanagement sparst Du durch Anerkennung zwischen 50 und 90 ECTS-Punkte; auch andere Ausbildungen können angerechnet werden.",
+      "facts": [
+        "bwl.txt.anerkennung-50-90"
+      ]
+    },
+    {
+      "text": "Den Anerkennungsantrag stellst Du unverbindlich online, am besten vor Ende des Probemonats.",
+      "facts": [
+        "bwl.txt.anerkennung-frist"
+      ]
+    }
+  ]
+}

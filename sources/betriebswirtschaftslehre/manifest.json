@@ -1,0 +1,82 @@
+{
+  "sources/betriebswirtschaftslehre/images/career.jpg": {
+    "contentType": "image/jpeg",
+    "fetchedAt": "2026-12-14T18:02:43.649Z",
+    "file": "sources/betriebswirtschaftslehre/images/career.jpg",
+    "sha256Received": "bec6d94c61c2facaf38bb1ac0205e89f10de91a735095f1ad1a252aaaf3c8c01",
+    "sha256Stored": "bec6d94c61c2facaf38bb1ac0205e89f10de91a735095f1ad1a252aaaf3c8c01",
+    "url": "https://res.cloudinary.com/iubh/image/upload/v1664516607/04%20-%20Karriere/Bachelor/Betriebswirtschafslehre/BWL-Karriere-Junior-Marketing-Manager_in.jpg"
+  },
+  "sources/betriebswirtschaftslehre/images/hero.webp": {
+    "contentType": "image/webp",
+    "fetchedAt": "2026-12-14T18:02:42.417Z",
+    "file": "sources/betriebswirtschaftslehre/images/hero.webp",
+    "sha256Received": "fbf13246228631bba06732d550a48f744263737155c6a414ec613ca2f9bc2f3e",
+    "sha256Stored": "fbf13246228631bba06732d550a48f744263737155c6a414ec613ca2f9bc2f3e",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1770911233/2601-Web-Medium-Hero-Bachelor-BWL_yp5tnu.webp"
+  },
+  "sources/betriebswirtschaftslehre/pages/duales-mystudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:39.354Z",
+    "file": "sources/betriebswirtschaftslehre/pages/duales-mystudium.html",
+    "sha256Received": "10ecee28400b7d1b05058e221068bf701dd531833885ebad2108cb0152c28929",
+    "sha256Stored": "ddcaf7abbd637d15f8f3be26cdfb8ffebe5abbfb19482841bb80045f56b32652",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/duales-studium/dms/"
+  },
+  "sources/betriebswirtschaftslehre/pages/duales-mystudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:39.354Z",
+    "file": "sources/betriebswirtschaftslehre/pages/duales-mystudium.json",
+    "sha256Received": "10ecee28400b7d1b05058e221068bf701dd531833885ebad2108cb0152c28929",
+    "sha256Stored": "d7ad3bfc2f2b0070a4e890d3aa66711d25c462d78c2daf81a3046b84cbd70f32",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/duales-studium/dms/"
+  },
+  "sources/betriebswirtschaftslehre/pages/duales-studium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:37.527Z",
+    "file": "sources/betriebswirtschaftslehre/pages/duales-studium.html",
+    "sha256Received": "36c9ffe916a2d6c691810a9fc7f2920ca57a1ab73128ca7c938d898e9603a63b",
+    "sha256Stored": "2fea0ac1d311effae30beb1bae3e7a1f3619e0b3404709510a5bbc47f581a7ea",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/duales-studium/ds/"
+  },
+  "sources/betriebswirtschaftslehre/pages/duales-studium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:37.527Z",
+    "file": "sources/betriebswirtschaftslehre/pages/duales-studium.json",
+    "sha256Received": "36c9ffe916a2d6c691810a9fc7f2920ca57a1ab73128ca7c938d898e9603a63b",
+    "sha256Stored": "cb8b94b4b125e74f4cedd21dfc0315f821ebf8da1fc78e1f816996469314e3df",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/duales-studium/ds/"
+  },
+  "sources/betriebswirtschaftslehre/pages/fernstudium.html": {
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-14T18:02:37.253Z",
+    "file": "sources/betriebswirtschaftslehre/pages/fernstudium.html",
+    "sha256Received": "d7842de5a1316e679b5683119eb9691e7cc4d858e6fd94e2f030063f74f7a20b",
+    "sha256Stored": "22d6fb3db20b293558dfe2a4c80cd38ddbcc926bc8a465ec2fce942bb86fa658",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/"
+  },
+  "sources/betriebswirtschaftslehre/pages/fernstudium.json": {
+    "contentType": "application/json",
+    "fetchedAt": "2026-12-14T18:02:37.253Z",
+    "file": "sources/betriebswirtschaftslehre/pages/fernstudium.json",
+    "sha256Received": "d7842de5a1316e679b5683119eb9691e7cc4d858e6fd94e2f030063f74f7a20b",
+    "sha256Stored": "3c7b421adc71de0b2bc75ab124a3a75e13a9bf4a2223977e79f47a9b44200e98",
+    "url": "https://www.iu.de/bachelor/betriebswirtschaftslehre/fernstudium/180-ects-de/"
+  },
+  "sources/betriebswirtschaftslehre/pdfs/modulhandbuch.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:40.244Z",
+    "file": "sources/betriebswirtschaftslehre/pdfs/modulhandbuch.pdf",
+    "sha256Received": "36cc80d9c348dc554c657c147b6322388efed34faa5dce0943fc4db1f83eba6d",
+    "sha256Stored": "36cc80d9c348dc554c657c147b6322388efed34faa5dce0943fc4db1f83eba6d",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1727763484/ba_betriebswirtschaftslehre_fs-bwl-02_de_twh3so.pdf"
+  },
+  "sources/betriebswirtschaftslehre/pdfs/studienablaufplan.pdf": {
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-14T18:02:39.480Z",
+    "file": "sources/betriebswirtschaftslehre/pdfs/studienablaufplan.pdf",
+    "sha256Received": "38fd881919118bed6c63cdf49aba2435aa28167d22cba5557d0217d9d50b1337",
+    "sha256Stored": "38fd881919118bed6c63cdf49aba2435aa28167d22cba5557d0217d9d50b1337",
+    "url": "https://res.cloudinary.com/iugroup/image/upload/v1764159734/sap_ba_betriebswirtschaftslehre_180_FS-BWL-02_de_fs_i0esec.pdf"
+  }
+}

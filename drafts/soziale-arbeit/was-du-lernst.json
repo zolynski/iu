@@ -1,0 +1,43 @@
+{
+  "block": "was-du-lernst",
+  "briefHash": "a7b04ce27ab8ba0b",
+  "sentences": [
+    {
+      "text": "Du beschäftigst Dich mit Theorien, Konzepten und Methoden der Sozialen Arbeit und mit Bezugswissenschaften wie Psychologie, Methodenlehre oder Soziologie; dazu kommen Sozialpolitik, Sozialrecht und Pädagogik.",
+      "facts": [
+        "sa.txt.bezugswissenschaften",
+        "sa.txt.sozialpolitik-recht"
+      ]
+    },
+    {
+      "text": "Das Curriculum orientiert sich an den fachlichen Standards der Deutschen Gesellschaft für Soziale Arbeit (DGSA).",
+      "facts": [
+        "sa.txt.dgsa"
+      ]
+    },
+    {
+      "text": "Fallbeispiele aus der Praxis und Selbstreflexionskurse bereiten Dich auf emotional anspruchsvolle Aufgaben vor.",
+      "facts": [
+        "sa.txt.selbstreflexion"
+      ]
+    },
+    {
+      "text": "In den Wahlpflichtbereichen A, B und C wählst Du jeweils zwei Wahlpflichtmodule.",
+      "facts": [
+        "sa.txt.wahlpflicht-abc"
+      ]
+    },
+    {
+      "text": "In den letzten Semestern wählst Du Deine Schwerpunkte, zum Beispiel Kinder- und Jugendhilfe, Beratung und Coaching, Sozialmanagement oder Kindeswohlgefährdung und Traumapädagogik.",
+      "facts": [
+        "sa.txt.schwerpunkte"
+      ]
+    },
+    {
+      "text": "Zu Beginn entscheidest Du Dich zwischen einem Praktikum, das Du mit einer Praxisreflexion abschließt, und allen Modulen des Wahlpflichtbereichs D; Mischformen gibt es nicht.",
+      "facts": [
+        "sa.txt.wahlpflicht-d"
+      ]
+    }
+  ]
+}

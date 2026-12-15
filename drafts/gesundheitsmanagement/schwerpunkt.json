@@ -1,0 +1,13 @@
+{
+  "block": "schwerpunkt",
+  "briefHash": "125b9f55979751fa",
+  "sentences": [
+    {
+      "text": "Du lernst Gesundheitsmanagement mit Fachbereichen wie künstlicher Intelligenz und Versorgungsforschung und einem praxisnahen Ansatz.",
+      "facts": [
+        "gm.txt.ki-versorgungsforschung",
+        "gm.txt.praxisnah"
+      ]
+    }
+  ]
+}

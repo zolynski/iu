@@ -1,0 +1,29 @@
+{
+  "block": "kosten",
+  "verdicts": [
+    {
+      "sentenceHash": "f4888463eea28288",
+      "factsHash": "a92df7b269d2b9fe",
+      "verdict": "supported",
+      "reason": "One-off 699 EUR graduation fee included in total, due at the end."
+    },
+    {
+      "sentenceHash": "1635131adfe0421a",
+      "factsHash": "cbfe9f25d81a8220",
+      "verdict": "supported",
+      "reason": "1 month free trial; fees only if you continue."
+    },
+    {
+      "sentenceHash": "dcdb77139323778d",
+      "factsHash": "f8d416316f17466a",
+      "verdict": "supported",
+      "reason": "Mandatory in-person seminar in Frankfurt; travel and accommodation possibly at own cost."
+    },
+    {
+      "sentenceHash": "4928d48f6be0ecc0",
+      "factsHash": "c8ba60b1b35f76c5",
+      "verdict": "supported",
+      "reason": "Eligibility for Deutschlandstipendium/BAföG if requirements met, plus IU Stipendium."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "block": "hero-intro",
+  "verdicts": [
+    { "sentenceHash": "5c9ea3a272cfa969", "factsHash": "fc4a23c12becb69b", "verdict": "supported", "reason": "Fragen zu Kaufentscheidung und Motivation sowie die enge Verknüpfung von Wirtschaft und Psychologie stehen so in der Quelle." },
+    { "sentenceHash": "0b1862cc7ae0885a", "factsHash": "288db22f795db983", "verdict": "supported", "reason": "Abschluss B.Sc., 6 Semester und 180 ECTS entsprechen den Fakten." }
+  ]
+}

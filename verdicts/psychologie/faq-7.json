@@ -1,0 +1,4 @@
+{ "block": "faq-7", "verdicts": [
+  { "sentenceHash": "b7aff944ab7acc99", "factsHash": "4c824940554f5199", "verdict": "supported", "reason": "36, 48 oder 72 Monate je Zeitmodell, wie im Fakt." },
+  { "sentenceHash": "73424a7241e0102a", "factsHash": "ae1e04ff43b2e285", "verdict": "supported", "reason": "Kostenlos um bis zu 12 Monate verlängern oder Urlaubssemester, wie im Fakt." }
+] }

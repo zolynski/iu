@@ -1,0 +1,29 @@
+{
+  "block": "berufsaussichten",
+  "verdicts": [
+    {
+      "sentenceHash": "63dc03d8fe0a951e",
+      "factsHash": "d97199083139a201",
+      "verdict": "supported",
+      "reason": "Beraten/Betreuen von Kindern, Jugendlichen, Erwachsenen und die genannten Arbeitsorte stehen in den Fakten."
+    },
+    {
+      "sentenceHash": "bbe4660d7557a51a",
+      "factsHash": "b736089f5bf8aca5",
+      "verdict": "supported",
+      "reason": "Die drei Berufsbilder und die Lebenslagen Wohnungsnot, Erwerbslosigkeit, Überschuldung sind belegt."
+    },
+    {
+      "sentenceHash": "7c0c884199af4302",
+      "factsHash": "85776754b663f3dd",
+      "verdict": "supported",
+      "reason": "Nahezu wörtlich durch den Fakt gedeckt."
+    },
+    {
+      "sentenceHash": "5ced41e160cf08ed",
+      "factsHash": "be0bb9d9c8591907",
+      "verdict": "supported",
+      "reason": "Wörtlich durch den Fakt gedeckt (100 Tage)."
+    }
+  ]
+}

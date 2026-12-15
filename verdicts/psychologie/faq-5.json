@@ -1,0 +1,4 @@
+{ "block": "faq-5", "verdicts": [
+  { "sentenceHash": "4c0d411fe06cc9bd", "factsHash": "edfb61ee40ca669a", "verdict": "supported", "reason": "Fakt: nach dem Bachelor darf man sich B.Sc. Psychologie nennen." },
+  { "sentenceHash": "69b3c6c53972f06f", "factsHash": "edfb61ee40ca669a", "verdict": "supported", "reason": "Fakt: für die geschützte Berufsbezeichnung ist anschließend ein entsprechend ausgerichteter, konsekutiver Master notwendig." }
+] }

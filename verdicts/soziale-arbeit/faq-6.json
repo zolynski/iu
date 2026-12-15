@@ -1,0 +1,4 @@
+{ "block": "faq-6", "verdicts": [
+  { "sentenceHash": "fa6fdd28b17a74e7", "factsHash": "ec7ba4c3c8adf8bd", "verdict": "supported", "reason": "36/48/72 Monate für Vollzeit/Teilzeit I/Teilzeit II stimmen mit dem Fakt überein." },
+  { "sentenceHash": "709e5f392095cd54", "factsHash": "6b2b14480eef9b34", "verdict": "supported", "reason": "Kostenlose Verlängerung um bis zu 12 Monate und Urlaubssemester bei Bedarf, wie im Fakt." }
+] }

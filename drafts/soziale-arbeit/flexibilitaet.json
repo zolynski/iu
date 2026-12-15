@@ -1,0 +1,33 @@
+{
+  "block": "flexibilitaet",
+  "briefHash": "5858c0838b215b24",
+  "sentences": [
+    {
+      "text": "Du wählst zwischen Vollzeit mit 36 Monaten und ca. 40 Stunden Lernaufwand pro Woche, Teilzeit I mit 48 Monaten und ca. 30 Stunden sowie Teilzeit II mit 72 Monaten und ca. 20 Stunden.",
+      "facts": [
+        "sa.timemodel.36",
+        "sa.timemodel.48",
+        "sa.timemodel.72"
+      ]
+    },
+    {
+      "text": "Zwischen den drei Zeitmodellen kannst Du wechseln.",
+      "facts": [
+        "gl.txt.zeitmodelle-wechseln"
+      ]
+    },
+    {
+      "text": "Prüfungen legst Du je nach Modul online oder an einem Prüfungszentrum ab.",
+      "facts": [
+        "sa.txt.faq-pruefungsorte"
+      ]
+    },
+    {
+      "text": "Brauchst Du mehr Zeit, verlängerst Du kostenlos um bis zu 12 Monate oder legst ein Urlaubssemester ein, in dem keine Gebühren anfallen.",
+      "facts": [
+        "sa.txt.faq-verlaengerung",
+        "gl.txt.urlaubssemester"
+      ]
+    }
+  ]
+}
